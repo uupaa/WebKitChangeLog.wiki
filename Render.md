@@ -1,0 +1,30 @@
+### Render
+- latest
+    - [174971](http://trac.webkit.org/changeset/174971) Introduce an isCSSAnimated flag on RenderElement for performance
+    - [174716](http://trac.webkit.org/changeset/174716) REGRESSION (Safari 7.1/8.0): Border-radius and overflow hidden renders incorrectly.
+    - [173741](http://trac.webkit.org/changeset/173741) Improve fullscreen video rotation animation.
+    - [172832](http://trac.webkit.org/changeset/172832) overflow:scroll elements should support rubber-banding.
+    - [172797](http://trac.webkit.org/changeset/172797) Dashed/dotted borders do not paint.
+- WebKit 600.1.4 (iOS 8 相当)
+    - [172153](http://trac.webkit.org/changeset/172153) Text-shadow with (0, 0) offset and radius = 0 is ugly.
+    - [171101](http://trac.webkit.org/changeset/171101) [iOS] Don't progressively re-render tiles while pinch-zooming under memory pressure.
+    - [170830](http://trac.webkit.org/changeset/170830) [GIF] Don't throttle layer flushes when the main resource is a GIF
+    - [170282](http://trac.webkit.org/changeset/170282) Make offset from ancestor computation explicit by moving it to the callers.
+    - [169715](http://trac.webkit.org/changeset/169715) REGRESSION: missing underline under CJK text
+    - [169300](http://trac.webkit.org/changeset/169300) [iOS][WK2] The page scale factor randomly resets to initial scale when editing
+    - [168830](http://trac.webkit.org/changeset/168830) GIF animations don't restart after scrolling on iOS WebKit1
+    - [168424](http://trac.webkit.org/changeset/168424) REGRESSION: Animated GIF inside compositing layer never resumes animation when scrolled back into view
+    - [167694](http://trac.webkit.org/changeset/167694) Do not paint border image when the border rect is empty.
+    - [167598](http://trac.webkit.org/changeset/167598) REGRESSION ([r160908](http://trac.webkit.org/changeset/160908)): Safari doesn't draw rotated images properly first time
+    - [167498](http://trac.webkit.org/changeset/167498) Worse animation performance on pages with 3D transforms
+    - [167266](http://trac.webkit.org/changeset/167266) Run filter animations in the UI process with UI-side compositing
+    - [165918](http://trac.webkit.org/changeset/165918) REGRESSION(r156316): Scrollbar on a large document is broken
+    - [165740](http://trac.webkit.org/changeset/165740) Safari should not render a cell if the `<td>` is empty
+    - [157056](http://trac.webkit.org/changeset/157056) Animated images are not restarted when page visibility changes
+    - [153701](http://trac.webkit.org/changeset/153701) Background doesn't fully repaint when body has margins.
+- WebKit 537.51 (iOS 7 相当)
+    - [151772](http://trac.webkit.org/changeset/151772) `background-color` and `text-decoration` are not preserved when merging paragraphs
+    - [151624](http://trac.webkit.org/changeset/151624) Fixed backgrounds in composited layers not repainted on scrolling
+    - [151623](http://trac.webkit.org/changeset/151623) Painting of fixed background images is wrong in composited layers
+    - [151327](http://trac.webkit.org/changeset/151327) REGRESSION: Lines jump up and down while typing Chinese or Japanese
+    - [149918](http://trac.webkit.org/changeset/149918) REGRESSION (r14568http://trac.webkit.org/changeset/1615910): No box shadow rendered on element with positioned child that obscures it
