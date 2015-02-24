@@ -55,6 +55,7 @@
     - [Web Animation](WebAnimation)
 - Storage
     - [Web SQL](WebSQL)
+    - [IndexedDB](IndexedDB)
     - [Disk Quota](Quota)
     - [Web Storage](WebStorage)
     - [Application Cache](ApplicationCache)
