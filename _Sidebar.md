@@ -2,6 +2,9 @@
 
 - [Version Table](VersionTable)
 - [Feature Define](FeatureDefine)
+- Mobile Safari Changesets
+    - [iOS 8.x](iOS8.x.changesets)
+    - [iOS 7.x](iOS7.x.changesets)
 - Diff
     - [iOS 8.0.2 to iOS 8.1.0](iOS8.0.2_iOS8.1.0)
     - [iOS 8.0.0 to iOS 8.0.2](iOS8.0.0_iOS8.0.2)
