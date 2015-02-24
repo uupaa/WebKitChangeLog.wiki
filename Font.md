@@ -1,0 +1,11 @@
+### Font
+- latest
+    - [173531](http://trac.webkit.org/changeset/173531) Enable CSS Font Loading on Mac.
+    - [173521](http://trac.webkit.org/changeset/173521) Initial implementation of SVG to OTF font converter.
+- WebKit 600.1.4 (iOS 8 相当)
+    - [167046](http://trac.webkit.org/changeset/167046) Remove "System Font" from whitelisted DRT fonts and char width calculations
+    - [165455](http://trac.webkit.org/changeset/165455) Add "System Font" to the list of whitelisted DRT fonts
+- WebKit 537.51 (iOS 7 相当)
+    - [150897](http://trac.webkit.org/changeset/150897) Share FontGlyphs
+    - [149698](http://trac.webkit.org/changeset/149698) Support -webkit-system-font on OS X.
+    - [149102](http://trac.webkit.org/changeset/149102) SVG: Fix viewBox animations on shapes with non-scaling-stroke.
