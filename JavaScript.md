@@ -1,5 +1,6 @@
 ### JavaScript
 - latest
+    - [175441](http://trac.webkit.org/changeset/175441) Support throttling of DOMTimers using nested setTimeout() calls
     - [174049](http://trac.webkit.org/changeset/174049) Simple ES6 feature: Number constructor extras
         - Number.isNaN
         - Number.isSafeInteger
