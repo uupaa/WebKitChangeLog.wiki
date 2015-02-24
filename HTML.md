@@ -1,0 +1,39 @@
+### HTML
+- latest
+    - [172989](http://trac.webkit.org/changeset/172989) FileReader cannot read files selected with `<input type="file">` in iOS 8
+    - [172914](http://trac.webkit.org/changeset/172914) Merge r172317 - HTML `<sub>` and `<sup>` elements do not work in some 64-bit builds.
+    - [172796](http://trac.webkit.org/changeset/172796) Ignore usemap attributes without '#' in img element
+    - [172600](http://trac.webkit.org/changeset/172600) srcset with w descriptor doesn't behave as expected when sizes is not supported.
+    - [172317](http://trac.webkit.org/changeset/172317) HTML `<sub>` and `<sup>` elements do not work in some 64-bit builds
+- WebKit 600.1.4 (iOS 8 相当)
+    - [170576](http://trac.webkit.org/changeset/170576) Add support for HTMLImageElement's sizes attribute. `<img sizes=...>`
+    - [169660](http://trac.webkit.org/changeset/169660) [iOS] Support pasting HTML
+    - [169637](http://trac.webkit.org/changeset/169637) Align srcset parser with recent spec changes
+    - [169570](http://trac.webkit.org/changeset/169570) [META][iOS] Start ignoring common bogus viewport parameters
+        - http://trac.webkit.org/changeset/169570/trunk/Source/WebCore/dom/ViewportArguments.cpp
+
+        ```js
+        // A large amount of pages are using the viewport width=device-width + scaling parameters incorrectly. 
+        // This has become so pervasive that the vast majority of those pages render better without viewport meta tag than with it. 
+        // Clearing the width is a workaround for the most common incorrect viewports. :( 
+        ```
+
+    - [168428](http://trac.webkit.org/changeset/168428) Default argument to HTMLTableElement.insertRow() should be -1
+    - [168390](http://trac.webkit.org/changeset/168390) Default argument to HTMLTableRowElement.insertCell() should be -1
+    - [168365](http://trac.webkit.org/changeset/168365) Default argument to HTMLTableSectionElement.insertRow() should be -1
+    - [168180](http://trac.webkit.org/changeset/168180) [iOS][WK2] File Upload Support. `<input type="file">`
+    - [167569](http://trac.webkit.org/changeset/167569) Crashes in HTMLFormElement::submit.
+    - [163427](http://trac.webkit.org/changeset/163427) Remove `<iframe seamless>` support.
+    - [162260](http://trac.webkit.org/changeset/162260) Remove ENABLE_THREADED_HTML_PARSER defines everywhere
+    - [162253](http://trac.webkit.org/changeset/162253) Remove HTMLParserThread
+    - [162251](http://trac.webkit.org/changeset/162251) Remove files only used by the threaded HTML parser
+    - [160072](http://trac.webkit.org/changeset/160072) bgColor, setBgColor, alinkColor, setAlinkColor, and etc... on HTMLBodyElement are useless
+    - [159610](http://trac.webkit.org/changeset/159610) Hoist `<template>` to head when found between `</head>` and `<body>` for consistency with `<script>`
+    - [159550](http://trac.webkit.org/changeset/159550) Enable HTMLTemplateElement on Mac port
+    - [156381](http://trac.webkit.org/changeset/156381) Remove `<content>`
+    - [154308](http://trac.webkit.org/changeset/154308) `input[type=range]`: Fix a crash by changing input type in 'input' event handler
+    - [153647](http://trac.webkit.org/changeset/153647) `<input type="search">` doesn't correctly handle the "size" attribute
+- WebKit 537.51 (iOS 7 相当)
+    - [150102](http://trac.webkit.org/changeset/150102) REGRESSION(r147548): Broken comboboxes
+    - [149151](http://trac.webkit.org/changeset/149151) Ignore invalid regular expressions for `input[pattern]`.
+    - [145772](http://trac.webkit.org/changeset/145772) `<template>` EOF should unwind the stack of template insertion modes iteratively
