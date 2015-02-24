@@ -1,0 +1,29 @@
+### DOM Event
+- latest
+    - [172367](http://trac.webkit.org/changeset/172367) [Mac][LONG_MOUSE_PRESS] Implement long mouse press over links. Part of 135257 - Add long mouse press gesture.
+
+- WebKit 600.1.4 (iOS 8 相当)
+    - [170808](http://trac.webkit.org/changeset/170808) input type=range element should only fire change events after committing a value.
+    - [170629](http://trac.webkit.org/changeset/170629) [iOS][WK2] The long press gesture recognizers should not block the pinch gesture.
+    - [170622](http://trac.webkit.org/changeset/170622) [iOS][WK2] Improve double-tap-to-scroll on image documents.
+    - [170506](http://trac.webkit.org/changeset/170506) [iOS][WK1] Use native touch event's timestamp for DOM touch event.
+    - [169626](http://trac.webkit.org/changeset/169626) [iOS][WK2] WebPage sometimes forces two resize events on animated resize.
+    - [169625](http://trac.webkit.org/changeset/169625) [iOS][WK2] Add device orientation
+    - [169466](http://trac.webkit.org/changeset/169466) [iOS] Need to notify the keyboard about every KeyDown event.
+    - [168038](http://trac.webkit.org/changeset/168038) [iOS][WK2] Fix Page Visibility on iOS
+    - [167867](http://trac.webkit.org/changeset/167867) [Touch] TouchEvent is not handled after releasing any point among touched points.
+    - [167805](http://trac.webkit.org/changeset/167805) [Touch][iOS] Web process is crashed during dispatching touchEvent created by JS.
+    - [167698](http://trac.webkit.org/changeset/167698) [Touch][iOS][WK2] Split iOS touch event dispatch for the regular touch event dispatch
+    - [165089](http://trac.webkit.org/changeset/165089) [iOS][WK2] WKScrollView should be able to cancel touches in content view
+    - [164871](http://trac.webkit.org/changeset/164871) MouseEvent.offsetX/Y should just return 0,0 for simulated clicks.
+    - [164495](http://trac.webkit.org/changeset/164495) 'mouseenter' mouse compat event not fired when listeners for touch events
+    - [163558](http://trac.webkit.org/changeset/163558) Wheel events don't latch to inner scrollable elements
+    - [162755](http://trac.webkit.org/changeset/162755) Improve latching behavior for wheel events
+    - [154673](http://trac.webkit.org/changeset/154673) Implement DOM3 wheel event
+- WebKit 537.51 (iOS 7 相当)
+    - [151815](http://trac.webkit.org/changeset/151815) Enable DOM4 Events Constructor
+    - [150861](http://trac.webkit.org/changeset/150861) Drag to move DOM nodes does not work
+    - [150695](http://trac.webkit.org/changeset/150695) Unprefix Page Visibility API
+    - [149173](http://trac.webkit.org/changeset/149173) Mouseenter and mouseleave events not supported
+    - [148088](http://trac.webkit.org/changeset/148088) Add support for Page Visibility
+    - [143560](http://trac.webkit.org/changeset/143560) Mouseup event does not fire on Scroll Bar
