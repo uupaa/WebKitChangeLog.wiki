@@ -1,0 +1,15 @@
+### CSS Blending
+- WebKit 600.1.4 (iOS 8 相当)
+    - [168314](http://trac.webkit.org/changeset/168314) Webkit-blend-mode fails for accelerated parent with overflow:hidden
+    - [168167](http://trac.webkit.org/changeset/168167) Remove support for non-separable blend modes from background-blend-mode
+    - [167796](http://trac.webkit.org/changeset/167796) Incomplete body painting when using blend modes.
+    - [167448](http://trac.webkit.org/changeset/167448) Remove the -webkit- prefix for `mix-blend-mode` and isolation CSS properties
+    - [164795](http://trac.webkit.org/changeset/164795) Parse and implement the `-webkit-isolation` CSS property.
+    - [164480](http://trac.webkit.org/changeset/164480) Refactor `-webkit-blend-mode` to `-webkit-mix-blend-mode`
+    - [163955](http://trac.webkit.org/changeset/163955) Implement the software path of `-webkit-blend-mode` with Core Graphics.
+    - [163633](http://trac.webkit.org/changeset/163633) Unprefix the `-webkit-background-blend-mode` property
+    - [161965](http://trac.webkit.org/changeset/161965) Background layer with `-webkit-cross-fade` doesn't blend when having `-webkit-background-blending` applied.
+    - [153702](http://trac.webkit.org/changeset/153702) Specifying background-image and `background-color` with opaque image doesn't trigger blending. The fix consists of adding a check whether blend mode is set in hasOpaqueImage.
+- WebKit 537.51 (iOS 7 相当)
+    - [151566](http://trac.webkit.org/changeset/151566) [SVG] Enable CSS Background blending for layers with SVGs.
+    - [151547](http://trac.webkit.org/changeset/151547) Gradients don't blend with any of the layers behind.
