@@ -1,0 +1,12 @@
+### Subpixel Rendering
+- WebKit 600.1.4 (iOS 8 相当)
+    - [169620](http://trac.webkit.org/changeset/169620) border-radius painting falls back to rectangle when the snapped rounded rect becomes non-renderable.
+    - [169615](http://trac.webkit.org/changeset/169615) Buttons in default media controls shift vertically when controls fade in or out.
+    - [169515](http://trac.webkit.org/changeset/169515) Selection gap produces a pixel line overlap on inline boxes.
+    - [169257](http://trac.webkit.org/changeset/169257) Make webkit-box-shadow painting subpixel aware.
+    - [167129](http://trac.webkit.org/changeset/167129) [WK1] Trail of cruft in redraw during animations.
+    - [163171](http://trac.webkit.org/changeset/163171) Change RenderBoxModelObject's border functions' signature to support subpixel border painting.
+    - [163159](http://trac.webkit.org/changeset/163159) Change drawRect()/drawLine() signature to support subpixel rendering.
+    - [163156](http://trac.webkit.org/changeset/163156) Make RoundedRect layout unit aware.
+    - [162742](http://trac.webkit.org/changeset/162742) layout Default style of input type=checkbox/radio (0.5ex) adds 1px extra margin on both left and right.
+    - [162732](http://trac.webkit.org/changeset/162732) Make PaintInfo layout unit aware.
