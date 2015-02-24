@@ -1,0 +1,78 @@
+### JavaScript
+- latest
+    - [174049](http://trac.webkit.org/changeset/174049) Simple ES6 feature: Number constructor extras
+        - Number.isNaN
+        - Number.isSafeInteger
+    - [174036](http://trac.webkit.org/changeset/174036) Disable function.arguments
+    - [173851](http://trac.webkit.org/changeset/173851) [Cocoa] Add UI delegate callback when window.close() is called
+    - [173839](http://trac.webkit.org/changeset/173839) Simple ES6 feature: Number constructor extras.
+        - Number.EPSILON
+        - Number.MAX_SAFE_INTEGER
+        - Number.MIN_SAFE_INTEGER
+        - Number.isFinite
+        - Number.isInteger
+        - Number.parseFloat
+        - Number.parseInt
+    - [173761](http://trac.webkit.org/changeset/173761) Simple ES6 feature:String prototype additions.
+        - String#startWith
+        - String#endWith
+        - String#contains
+    - [172380](http://trac.webkit.org/changeset/172380) JSC Lexer is allowing octals 08 and 09 in strict mode functions
+- WebKit 600.1.4 (iOS 8 相当)
+    - [171323](http://trac.webkit.org/changeset/171323) [TypedArray] new Int32Array(new ArrayBuffer(100), 1, 1) shouldn't throw an error that says "RangeError: Byte offset and length out of range of buffer"
+    - [170063](http://trac.webkit.org/changeset/170063) Avoid synchronous layout in window.scrollTo(0,0) when already at (0,0)
+    - [169316](http://trac.webkit.org/changeset/169316) Object.prototype.toString() should use cached strings for null/undefined.
+    - [169299](http://trac.webkit.org/changeset/169299) [iOS][WK2] REGRESSION (iOS WebKit2): requestAnimationFrame fires more than once between layer tree commits
+    - [169017](http://trac.webkit.org/changeset/169017) navigator.hardwareConcurrency
+    - [167951](http://trac.webkit.org/changeset/167951) String.prototype.trim removes U+200B from strings.
+    - [167584](http://trac.webkit.org/changeset/167584) Add Element.matches, the standard name for webkitMatchesSelector
+        - Element.matches
+        - Element.webkitMatchesSelector
+
+        ```js
+        <span id="lower1">lower 1</span>
+        document.querySelector("lower1").webkitMatchesSelector("#lower1")
+        ```
+
+    - [167481](http://trac.webkit.org/changeset/167481) [iOS][WK2] Implement support for screen.{availHeight, availWidth, height, width} in WebKit2 for iOS.
+        - screen.availHeight
+        - screen.availWidth
+        - screen.height
+        - screen.width
+    - [167272](http://trac.webkit.org/changeset/167272) [Function#bind] `Function.prototype.bind` itself is too slow
+    - [167249](http://trac.webkit.org/changeset/167249) [Array#concat] `Array.prototype.concat` should allocate output storage only once.
+    - [167199](http://trac.webkit.org/changeset/167199) [Function#bind] Rewrite `Function.prototype.bind` as a builtin
+    - [167165](http://trac.webkit.org/changeset/167165) [Function#bind] Rollout - Rewrite `Function.prototype.bind` as a builtin
+    - [167020](http://trac.webkit.org/changeset/167020) [Function#bind] Rewrite `Function.prototype.bind` as a builtin
+    - [164924](http://trac.webkit.org/changeset/164924) Optimized `querySelector(All)` when selector contains #id
+    - [164835](http://trac.webkit.org/changeset/164835) Slow cases for function.apply and function.call should not require vm re-entry
+    - [164819](http://trac.webkit.org/changeset/164819) `Math.{max, min}()` must not return after first NaN value
+    - [164738](http://trac.webkit.org/changeset/164738) [Function#apply] `Function.prototype.apply` has a bad time with the spread operator
+    - [164139](http://trac.webkit.org/changeset/164139) [Array#...] Implement a few more Array prototype functions in JS
+    - [163960](http://trac.webkit.org/changeset/163960) Make it possible to implement JS builtins in JS
+    - [163321](http://trac.webkit.org/changeset/163321) Simplified name scope creation for function expressions. 3X speedup on js/regress/script-tests/function-with-eval.js.
+    - [163208](http://trac.webkit.org/changeset/163208) [URL] Implement (most of) URL API
+    - [163024](http://trac.webkit.org/changeset/163024) Remove ENABLE(JAVASCRIPT_DEBUGGER) guards
+    - [159679](http://trac.webkit.org/changeset/159679) Remove ENABLE_WORKERS
+    - [158877](http://trac.webkit.org/changeset/158877) DOMTokenList::add can add duplicated values if arguments had duplicated values
+    - [158714](http://trac.webkit.org/changeset/158714) `getComputedStyle(x).lineHeight` is affected by zooming
+    - [158663](http://trac.webkit.org/changeset/158663) HTMLCollection should not be NodeList
+    - [158628](http://trac.webkit.org/changeset/158628) Implement base64url encoding from RFC 4648
+    - [154881](http://trac.webkit.org/changeset/154881) `setAttributeNode()` does not set the new value to an existing attribute if specified attribute is in a different case.
+    - [154614](http://trac.webkit.org/changeset/154614) `document.body.scrollTop` & `document.documentElement.scrollTop` differ cross-browser.
+    - [152859](http://trac.webkit.org/changeset/152859) Make `atob()` / `btoa()` argument non optional
+- WebKit 537.51 (iOS 7 相当)
+    - [152554](http://trac.webkit.org/changeset/152554) `Range.getClientRects()` not working correctly for partially contained vertically styled text nodes
+    - [152380](http://trac.webkit.org/changeset/152380) Guard remaining calls to decodeURIComponent with a try/catch.
+    - [152005](http://trac.webkit.org/changeset/152005) getComputedStyle().width wrong after text changed
+    - [151951](http://trac.webkit.org/changeset/151951) Add support for `document.currentScript`
+    - [151877](http://trac.webkit.org/changeset/151877) `screen.availWidth` always returns width of primary display
+    - [150883](http://trac.webkit.org/changeset/150883) `String(new Date(2010,10,1))` is wrong in KRAT, YAKT
+    - [150659](http://trac.webkit.org/changeset/150659) We broke `!(0/0)`
+    - [150469](http://trac.webkit.org/changeset/150469) dispatchEvent call can execute javascript and blow away endRoot from underneath
+    - [150015](http://trac.webkit.org/changeset/150015) `requestAnimationFrame` performance issues
+    - [149152](http://trac.webkit.org/changeset/149152) Fix problems with processing negative zero on DFG.
+    - [146704](http://trac.webkit.org/changeset/146704) Add runtime setting for hidden page DOM timer throttling and CSS animation suspension
+    - [145628](http://trac.webkit.org/changeset/145628) [Array#sort] `Array.prototype.sort` should at least try to be PTIME even when the array is in some bizarre mode
+    - [144647](http://trac.webkit.org/changeset/144647) `getComputedStyle` not implemented for `-webkit-columns` shorthand
+    - [144485](http://trac.webkit.org/changeset/144485) `getComputedStyle` not implemented for `-webkit-column-rule` shorthand
