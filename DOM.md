@@ -1,0 +1,23 @@
+### DOM
+- latest
+    - [174336](http://trac.webkit.org/changeset/174336) Add a deprecation warning for Element.webkitMatchesSelector
+    - [174324](http://trac.webkit.org/changeset/174324) Implement Element.closest() API
+    - [173694](http://trac.webkit.org/changeset/173694) DOM timer throttling for hidden plugins.
+- WebKit 600.1.4 (iOS 8 相当)
+    - [167818](http://trac.webkit.org/changeset/167818) Crash applying editing commands from iframe onload event
+    - [162062](http://trac.webkit.org/changeset/162062) DocumentFragment should be constructable.
+    - [158186](http://trac.webkit.org/changeset/158186) Text selected with http://trac.webkit.org/changeset/161591 double-click gets unselected after DOM modification
+    - [156692](http://trac.webkit.org/changeset/156692) Remove support for DOMFileSystem
+    - [154012](http://trac.webkit.org/changeset/154012) NodeList.item() does not behave according to specification
+    - [153955](http://trac.webkit.org/changeset/153955) Define DOM_KEY_LOCATION_* constants on KeyboardEvent
+    - [153905](http://trac.webkit.org/changeset/153905) Add support for KeyboardEvent.location attribute
+- WebKit 537.51 (iOS 7 相当)
+    - [151312](http://trac.webkit.org/changeset/151312) Frame flattening: crash when child iframe is removed during beforeload.
+    - [151100](http://trac.webkit.org/changeset/151100) `<select>` element's text is clipped when a height is specified along with CSS line-height.
+    - [151009](http://trac.webkit.org/changeset/151009) selectionStart/selectionEnd return "obsolete" values when requested during "input" event
+    - [150863](http://trac.webkit.org/changeset/150863) REGRESSION (r150169): Images from file: URLs display after a delay even though they were preloaded by JavaScript
+    - [148898](http://trac.webkit.org/changeset/148898) Range.getClientRects() should not include rects for partially selected elements
+    - [148614](http://trac.webkit.org/changeset/148614) getAttribute does not behave correctly for mixed-case attributes on HTML elements
+    - [148597](http://trac.webkit.org/changeset/148597) execCommand("RemoveFormat") might remove format after the selection
+    - [143386](http://trac.webkit.org/changeset/143386) Support both MutationObserver and WebKitMutationObserver
+    - [142701](http://trac.webkit.org/changeset/142701) [iOS] Enable PAGE_VISIBILITY_API
