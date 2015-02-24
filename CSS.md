@@ -1,0 +1,119 @@
+### CSS Generic
+- latest
+    - [175421](http://trac.webkit.org/changeset/175421) Remove webkit prefix from CSS columns
+        - `-webkit-column-*` unprefixed to `column-*`
+    - [174191](http://trac.webkit.org/changeset/174191) Add support for midpoint to CSS gradients
+    - [172711](http://trac.webkit.org/changeset/172711) calc() doesn't work for SVG CSS properties
+    - [172620](http://trac.webkit.org/changeset/172620) Preserve editing style for `-webkit-tap-highlight-color` on all ports that enable ENABLE_TOUCH_EVENTS
+    - [172192](http://trac.webkit.org/changeset/172192) Implement parsing for CSS scroll snap points
+    - [172033](http://trac.webkit.org/changeset/172033) Fixing calc() parameter parsing in cubic-bezier functions
+    - [173572](http://trac.webkit.org/changeset/173572) Unprefix the flexbox CSS properties.
+    - [173295](http://trac.webkit.org/changeset/173295) border-radius should not force layer backing store.
+    - [173294](http://trac.webkit.org/changeset/173294) CSS filter on a compositing layer should not cause unncessary backing store allocation.
+- WebKit 600.1.4 (iOS 8 相当)
+    - [172524](http://trac.webkit.org/changeset/172524) [Text] Add rendering support for the none value of text-justify property.
+    - [172220](http://trac.webkit.org/changeset/172220) Compile scrollbar pseudoclass css selectors.
+    - [171886](http://trac.webkit.org/changeset/171886) [Font Loading] Rename document.fontloader to document.fonts
+    - [171690](http://trac.webkit.org/changeset/171690) [Font Loading] Update Font Loading Code.
+    - [170746](http://trac.webkit.org/changeset/170746) [iOS] Removing an element with CSS `-webkit-overflow-scrolling:` touch breaks subsequent touch events.
+    - [170690](http://trac.webkit.org/changeset/170690) Improve behavior of `position:sticky` on zoomed pages
+    - [170568](http://trac.webkit.org/changeset/170568) [iOS][WK2] position:fixed inside accelerated overflow:scroll is jumpy.
+    - [170541](http://trac.webkit.org/changeset/170541) [iOS][WK2] Fix touch-scrollable elements with overflow:scroll on just one axis, and RTL scrolling.
+    - [170307](http://trac.webkit.org/changeset/170307) [Clip] CSS clip property should make layers non-opaque
+    - [170198](http://trac.webkit.org/changeset/170198) [WK2] Make -webkit-overflow-scrolling:touch work in iframes (breaks MSWord previews)
+    - [169474](http://trac.webkit.org/changeset/169474) [Mac] Support `-apple-system-font` on OS X. Guard on both family names: `-apple-system-font` and `-webkit-system-font`
+    - [169430](http://trac.webkit.org/changeset/169430) [iOS][WK2] Improve behavior of position:fixed inside accelerated overflow-scroll
+    - [169408](http://trac.webkit.org/changeset/169408) [iOS][WK2] Prepare for position:sticky support inside accelerated overflow-scroll with WK2
+    - [169407](http://trac.webkit.org/changeset/169407) vw/vh units used as font/line-height values don't scale with the viewport
+    - [169223](http://trac.webkit.org/changeset/169223) [iOS] Enable `-apple-system-` styled elements to respond to system font size changes.
+    - [169024](http://trac.webkit.org/changeset/169024) Input `::selection` pseudo class does not work leading to hidden selection
+    - [168440](http://trac.webkit.org/changeset/168440) [iOS] Acclerated `-webkit-overflow-scrolling` broken in WK1
+    - [168190](http://trac.webkit.org/changeset/168190) [iOS][WK2] Don't create backing store for `-webkit-overflow-scrolling:touch` that can't scroll
+    - [168119](http://trac.webkit.org/changeset/168119) [Render] Don't always make backing store for `-webkit-backface-visibility:hidden`
+    - [167749](http://trac.webkit.org/changeset/167749) [iOS][WK2] Missing content inside long `-webkit-overflow-scrolling:touch`
+    - [167740](http://trac.webkit.org/changeset/167740) [iOS][WK2] Make `-webkit-overflow-scrolling:touch` work
+    - [166967](http://trac.webkit.org/changeset/166967) [SVG] Fix CSS transform handling when zoomed
+    - [166883](http://trac.webkit.org/changeset/166883) Split CSS Selectors pseudo class and pseudo elements
+    - [166860](http://trac.webkit.org/changeset/166860) [calc] Rework CSS calc logic, fixing some reference count mistakes in Length
+    - [164629](http://trac.webkit.org/changeset/164629) Switch from prefixed CSS gradient to unprefixed. `-webkit-linear-gradient` → `linear-gradient`
+    - [164526](http://trac.webkit.org/changeset/164526) Inner text element should not use `-webkit-user-modify`
+    - [164501](http://trac.webkit.org/changeset/164501) Disallow the use of `-webkit-user-modify` on shadow pseudo elements
+    - [164120](http://trac.webkit.org/changeset/164120) [iOS][WK2] Cannot scroll to the bottom of the page when the keyboard is on the screen
+    - [164115](http://trac.webkit.org/changeset/164115) Implement `text-decoration-skip:auto`
+    - [164061](http://trac.webkit.org/changeset/164061) css3-text Support `-webkit-text-decoration-skip:` objects
+    - [163919](http://trac.webkit.org/changeset/163919) [iOS][WK2] Support WebSelections in WK2 on iOS.
+    - [163916](http://trac.webkit.org/changeset/163916) Convert `position:fixed` property to `position:absolute` upon copy
+    - [163840](http://trac.webkit.org/changeset/163840) Update `-webkit-aspect-ratio` property to have constraining keywords. `-webkit-aspect-ratio`
+    - [163764](http://trac.webkit.org/changeset/163764) `-webkit-clip-path` should support fill, stroke, view-box keywords
+    - [163560](http://trac.webkit.org/changeset/163560) Remove `display:run-in` support.
+    - [163359](http://trac.webkit.org/changeset/163359) Remove the CSS `@host` rule.
+    - [163263](http://trac.webkit.org/changeset/163263) Remove StyleScopeResolver
+    - [163165](http://trac.webkit.org/changeset/163165) Fix table sizing when `max-width` is used.
+    - [163157](http://trac.webkit.org/changeset/163157) [iOS][WK2] Some fixed position elements disappear in WK2 on iOS
+    - [162644](http://trac.webkit.org/changeset/162644) Remove CSS Custom Filters code and tests
+    - [162582](http://trac.webkit.org/changeset/162582) [iOS][WK2] Support WebSelections in WK2 on iOS. `::selection`
+    - [162213](http://trac.webkit.org/changeset/162213) Add rendering support for `-webkit-text-align-last`
+    - [162207](http://trac.webkit.org/changeset/162207) Unprefix `text-emphasis` CSS properties
+    - [162084](http://trac.webkit.org/changeset/162084) Remove the CSS selector profiler.
+    - [161696](http://trac.webkit.org/changeset/161696) `word-spacing` property does not obey percentages
+    - [161628](http://trac.webkit.org/changeset/161628) Add support for blendmode to Core Animation layer. `-webkit-blend-mode: ...`
+    - [159842](http://trac.webkit.org/changeset/159842) Remove feature: CSS variables. The feature is unmaintained and it is getting in the way of refactoring. 
+    - [159591](http://trac.webkit.org/changeset/159591) Implement CSS `-webkit-alt` property (text alternative for generated content pseudo-elements `::before` and `::after`)
+    - [159030](http://trac.webkit.org/changeset/159030) Implement `white-space` property on simple line layout path. `white-space:pre-wrap`
+    - [158389](http://trac.webkit.org/changeset/158389) Move CSS3 text decoration implementation behind ENABLE(CSS3_TEXT_DECORATION)
+    - [156391](http://trac.webkit.org/changeset/156391) [Masking] Implement luminance masking
+    - [155546](http://trac.webkit.org/changeset/155546) REGRESSION (143483): `overflow:hidden` doesn't quash big repaints from `text-indent: -9999px`
+    - [155240](http://trac.webkit.org/changeset/155240) [Filter][CSS Animation] Interpolate between CSS `filter()` and cached images
+    - [155179](http://trac.webkit.org/changeset/155179) [Filter][CSS Animation] Allow string as image reference on `filter()`
+    - [154909](http://trac.webkit.org/changeset/154909) [CSS Animation] Animations should use double for key values, not floats (WebKit 537.67)
+    - [154906](http://trac.webkit.org/changeset/154906) [Filter][CSS Animation] Image `filter()` function
+    - [154875](http://trac.webkit.org/changeset/154875) [Masking] `-webkit-mask-repeat:` space does not work
+    - [154858](http://trac.webkit.org/changeset/154858) Implement `object-fit` CSS property
+    - [154742](http://trac.webkit.org/changeset/154742) [Masking] Add `-webkit-mask-source-type` shorthand property.
+    - [154711](http://trac.webkit.org/changeset/154711) 100% cpu usage for `transition: opacity` animation
+    - [154497](http://trac.webkit.org/changeset/154497) [HIDPI] Fix srcset's image candidate algorithm when DPR exceeds all candidates
+    - [154430](http://trac.webkit.org/changeset/154430) [Filter] Setting `-webkit-filter:` in :active selector causes failure to redraw
+    - [154375](http://trac.webkit.org/changeset/154375) [Canvas] Pass an image orientation data to CanvasRenderingContext2D#drawImage()
+    - [154338](http://trac.webkit.org/changeset/154338) Implement CSS3 `text-decoration` shorthand
+    - [154174](http://trac.webkit.org/changeset/154174) [Masking] Add `-webkit-mask-source-type` property, with auto, alpha and luminance values
+    - [154133](http://trac.webkit.org/changeset/154133) [Filter] `-webkit-filter()` Implement CSS Image filter() function
+    - [154081](http://trac.webkit.org/changeset/154081) [Exclusions] Minimal support for using an image to define a shape
+    - [153624](http://trac.webkit.org/changeset/153624) [HIDPI] Implement img element's srcset attribute
+- WebKit 537.51 (iOS 7 相当)
+    - [152653](http://trac.webkit.org/changeset/152653) [SVG] Text with `text-overflow:ellipsis` and an SVG font do not render correctly
+    - [152185](http://trac.webkit.org/changeset/152185) `-webkit-line-break: after-white-space` sometimes truncates DOM on copy and paste
+    - [151622](http://trac.webkit.org/changeset/151622) `-webkit-backface-visibility` on a parent element stops `background-position` from updating
+    - [151565](http://trac.webkit.org/changeset/151565) Updating the `-webkit-background-blend-mode` property dynamically does not trigger a redraw of the element.
+    - [151549](http://trac.webkit.org/changeset/151549) Setting `overflow:hidden` on position:absolute does not repaint hidden content
+    - [151510](http://trac.webkit.org/changeset/151510) Skipping `{}`, `()` and `[]` blocks while error recovering in CSS
+    - [151110](http://trac.webkit.org/changeset/151110) [Filter] REGRESSION (r143070): Overflow:scroll content does not get clipped properly when the parent box has CSS3 filter on.
+    - [150941](http://trac.webkit.org/changeset/150941) ` -webkit-text-underline-position` should not be inherited
+    - [150862](http://trac.webkit.org/changeset/150862) [CSS Animation] Animations do not restart after exiting page cache
+    - [150776](http://trac.webkit.org/changeset/150776) [var] `-webkit-var` prefix is case-sensitive
+    - [150775](http://trac.webkit.org/changeset/150775) `drop-shadow` filter with `overflow:hidden` child misbehaves.
+    - [150631](http://trac.webkit.org/changeset/150631) REGRESSION (r150399): Scrollbar missing for all overflow scroll
+    - [150387](http://trac.webkit.org/changeset/150387) [Exclusions] Add CSS parsing support for image URI `shape-inside` and `shape-outside` values
+    - [150239](http://trac.webkit.org/changeset/150239) [Transition] Regression: Event#stopPropagation() does not halt bubbling for webkitTransitionEnd
+    - [150207](http://trac.webkit.org/changeset/150207) [var] CSS Variables are case-sensitive
+    - [150136](http://trac.webkit.org/changeset/150136) text-decoration-line now accepts "blink" as valid value
+    - [150070](http://trac.webkit.org/changeset/150070) Remove `::-webkit-distributed()`
+    - [150039](http://trac.webkit.org/changeset/150039) [Flex] Regressions in flexbox layout caused by the flexing optimizations.
+    - [149740](http://trac.webkit.org/changeset/149740) [var] Allow blank spaces before colon (:) on CSS variable definition
+    - [149576](http://trac.webkit.org/changeset/149576) [CSS Animation] Animations and Transitions should not start when globally suspended
+    - [149288](http://trac.webkit.org/changeset/149288) [CSS Animation] Animate clip `rect()` between different Length types
+    - [149106](http://trac.webkit.org/changeset/149106) [CSS Animation] CSS parser: Add error recovery while parsing `@-webkit-keyframes` key values.
+    - [148658](http://trac.webkit.org/changeset/148658) Rendering `-webkit-hanging` value for `text-indent` from css3-text
+    - [148582](http://trac.webkit.org/changeset/148582) [Exclusions] polygon `shape-inside` layout fails
+    - [148414](http://trac.webkit.org/changeset/148414) Parsing `-webkit-hanging` value for `text-indent` from css3-text
+    - [148208](http://trac.webkit.org/changeset/148208) Use CSS4 `image-rendering` to determing image scaling quality
+    - [147513](http://trac.webkit.org/changeset/147513) Rendering `-webkit-each-line` value for `text-indent` from css3-text
+    - [147295](http://trac.webkit.org/changeset/147295) Text representation of pseudo elements, `::-webkit-distributed`, is wrong in `CSSSelector::selectorText()`.
+    - [147245](http://trac.webkit.org/changeset/147245) `min-width`, `max-width` of `min-content`, `max-content` don't work correctly if width is specified
+    - [146684](http://trac.webkit.org/changeset/146684) [Flex] REGRESSION (r146272): layout issues for flex boxes that have `-webkit-flex-wrap:` wrap
+    - [146622](http://trac.webkit.org/changeset/146622) [Flex] REGRESSION: `-webkit-box-reflect` does not show on video elements
+    - [146408](http://trac.webkit.org/changeset/146408) Parsing `-webkit-each-line` value for `text-indent` from css3-text
+    - [146104](http://trac.webkit.org/changeset/146104) Add rendering support for `-webkit-text-underline-position`
+    - [145785](http://trac.webkit.org/changeset/145785) Add support for `text-decoration-color`
+    - [143419](http://trac.webkit.org/changeset/143419) 'round' not implemented in `border-image-repeat`
+    - [142904](http://trac.webkit.org/changeset/142904) Support the `ch` unit from css3-values
+    - [142739](http://trac.webkit.org/changeset/142739) Implement css-conditional's CSS.supports(), `@supports`
