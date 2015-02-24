@@ -4,18 +4,18 @@
     - [iOS 8.0.2 to iOS 8.1.0](iOS8.0.2_iOS8.1.0)
     - [iOS 8.0.0 to iOS 8.0.2](iOS8.0.0_iOS8.0.2)
 - Develop
-    - [WebInspector](WebInspector)
+    - [Web Inspector](WebInspector)
 - Hardware
     - [Battery](Battery)
-    - [GamePad](GamePad)
+    - [Game Pad](GamePad)
     - [Vibration](Vibration)
 - HTML5
-    - [WebCrypto](WebCrypto)
-    - [WebReplay](WebReplay)
-    - [WebTiming](WebTiming)
+    - [Web Crypto](WebCrypto)
+    - [Web Replay](WebReplay)
+    - [Web Timing](WebTiming)
     - [WebWorkers](WebWorkers)
-    - [PointerLock](PointerLock)
-    - [WebNotification](WebNotification)
+    - [Pointer Lock](PointerLock)
+    - [Web Notification](WebNotification)
 - JavaScript
     - [JavaScript](JavaScript)
     - [Promises](Promises)
