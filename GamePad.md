@@ -1,4 +1,4 @@
-### Game Pad API
+### Game Pad
 - WebKit 600.1.4 (iOS 8 相当)
     - [170957](http://trac.webkit.org/changeset/170957) Fire connected/disconnected events for Gamepads.
     - [170911](http://trac.webkit.org/changeset/170911) DOMWindows should register themselves with the GamepadManager when they have event listeners
