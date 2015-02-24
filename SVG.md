@@ -1,0 +1,32 @@
+### SVG
+- WebKit 600.1.4 (iOS 8 相当)
+    - [170433](http://trac.webkit.org/changeset/170433) [CSS][Canvas] Add all blend modes to feBlend. feBlend should support all blend modes from CSS and Canvas
+    - [169689](http://trac.webkit.org/changeset/169689) Subpixel rendering] Mask with transformed text does not render.
+    - [169591](http://trac.webkit.org/changeset/169591) Lists styled with SVG fonts are not rendered as expected
+    - [169522](http://trac.webkit.org/changeset/169522) getBBox() returns (0,0) when width or height is zero.
+    - [169368](http://trac.webkit.org/changeset/169368) Remove special case for transparent SVG root layers
+    - [169118](http://trac.webkit.org/changeset/169118) Only set title on SVG documents
+    - [168915](http://trac.webkit.org/changeset/168915) element may reference arbitrary DOM element before running its insertion logic
+    - [168674](http://trac.webkit.org/changeset/168674) root element accepts background color but fails to repaint it
+    - [168651](http://trac.webkit.org/changeset/168651) `<svg>` with opacity and compositing double-applies its opacity
+    - [168645](http://trac.webkit.org/changeset/168645) outline property is broken and inefficient
+    - [168358](http://trac.webkit.org/changeset/168358) [SVG2] Share "on"- event attributes with HTMLElement
+    - [168350](http://trac.webkit.org/changeset/168350) Adapt inline SVG sizing behavior to Firefox and Blink
+    - [168313](http://trac.webkit.org/changeset/168313) [SVG2] tabindex support in SVG2
+    - [164294](http://trac.webkit.org/changeset/164294) [CSS Blending] Add -webkit-blend-mode support for SVG.
+    - [163453](http://trac.webkit.org/changeset/163453) SVG preserveAspectRatio=none is not honored.
+    - [163440](http://trac.webkit.org/changeset/163440) Remove ENABLE(SVG) guards
+    - [163286](http://trac.webkit.org/changeset/163286) Fix context save/restore mistake spotted in SVGInlineTextBox::paintTextWithShadows
+    - [162438](http://trac.webkit.org/changeset/162438) Fix SVG animations which set rx or ry attributes
+    - [161964](http://trac.webkit.org/changeset/161964) Background-blend-mode doesn't work for an element with an SVG image as background and border-style or padding set.
+    - [159559](http://trac.webkit.org/changeset/159559) Cannot animate "points" attribute for <svg:polygon>
+    - [156393](http://trac.webkit.org/changeset/156393) Support kerning with SVG web fonts
+    - [155178](http://trac.webkit.org/changeset/155178) Support SVG filters on -webkit-filter() function
+    - [154896](http://trac.webkit.org/changeset/154896) SVG error parsing empty path
+- WebKit 537.51 (iOS 7 相当)
+    - [152167](http://trac.webkit.org/changeset/152167) Introduce SVGGraphicsElement IDL interface
+    - [152105](http://trac.webkit.org/changeset/152105) [IOS] crash while navigating with SVG
+    - [152020](http://trac.webkit.org/changeset/152020) Speed up SVG sprites by only painting the source rect in SVGImage::draw
+    - [151525](http://trac.webkit.org/changeset/151525) Fix crashes due to failed ImageBuffer allocation. `SVGImage::drawPatternForContainer()`
+    - [151265](http://trac.webkit.org/changeset/151265) SVG objects are misplaced when SVG root has CSS transform.
+    - [146515](http://trac.webkit.org/changeset/146515) SVG text path referencing parent text infinite loops
