@@ -1,0 +1,28 @@
+### ES6
+- WebKit 600.1.4 (iOS 8 相当)
+    - [170517](http://trac.webkit.org/changeset/170517) [iOS] iOS 8 beta 2 ES6 'Set' clear() broken.
+    - [169751](http://trac.webkit.org/changeset/169751) In a certain app state, Array.prototype.filter() returns incorrect results
+    - [169598](http://trac.webkit.org/changeset/169598) ArrayIterator should not be exposed in Safari 8
+    - [169162](http://trac.webkit.org/changeset/169162) Array.prototype.find and findIndex should skip holes
+    - [167797](http://trac.webkit.org/changeset/167797) Implement Array.prototype.find()
+    - [167380](http://trac.webkit.org/changeset/167380) Simple ES6 feature: `Array.prototype.fill`
+    - [167189](http://trac.webkit.org/changeset/167189) Math.fround() should be an intrinsic
+    - [165795](http://trac.webkit.org/changeset/165795) Implement Math.hypot
+    - [165047](http://trac.webkit.org/changeset/165047) Implement Number.prototype.clz()
+    - [160876](http://trac.webkit.org/changeset/160876) Implement ArrayBuffer.isView
+    - [159031](http://trac.webkit.org/changeset/159031) Implement Set iterators
+    - [159008](http://trac.webkit.org/changeset/159008) Add Map Iterators
+    - [158929](http://trac.webkit.org/changeset/158929) Map.forEach crashes on deleted values
+    - [158793](http://trac.webkit.org/changeset/158793) Support iteration of the Arguments object. `for (... of arguments)`
+    - [158401](http://trac.webkit.org/changeset/158401) Implement basic ES6 Math functions
+    - [157545](http://trac.webkit.org/changeset/157545) Implement ES6 spread operator. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator
+    - [156791](http://trac.webkit.org/changeset/156791) Implement Array key, value and entries iterators
+    - [156785](http://trac.webkit.org/changeset/156785) [Destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) Implement prefixed-destructuring assignment. `var [a, b] = [b, a];`
+    - [156910](http://trac.webkit.org/changeset/156910) Support `for-of syntax
+    - [155473](http://trac.webkit.org/changeset/155473) Support WeakMap
+    - [155008](http://trac.webkit.org/changeset/155008) Support structured clone of Map and Set
+    - [154916](http://trac.webkit.org/changeset/154916) Implement ES6 Set class
+    - [154861](http://trac.webkit.org/changeset/154861) Implement ES6 Map object
+    - [154630](http://trac.webkit.org/changeset/154630) Object.defineProperty should be able to create a PropertyDescriptor where m_attributes == 0
+- WebKit 537.51 (iOS 7 相当)
+    - [149159](http://trac.webkit.org/changeset/149159) Add support for Math.imul
