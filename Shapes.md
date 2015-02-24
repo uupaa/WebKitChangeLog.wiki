@@ -1,0 +1,14 @@
+### CSS Shapes
+- WebKit 600.1.4 (iOS 8 相当)
+    - [169606](http://trac.webkit.org/changeset/169606) Image lifetime is not properly handled for gradient shapes
+    - [169604](http://trac.webkit.org/changeset/169604) Fix off by one in creating a RasterShape
+    - [167518](http://trac.webkit.org/changeset/167518) Add parsing support for gradients
+    - [167132](http://trac.webkit.org/changeset/167132) inset args and radial args should serialize to the simplest form
+    - [166790](http://trac.webkit.org/changeset/166790) Simplify Polygon implementation
+    - [161980](http://trac.webkit.org/changeset/161980) Shape images are now `<image>` types, not just URIs
+    - [158044](http://trac.webkit.org/changeset/158044) CORS-enabled fetch for shape image values
+    - [154152](http://trac.webkit.org/changeset/154152) Add support for `-webkit-shape-outside:` image values
+- WebKit 537.51 (iOS 7 相当)
+    - [152122](http://trac.webkit.org/changeset/152122) New positioning model: basic support for rectangle shape-outside
+    - [151517](http://trac.webkit.org/changeset/151517) rectangle and inset-rectangle do not properly handle rx and ry
+    - [150904](http://trac.webkit.org/changeset/150904) Support parsing inset-rectangle shapes
