@@ -1,0 +1,13 @@
+### Promises
+- latest
+    - [173681](http://trac.webkit.org/changeset/173681) Drop Promise.cast.
+- WebKit 600.1.4 (iOS 8 相当)
+    - [164722](http://trac.webkit.org/changeset/164722) ENABLE_PROMISES is improperly specified as ENABLE_PROMISE in Features.pm
+    - [164396](http://trac.webkit.org/changeset/164396) Convert Promise.prototype.catch to be a built-in
+    - [161365](http://trac.webkit.org/changeset/161365) Implement Promise.all()
+    - [161330](http://trac.webkit.org/changeset/161330) Implement Promise.race()
+    - [161241](http://trac.webkit.org/changeset/161241) Update Promises to the → https://github.com/domenic/promises-unwrapping spec
+    - [158317](http://trac.webkit.org/changeset/158317) Add a way to fulfill promises from DOM code
+    - [154847](http://trac.webkit.org/changeset/154847) Add ENABLE guards for Promises
+    - [154670](http://trac.webkit.org/changeset/154670) Revert "Add support for Promises"
+    - [154629](http://trac.webkit.org/changeset/154629) Add support for Promises
