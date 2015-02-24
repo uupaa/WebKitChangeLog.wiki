@@ -1,4 +1,4 @@
-### CSS Generic
+### CSS
 - latest
     - [175421](http://trac.webkit.org/changeset/175421) Remove webkit prefix from CSS columns
         - `-webkit-column-*` unprefixed to `column-*`
