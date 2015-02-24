@@ -1,0 +1,47 @@
+- iOS 8.0 ▶ 8.0.2 の差分
+    - [JavaScript](#javascirpt)
+        - [173851](http://trac.webkit.org/changeset/173851) [Cocoa] Add UI delegate callback when window.close() is called
+        - [173839](http://trac.webkit.org/changeset/173839) Simple ES6 feature: Number constructor extras.
+            - Number.EPSILON
+            - Number.MAX_SAFE_INTEGER
+            - Number.MIN_SAFE_INTEGER
+            - Number.isFinite
+            - Number.isInteger
+            - Number.parseFloat
+            - Number.parseInt
+        - [173761](http://trac.webkit.org/changeset/173761) Simple ES6 feature:String prototype additions.
+            - String#startWith
+            - String#endWith
+            - String#contains
+    - [WebGL](#webgl)
+        - [173776](http://trac.webkit.org/changeset/173776) Multithreaded WebGL is a bad idea - remove it.
+        - [173323](http://trac.webkit.org/changeset/173323) Increase number of maximum active WebGL contexts.
+    - [IndexedDB](#indexeddb)
+        - [173324](http://trac.webkit.org/changeset/173324) IDB version changed events should have a valid eventType().
+    - [WebAudio](#webaudio)
+        - [172816](http://trac.webkit.org/changeset/172816) WebAudio FFT analysis uses incorrect scaling.
+    - [Canvas](#canvas)
+        - [172871](http://trac.webkit.org/changeset/172871) Google Canvas2D maps are too slow and uncontrollable with Safari with full screen mode.
+    - [HTML](#html)
+        - [172989](http://trac.webkit.org/changeset/172989) FileReader cannot read files selected with `<input type="file">` in iOS 8
+        - [172914](http://trac.webkit.org/changeset/172914) Merge r172317 - HTML `<sub>` and `<sup>` elements do not work in some 64-bit builds.
+    - [Render](#render)
+        - [172832](http://trac.webkit.org/changeset/172832) overflow:scroll elements should support rubber-banding.
+        - [172797](http://trac.webkit.org/changeset/172797) Dashed/dotted borders do not paint.
+    - [CSS](#css-generic)
+        - [173572](http://trac.webkit.org/changeset/173572) Unprefix the flexbox CSS properties.
+        - [173294](http://trac.webkit.org/changeset/173294) CSS filter on a compositing layer should not cause unncessary backing store allocation.
+    - [CSS Selector](#css-selector)
+        - [173328](http://trac.webkit.org/changeset/173328) Update the current matching of :read-only and :read-write to the latest spec.
+        - [172833](http://trac.webkit.org/changeset/172833) REGRESSION: CSS not() selector does not work when it appears after or within @supports.
+        - [172826](http://trac.webkit.org/changeset/172826) Implement the :placeholder-shown pseudo-class from Selectors Level 4.
+    - [Promise](#promise)
+        - [173681](http://trac.webkit.org/changeset/173681) Drop Promise.cast.
+    - [Blink](#blink)
+        - [172883](http://trac.webkit.org/changeset/172883) Remove LevelDB.
+    - [XMLHttpRequest](#xmlhttprequest)
+        - [173254](http://trac.webkit.org/changeset/173254) XMLHttpRequest always defaults Content-Type to application/xml, while it should depend on data type
+    - [WebSotcket](#websocket)
+        - [173848](http://trac.webkit.org/changeset/173848) WebSocket crash when a connection is closed from server side.
+    - [Other](#other)
+        - [173651](http://trac.webkit.org/changeset/173651) Add [Wayland](http://ja.wikipedia.org/wiki/Wayland)Display.
