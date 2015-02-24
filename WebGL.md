@@ -1,0 +1,56 @@
+### WebGL
+- latest
+    - [174915](http://trac.webkit.org/changeset/174915) Use glFinish instead of glFlush when drawing WebGL output to screen.
+    - [174855](http://trac.webkit.org/changeset/174855) Calling glReadPixels with BGRA format on an NVIDIA machine with an opaque context returns the wrong alpha values.
+    - [174744](http://trac.webkit.org/changeset/174744) glReadPixels on NVIDIA cards returns the wrong values for the alpha channel when alpha is off.
+    - [174414](http://trac.webkit.org/changeset/174414) Safari 8 on OSX 10.10 does not run WebGL in Retina HiDPI mode.
+    - [173776](http://trac.webkit.org/changeset/173776) Multithreaded WebGL is a bad idea - remove it.
+    - [173323](http://trac.webkit.org/changeset/173323) Increase number of maximum active WebGL contexts.
+- WebKit 600.1.4 (iOS 8 相当)
+    - [170718](http://trac.webkit.org/changeset/170718) Fix crash when glsl expressions are too complex.
+    - [170849](http://trac.webkit.org/changeset/170849) [iOS] Fix crash with too many nested glsl functions.
+    - [170295](http://trac.webkit.org/changeset/170295) [iOS] Fix video in WebGL.
+    - [170285](http://trac.webkit.org/changeset/170285) [iOS] Use WebGLLayer rather than PlatformLayer in GraphicsContext3D
+    - [170271](http://trac.webkit.org/changeset/170271) WebGL layer may use GC3D after free with remote layer hosting
+    - [170128](http://trac.webkit.org/changeset/170128) [iOS] Fixed WEBGL_compressed_texture_pvrtc.
+    - [169730](http://trac.webkit.org/changeset/169730) [iOS] Fix EXT_shader_texture_lod.
+    - [169714](http://trac.webkit.org/changeset/169714) [iOS] Implement OES_vertex_array_object for iOS.
+    - [169654](http://trac.webkit.org/changeset/169654) [iOS] Float texture extension has a slightly different name
+    - [169601](http://trac.webkit.org/changeset/169601) Enable WebGL on Windows.
+    - [168639](http://trac.webkit.org/changeset/168639) Implement EXT_shader_texture_lod in WebGL.
+    - [167126](http://trac.webkit.org/changeset/167126) need error checking after texture uploads
+    - [167109](http://trac.webkit.org/changeset/167109) need error checking after texture and buffer uploads in some cases
+    - [166563](http://trac.webkit.org/changeset/166563) Enable MSAA support for WebGL Canvas
+    - [164607](http://trac.webkit.org/changeset/164607) Disabled WebGL on WinCairo. WebGL has not worked on WinCairo since [r163079](http://trac.webkit.org/changeset/163079)
+    - [164468](http://trac.webkit.org/changeset/164468) Remove unused chromium stuff in Extensions3D
+    - [163646](http://trac.webkit.org/changeset/163646) doesn't update with remotely hosted layers
+    - [163181](http://trac.webkit.org/changeset/163181) Guard GLContextEGL::platformContext() with USE(3D_GRAPHICS)
+    - [163127](http://trac.webkit.org/changeset/163127) WebGL load policy should be queried for the top level document.
+    - [162565](http://trac.webkit.org/changeset/162565) Implement ANGLE_instanced_arrays
+    - [162085](http://trac.webkit.org/changeset/162085) Validation function for compressed formats incorrect
+    - [162031](http://trac.webkit.org/changeset/162031) WebGLRenderingContext::validateCompressedTexDimensions improperly calculates values
+    - [162000](http://trac.webkit.org/changeset/162000) Add support for handling WebGL load policies.
+    - [161907](http://trac.webkit.org/changeset/161907) Invalid range checking in WebGLRenderingContext::validateTexFuncLevel
+    - [161789](http://trac.webkit.org/changeset/161789) Revise typed array implementations to match ECMAScript and WebGL Specification
+    - [161702](http://trac.webkit.org/changeset/161702) Revise typed array implementations to match ECMAScript and WebGL Specification
+    - [161693](http://trac.webkit.org/changeset/161693) iOS doesn't have `<OpenGL/gl.h>` fix iOS build.
+    - [161688](http://trac.webkit.org/changeset/161688) Implement OES texture half float linear
+    - [161684](http://trac.webkit.org/changeset/161684) Correct uniform input validation for texture sampler uniform
+    - [161274](http://trac.webkit.org/changeset/161274) Revise WebGL DataView test to match ECMAScript Draft Specification
+    - [160567](http://trac.webkit.org/changeset/160567) Check for global variable precision mismatch between vertex and fragment shaders.
+    - [160119](http://trac.webkit.org/changeset/160119) Support for texImage2D of type HALF_FLOAT_OES
+    - [160030](http://trac.webkit.org/changeset/160030) Implement OES texture float linear
+    - [157843](http://trac.webkit.org/changeset/157843) Implement a software rendering option on Mac
+    - [157647](http://trac.webkit.org/changeset/157647) Unable to upload <img src="foo.svg"> as WebGL texture
+    - [157138](http://trac.webkit.org/changeset/157138) Support unprefixed WebGL context creation
+    - [156352](http://trac.webkit.org/changeset/156352) Implement symbol name hashing for WebGL shaders
+    - [155409](http://trac.webkit.org/changeset/155409) Allow multithreaded OpenGL contexts
+    - [155379](http://trac.webkit.org/changeset/155379) Enable WebGL for OS X nightlies
+    - [155189](http://trac.webkit.org/changeset/155189) WebGL rendering is slow.
+    - [154793](http://trac.webkit.org/changeset/154793) CoreGraphics can provide greyscale image data
+- WebKit 537.51 (iOS 7 相当)
+    - [152531](http://trac.webkit.org/changeset/152531) REGRESSION(r151957): WebGL textures do not show
+    - [151226](http://trac.webkit.org/changeset/151226) Support using GLContext from multiple threads
+    - [146820](http://trac.webkit.org/changeset/146820) WEBGL_compressed_texture_pvrtc needs implementation
+    - [146795](http://trac.webkit.org/changeset/146795) Enabled canvas.getContext("webgl") on Desktop Chrome
+    - [144535](http://trac.webkit.org/changeset/144535) Support for texImage2D of type HALF_FLOAT_OES with ArrayBufferView.
