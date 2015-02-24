@@ -1,4 +1,6 @@
 ### WebStorage
+- latest
+    - [176794](http://trac.webkit.org/changeset/176794) Add a way to delete local storage origins modified after a given date
 - WebKit 600.1.4 (iOS 8 相当)
     - [171661](http://trac.webkit.org/changeset/171661) [WK2] Crash when accessing window.localStorage after calling window.close()
     - [170471](http://trac.webkit.org/changeset/170471) Don't allow sudden termination while writing to local storage.

@@ -1,5 +1,7 @@
 ### WebAudio
-- WebKit latest
+- latest
+    - [176403](http://trac.webkit.org/changeset/176403) Add a way to mute an AudioContext.
+    - [176311](http://trac.webkit.org/changeset/176311) start/stop method for AudioBufferSourceNodes and OscillatorNodes can take no args
     - [172816](http://trac.webkit.org/changeset/172816) WebAudio FFT analysis uses incorrect scaling.
     - [172657](http://trac.webkit.org/changeset/172657) [MSE] Implement a maximum buffer size for SourceBuffer
 - WebKit 600.1.4 (iOS 8 相当)

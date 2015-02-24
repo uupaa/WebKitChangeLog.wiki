@@ -1,44 +1,63 @@
-### Canvas
+### Media/Video/Audio
 - latest
-    - [173709](http://trac.webkit.org/changeset/173709) Unreviewed. Use a power-of-2 image size instead so that WebGL tests won’t complain.
-    - [173591](http://trac.webkit.org/changeset/173591) CanvasRenderingContext2D should update the computed style while setting the font.
-    - [172871](http://trac.webkit.org/changeset/172871) Google Canvas2D maps are too slow and uncontrollable with Safari with full screen mode.
-        - Canvas のGPUアクセラレーションがOFFになる条件が変更。2048px 固定からOSが返すIOSurfaceGetPropertyMaximum の値になった
-        - https://developer.apple.com/library/mac/documentation/Miscellaneous/Reference/IOSurfaceAPI_header_reference/Reference/reference.html#//apple_ref/c/func/IOSurfaceGetPropertyMaximum
-        - http://answers.unity3d.com/questions/563094/mobile-max-texture-size.html
-        - これにより、2048px 以上の Canvas を生成すると GPUアクセラレーションモード を OFF に出来るというワークアラウンドな知識はもはや通用しない
+    - [177225](http://trac.webkit.org/changeset/177225) [MSE] Add support for SourceBuffer.mode
+    - [176714](http://trac.webkit.org/changeset/176714) [Media] Audio content shouldn't have fullscreen buttons, even if in a video element
+    - [176283](http://trac.webkit.org/changeset/176283) [iOS] allow host application to opt-out of alternate fullscreen
+    - [175794](http://trac.webkit.org/changeset/175794) Implement round-rect clipping on video elements
+    - [175777](http://trac.webkit.org/changeset/175777) [iOS] video is sometimes allowed to play from the background
+    - [172828](http://trac.webkit.org/changeset/172828) WebkitWebProcess crashing navigating away from ogg video element.
+    - [171973](http://trac.webkit.org/changeset/171973) Support both window and view based video fullscreen.
 - WebKit 600.1.4 (iOS 8 相当)
-    - [172723](http://trac.webkit.org/changeset/172723) Implement CanvasRenderingContext2D [direction](http://www.whatwg.org/specs/web-apps/current-work/multipage/scripting.html#dom-context-2d-direction) attribute
-    - [172119](http://trac.webkit.org/changeset/172119) [iOS] strokeRect does not honor lineJoin.
-    - [170872](http://trac.webkit.org/changeset/170872) [iOS] Turn on accelerated drawing for WebKit2 by default
-        - DEFAULT_ACCELERATED_DRAWING_ENABLED
-        - DEFAULT_CANVAS_USES_ACCELERATED_DRAWING
-    - [170675](http://trac.webkit.org/changeset/170675) [iOS] Subsampled JPEG images do not draw correctly via the canvas APIs.
-    - [169484](http://trac.webkit.org/changeset/169484) Remove redundant GraphicsContext::drawImage() function.
-    - [168092](http://trac.webkit.org/changeset/168092) Calling createPattern with a broken image must throw an invalidstate error
-    - [167451](http://trac.webkit.org/changeset/167451) Remove CANVAS_PATH where possible
-    - [167248](http://trac.webkit.org/changeset/167248) Optimize Canvas fill and drawImage with SourceIn, DestinationIn, SourceOut, and DestinationAtop using transparencyLayer.
-    - [167123](http://trac.webkit.org/changeset/167123) Optimize Canvas fill and drawImage with SourceIn, DestinationIn, SourceOut, and DestinationAtop using transparencyLayer.
-    - [166836](http://trac.webkit.org/changeset/166836) stroke and strokeRect with SourceIn, DestinationIn, SourceOut, DestinationAtop and Copy have errors
-    - [166746](http://trac.webkit.org/changeset/166746) lineDashOffset does not handle negative numbers correctly
-    - [166660](http://trac.webkit.org/changeset/166660) Enable the CANVAS_PATH feature for Windows.
-    - [166246](http://trac.webkit.org/changeset/166246) Implement ImageData constructors and WebWorkers exposure
-    - [165976](http://trac.webkit.org/changeset/165976) Canvas methods clip/fill/stroke should not except 0 argument
-    - [165927](http://trac.webkit.org/changeset/165927) Implement isPointInPath and isPointInStroke with Path2D argument
-    - [165910](http://trac.webkit.org/changeset/165910) Implement method addPath for Path2D. ` new Path2D().addPath(new Path2D())`
-    - [165651](http://trac.webkit.org/changeset/165651) Refactor Path to Path2D and remove currentPath
-    - [155596](http://trac.webkit.org/changeset/155596) Canvas fillText and measureText handle ideographic spaces differently
-    - [155137](http://trac.webkit.org/changeset/155137) Rename supportsContext to probablySupportsContext
-    - [154819](http://trac.webkit.org/changeset/154819) canvas drawing on itself doesn't work with accelerated canvas
-    - [154316](http://trac.webkit.org/changeset/154316) Canvas putImageData is not working as expected.  ImageBufferCairo::putImageArray didn't perform pre-multiply in case of zero alpha value.  If the alpha value is not 255, image data should always be pre-multiplied.
-    - [153961](http://trac.webkit.org/changeset/153961) memory corruption with putImageData and accelerated canvas.
+    - [172657](http://trac.webkit.org/changeset/172657) Implement a maximum buffer size for SourceBuffer.
+    - [171081](http://trac.webkit.org/changeset/171081) [iOS] Some videos play as inline audio-only content.
+    - [170815](http://trac.webkit.org/changeset/170815) [iOS] Prevent page zoom if it started in the video element
+    - [170485](http://trac.webkit.org/changeset/170485) [iOS] no need to deactivate audio session
+    - [170336](http://trac.webkit.org/changeset/170336) HTMLMediaElement seek algorithm should allow cancelling previous seeks.
+    - [170075](http://trac.webkit.org/changeset/170075) [Audio][iOS][Background] enable background audio in WK2
+    - [169743](http://trac.webkit.org/changeset/169743) [MediaStream] Add getTracks() support to MediaStream.
+    - [169611](http://trac.webkit.org/changeset/169611) [MediaStream] MediaStream.addTrack should not check for tracks ended state.
+    - [169596](http://trac.webkit.org/changeset/169596) [iOS] allow UA to specify network interface
+    - [168169](http://trac.webkit.org/changeset/168169) [Video] Pause playback on exit fullscreen when inline playback not allowed.
+    - [168125](http://trac.webkit.org/changeset/168125) [Video][Audio][iOS] audio and video should automatically play to active external device
+    - [168075](http://trac.webkit.org/changeset/168075) [Video][iOS] do not pause video when entering background while playing to external device
+    - [167962](http://trac.webkit.org/changeset/167962) [Video][Mac][iOS] Support caption activation via JS webkitHasClosedCaptions method
+        - document.createElement("video").webkitClosedCaptionsVisible
+        - document.createElement("video").webkitHasClosedCaptions
+    - [167750](http://trac.webkit.org/changeset/167750) [Video][MediaStream] Implement MediaStream active attribute
+    - [167670](http://trac.webkit.org/changeset/167670) [Vidoe][Mac] Begin implementation of video using Media Foundation.
+    - [167282](http://trac.webkit.org/changeset/167282) [Mac] video.currentTime is sometimes negative.
+    - [167153](http://trac.webkit.org/changeset/167153) [Video][iOS][WK2] Videos should animate into and out of fullscreen.
+    - [167057](http://trac.webkit.org/changeset/167057) [iOS] Media controls should resize as the user zooms
+    - [167044](http://trac.webkit.org/changeset/167044) [Video] Enable fullscreen captions selection
+    - [166939](http://trac.webkit.org/changeset/166939) [Video][iOS] Consecutive videos in full screen display only black
+    - [166892](http://trac.webkit.org/changeset/166892) [Video][Audio][iOS] MediaDocument should allow autoplay
+    - [166423](http://trac.webkit.org/changeset/166423) [Video][Audio] Implement support for SourceBuffer.remove()
+    - [166268](http://trac.webkit.org/changeset/166268) [iOS] Enable caption support in full screen.
+    - [166247](http://trac.webkit.org/changeset/166247) [iOS] Playing video does not disable display sleep.
+    - [164174](http://trac.webkit.org/changeset/164174) Setting currentTime on HTMLMediaElement with media controller should throw exception.
+    - [164142](http://trac.webkit.org/changeset/164142) Add support for specced event handlers to HTMLMediaElement
+    - [163958](http://trac.webkit.org/changeset/163958) Update the HTML Media Capture implementation.
+    - [162145](http://trac.webkit.org/changeset/162145) Allow MediaSessionManager to restrict inline `<video>` playback
+    - [161280](http://trac.webkit.org/changeset/161280) [Video][Audio][iOS] Enable JavaScript Media Controls on iOS.
+    - [159363](http://trac.webkit.org/changeset/159363) HTMLMediaElement should not throw an exception from setCurrentTime or fastSeek.
+    - [159208](http://trac.webkit.org/changeset/159208) Add support for HTMLMediaElement.fastSeek()
+    - [158870](http://trac.webkit.org/changeset/158870) Crash in HTMLMediaElement::contextDestroyed
+    - [158760](http://trac.webkit.org/changeset/158760) Add "id" attribute to TextTrack
+    - [158599](http://trac.webkit.org/changeset/158599) [Video] Add a setting to disable video plugin proxy support in HTMLMediaElement.
+    - [158527](http://trac.webkit.org/changeset/158527) [Video][Audio] Remove HTMLMediaElement.initialTime
+    - [158112](http://trac.webkit.org/changeset/158112) Remove HTMLMediaElement.startTime
+    - [154944](http://trac.webkit.org/changeset/154944) [Audio] Volume slider value should be 0 when audio is muted
+    - [154921](http://trac.webkit.org/changeset/154921) [Video] with object-fit: cover can spill outside the box
+    - [153431](http://trac.webkit.org/changeset/153431) REGRESSION(148300) GIFs not reanimated after resumeActiveDOMObjectAndAnimations
 - WebKit 537.51 (iOS 7 相当)
-    - [151298](http://trac.webkit.org/changeset/151298) Expose HTMLCanvasElement supportsContext
-    - [150137](http://trac.webkit.org/changeset/150137) Remove an overloaded strokeRect in &lt;canvas&gt;
-    - [150040](http://trac.webkit.org/changeset/150040) toDataURL can return an empty image in some cases
-    - [149723](http://trac.webkit.org/changeset/149723) Make optional arguments in CanvasRenderingContext2D match the spec.
-    - [149504](http://trac.webkit.org/changeset/149504) border-radius clipping a canvas does not always clip
-    - [149261](http://trac.webkit.org/changeset/149261) [Mac] Disable canvas backing store scaling (HIGH_DPI_CANVAS)
-    - [148859](http://trac.webkit.org/changeset/148859) Division by zero in CSSGradientValue::addStops()
-    - [143505](http://trac.webkit.org/changeset/143505) Enable CANVAS_PATH flag
-    - [143502](http://trac.webkit.org/changeset/143502) [Chromium] Add runtime flag for CanvasPath
+    - [151684](http://trac.webkit.org/changeset/151684) [Video] element delays document load event for ~ 3 seconds
+    - [151512](http://trac.webkit.org/changeset/151512) [Video] Allow for toggling fullscreen on `<video>` elements
+    - [151003](http://trac.webkit.org/changeset/151003) [Video] WebKit's Enter Full Screen for `<video>` elements isn't working
+    - [150971](http://trac.webkit.org/changeset/150971) HTMLMediaElement will not unthrottle page when playback stops for nreasons other than user-initiated pause.
+    - [150651](http://trac.webkit.org/changeset/150651) [Video][Mac] Set the default audio buffer size to a large value for &lt;video&gt; elements.
+    - [150066](http://trac.webkit.org/changeset/150066) [Video] cannot seek after video finished
+    - [149237](http://trac.webkit.org/changeset/149237) [Audio][QuickTime] REGRESSION (r147261): Audio controls background not displayed after loading audio file
+    - [149232](http://trac.webkit.org/changeset/149232) [Video] playback has corruption on the edges of the video
+    - [149111](http://trac.webkit.org/changeset/149111) [Audio] Add audio/speex MIME type as supported
+    - [148099](http://trac.webkit.org/changeset/148099) [Video][Audio] Update all float attributes in HTMLMediaElement to double
+

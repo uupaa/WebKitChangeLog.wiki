@@ -1,5 +1,15 @@
 ### CSS
 - latest
+    - [177078](http://trac.webkit.org/changeset/177078) [GTK] Add support for text-decoration-skip
+    - [176473](http://trac.webkit.org/changeset/176473) Add support to -webkit-line-break property for CSS3 Text line-break property values and semantics.
+        - `-webkit-line-break`
+    - [176458](http://trac.webkit.org/changeset/176458) Crash when setting 'transition-delay' CSS property to a calculated value
+        - `transition-delay`
+    - [176423](http://trac.webkit.org/changeset/176423) Support unprefixed animation event types
+    - [176050](http://trac.webkit.org/changeset/176050) Support unprefixed animation property names
+        - `-webkit-animation-*` unprefixed to `animation-*`
+    - [175654](http://trac.webkit.org/changeset/175654) AX: add "alt" as an overriding synonym of "-webkit-alt" (now in the CSS4 spec)
+        - `-webkit-alt`
     - [175421](http://trac.webkit.org/changeset/175421) Remove webkit prefix from CSS columns
         - `-webkit-column-*` unprefixed to `column-*`
     - [174191](http://trac.webkit.org/changeset/174191) Add support for midpoint to CSS gradients

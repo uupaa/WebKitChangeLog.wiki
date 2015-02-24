@@ -1,4 +1,9 @@
 ### SVG
+- latest
+    - [177330](http://trac.webkit.org/changeset/177330) Import Mozilla test suite for SVG.
+    - [177155](http://trac.webkit.org/changeset/177155) [SVG Masking] Enable the use of <mask> elements for -webkit-mask-image
+    - [176798](http://trac.webkit.org/changeset/176798) [SVG Masking] Add support for referencing <mask> elements from -webkit-mask-image
+    - [176630](http://trac.webkit.org/changeset/176630) Missing support for innerHTML on SVGElement
 - WebKit 600.1.4 (iOS 8 相当)
     - [170433](http://trac.webkit.org/changeset/170433) [CSS][Canvas] Add all blend modes to feBlend. feBlend should support all blend modes from CSS and Canvas
     - [169689](http://trac.webkit.org/changeset/169689) Subpixel rendering] Mask with transformed text does not render.

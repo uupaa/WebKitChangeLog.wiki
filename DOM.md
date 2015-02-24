@@ -1,5 +1,7 @@
 ### DOM
 - latest
+    - [177372](http://trac.webkit.org/changeset/177372) Nested template contents are not cloned by document.importNode
+    - [177366](http://trac.webkit.org/changeset/177366) Document.contentType implementation
     - [174336](http://trac.webkit.org/changeset/174336) Add a deprecation warning for Element.webkitMatchesSelector
     - [174324](http://trac.webkit.org/changeset/174324) Implement Element.closest() API
     - [173694](http://trac.webkit.org/changeset/173694) DOM timer throttling for hidden plugins.

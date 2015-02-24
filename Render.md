@@ -1,5 +1,6 @@
 ### Render
 - latest
+    - [176212](http://trac.webkit.org/changeset/176212) Throttle timers that change the style of elements outside the viewport
     - [174971](http://trac.webkit.org/changeset/174971) Introduce an isCSSAnimated flag on RenderElement for performance
     - [174716](http://trac.webkit.org/changeset/174716) REGRESSION (Safari 7.1/8.0): Border-radius and overflow hidden renders incorrectly.
     - [173741](http://trac.webkit.org/changeset/173741) Improve fullscreen video rotation animation.

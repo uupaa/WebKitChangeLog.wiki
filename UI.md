@@ -1,4 +1,6 @@
 ### UI
+- latest
+    - [175779](http://trac.webkit.org/changeset/175779) Implement action menu support for videos
 - WebKit 600.1.4 (iOS 8 相当)
     - iOS 8 β1 ではアドレスバーにIPアドレスを直接入力可能になりました
         - iOS 6 では正しく機能していたのですが、iOS 7 では http://192.168.1.1 の形で入力しないとアクセスできませんでした

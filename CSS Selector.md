@@ -1,5 +1,8 @@
 ### CSS Selector
 - latest
+    - [176241](http://trac.webkit.org/changeset/176241) Add parsing for :role()
+    - [175889](http://trac.webkit.org/changeset/175889) CSS4 Selectors: Add multiple pseudo elements support to :matches
+    - [175848](http://trac.webkit.org/changeset/175848) Add parsing support for the extended :nth-last-child(An+B of selector-list) defined
     - [175301](http://trac.webkit.org/changeset/175301) CSS4 Selectors: Add the pseudo class :any-link
     - [173698](http://trac.webkit.org/changeset/173698) Add parsing for :nth-child(An+B of selector).
     - [173328](http://trac.webkit.org/changeset/173328) Update the current matching of :read-only and :read-write to the latest spec.

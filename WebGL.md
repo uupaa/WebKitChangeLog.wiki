@@ -1,5 +1,9 @@
 ### WebGL
 - latest
+    - [177235](http://trac.webkit.org/changeset/177235) Implement EXT_blend_minmax as a WebGL 1 extension.
+    - [177194](http://trac.webkit.org/changeset/177194) Implement frag depth as a WebGL 1 extension.
+    - [177099](http://trac.webkit.org/changeset/177099) Implement Multiple Render Targets as WebGL 1 extension.
+    - [177002](http://trac.webkit.org/changeset/177002) Implementation EXT_sRGB as a WebGL1 extension.
     - [174915](http://trac.webkit.org/changeset/174915) Use glFinish instead of glFlush when drawing WebGL output to screen.
     - [174855](http://trac.webkit.org/changeset/174855) Calling glReadPixels with BGRA format on an NVIDIA machine with an opaque context returns the wrong alpha values.
     - [174744](http://trac.webkit.org/changeset/174744) glReadPixels on NVIDIA cards returns the wrong values for the alpha channel when alpha is off.

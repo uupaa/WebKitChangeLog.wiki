@@ -1,4 +1,6 @@
 ### Subpixel Rendering
+- latest
+    - [177412](http://trac.webkit.org/changeset/177412) Animating HTML elements leaves trails when embedded to a subpxiel positioned iframe.
 - WebKit 600.1.4 (iOS 8 相当)
     - [169620](http://trac.webkit.org/changeset/169620) border-radius painting falls back to rectangle when the snapped rounded rect becomes non-renderable.
     - [169615](http://trac.webkit.org/changeset/169615) Buttons in default media controls shift vertically when controls fade in or out.

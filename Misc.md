@@ -1,5 +1,8 @@
 ### Misc
 - latest
+    - [177603](http://trac.webkit.org/changeset/177603) [iOS] Add WebKitSystemInterface for iOS 8.1
+    - [175595](http://trac.webkit.org/changeset/175595) [iOS] Add long press support for links in WKPDFView
+    - [175514](http://trac.webkit.org/changeset/175514) Workaround for Cortex-A53 erratum 835769
     - [175389](http://trac.webkit.org/changeset/175389) Enable bmalloc in 32bit builds
     - [174927](http://trac.webkit.org/changeset/174927) [SOUP] Disable SSLv3
     - [174827](http://trac.webkit.org/changeset/174827) [iOS] Crash when load is canceled while waiting for the user to type HTTP authentication credentials

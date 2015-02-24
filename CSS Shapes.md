@@ -1,4 +1,5 @@
 ### CSS Shapes
+- latest
 - WebKit 600.1.4 (iOS 8 相当)
     - [169606](http://trac.webkit.org/changeset/169606) Image lifetime is not properly handled for gradient shapes
     - [169604](http://trac.webkit.org/changeset/169604) Fix off by one in creating a RasterShape

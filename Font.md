@@ -1,5 +1,7 @@
 ### Font
 - latest
+    - [177774](http://trac.webkit.org/changeset/177774) [Mac] Enable kerning, ligatures, and printer fonts
+    - [176453](http://trac.webkit.org/changeset/176453) [CSS Font Loading] Switch to dispatching events asynchronously
     - [173531](http://trac.webkit.org/changeset/173531) Enable CSS Font Loading on Mac.
     - [173521](http://trac.webkit.org/changeset/173521) Initial implementation of SVG to OTF font converter.
 - WebKit 600.1.4 (iOS 8 相当)

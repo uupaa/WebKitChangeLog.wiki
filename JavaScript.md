@@ -1,5 +1,8 @@
 ### JavaScript
 - latest
+    - [177505](http://trac.webkit.org/changeset/177505) [GTK] Add support for FTL JIT on ARM64
+    - [177315](http://trac.webkit.org/changeset/177315) [EFL] FTL JIT not working on ARM64
+    - [176297](http://trac.webkit.org/changeset/176297) Add a setting to toggle DOMTimer throttling support
     - [175441](http://trac.webkit.org/changeset/175441) Support throttling of DOMTimers using nested setTimeout() calls
     - [174049](http://trac.webkit.org/changeset/174049) Simple ES6 feature: Number constructor extras
         - Number.isNaN

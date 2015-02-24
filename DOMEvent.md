@@ -1,5 +1,7 @@
 ### DOM Event
 - latest
+    - [176305](http://trac.webkit.org/changeset/176305) iOS8 new "slow tap" heuristic fires mouse compat events despite preventDefault on touchend
+        - "slow tap" - http://developer.telerik.com/featured/300-ms-click-delay-ios-8/
     - [172367](http://trac.webkit.org/changeset/172367) [Mac][LONG_MOUSE_PRESS] Implement long mouse press over links. Part of 135257 - Add long mouse press gesture.
 
 - WebKit 600.1.4 (iOS 8 相当)

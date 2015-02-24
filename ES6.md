@@ -1,4 +1,8 @@
 ### ES6
+- latest
+    - [177314](http://trac.webkit.org/changeset/177314) cloneNode(true) does not clone nested template elements contents
+    - [176404](http://trac.webkit.org/changeset/176404) Rename String.prototype.contains to String.prototype.includes
+        - `String#includes`
 - WebKit 600.1.4 (iOS 8 相当)
     - [170517](http://trac.webkit.org/changeset/170517) [iOS] iOS 8 beta 2 ES6 'Set' clear() broken.
     - [169751](http://trac.webkit.org/changeset/169751) In a certain app state, Array.prototype.filter() returns incorrect results

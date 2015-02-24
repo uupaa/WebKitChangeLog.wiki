@@ -1,5 +1,8 @@
 ### Canvas
 - latest
+    - [176144](http://trac.webkit.org/changeset/176144) Import w3c tests for canvas
+        - 804 tests are ported from w3c canvas test suite. There are 39 tests failed on WebKit
+          and there are 45 tests need to be changed such that they can be automatically verified.
     - [173709](http://trac.webkit.org/changeset/173709) Unreviewed. Use a power-of-2 image size instead so that WebGL tests won’t complain.
     - [173591](http://trac.webkit.org/changeset/173591) CanvasRenderingContext2D should update the computed style while setting the font.
     - [172871](http://trac.webkit.org/changeset/172871) Google Canvas2D maps are too slow and uncontrollable with Safari with full screen mode.
