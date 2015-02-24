@@ -58,7 +58,7 @@
     - [IndexedDB](IndexedDB)
     - [Disk Quota](Quota)
     - [Web Storage](WebStorage)
-    - [Application Cache](ApplicationCache)
+    - [ApplicationCache](ApplicationCache)
 - Other
     - [Misc](Misc)
     - [Plugin](Plugin)
