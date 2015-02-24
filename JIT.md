@@ -1,0 +1,24 @@
+### CSS JIT
+- latest
+- WebKit 600.1.4 (iOS 8 相当)
+    - [172619](http://trac.webkit.org/changeset/172619) compile the :empty pseudo class
+    - [172408](http://trac.webkit.org/changeset/172408) support :scope
+    - [171588](http://trac.webkit.org/changeset/171588) Implement Pseudo Element.
+    - [170061](http://trac.webkit.org/changeset/170061) Enable css jit for armv7 on iOS.
+    - [170001](http://trac.webkit.org/changeset/170001) add support for the :lang() pseudo class
+    - [169958](http://trac.webkit.org/changeset/169958) Enable css jit for armv7 on iOS.
+    - [169571](http://trac.webkit.org/changeset/169571) Corrected arm64 assertion in css jit.
+    - [169569](http://trac.webkit.org/changeset/169569) add support for the "any" pseudo class
+    - [169525](http://trac.webkit.org/changeset/169525) add support for the "not" pseudo class
+    - [169506](http://trac.webkit.org/changeset/169506) move two utility functions out of the properties-matcher section
+    - [169480](http://trac.webkit.org/changeset/169480) Enable css jit by default on arm64.
+    - [169479](http://trac.webkit.org/changeset/169479) Prepare css jit for arm64 and other architectures.
+    - [169298](http://trac.webkit.org/changeset/169298) Apply backtracking optimization to adjacent backtracking
+    - [169297](http://trac.webkit.org/changeset/169297) Make CSS JIT run on ARM64.
+    - [168606](http://trac.webkit.org/changeset/168606) reduce cost of computing backtracking height
+    - [168236](http://trac.webkit.org/changeset/168236) optimize direct / indirect adjacent's traversal backtracking
+    - [167920](http://trac.webkit.org/changeset/167920) backtracking with current / parent element for child
+    - [167557](http://trac.webkit.org/changeset/167557) Make the CSS JIT compile for ARM64
+    - [167218](http://trac.webkit.org/changeset/167218) compile the `:nth-child()` pseudo class
+    - [166862](http://trac.webkit.org/changeset/166862) add support for `:last-child` and `:only-child`
+    - [166537](http://trac.webkit.org/changeset/166537) compile the `:first-child` pseudo class
