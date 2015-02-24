@@ -1,0 +1,44 @@
+### Canvas
+- latest
+    - [173709](http://trac.webkit.org/changeset/173709) Unreviewed. Use a power-of-2 image size instead so that WebGL tests won’t complain.
+    - [173591](http://trac.webkit.org/changeset/173591) CanvasRenderingContext2D should update the computed style while setting the font.
+    - [172871](http://trac.webkit.org/changeset/172871) Google Canvas2D maps are too slow and uncontrollable with Safari with full screen mode.
+        - Canvas のGPUアクセラレーションがOFFになる条件が変更。2048px 固定からOSが返すIOSurfaceGetPropertyMaximum の値になった
+        - https://developer.apple.com/library/mac/documentation/Miscellaneous/Reference/IOSurfaceAPI_header_reference/Reference/reference.html#//apple_ref/c/func/IOSurfaceGetPropertyMaximum
+        - http://answers.unity3d.com/questions/563094/mobile-max-texture-size.html
+        - これにより、2048px 以上の Canvas を生成すると GPUアクセラレーションモード を OFF に出来るというワークアラウンドな知識はもはや通用しない
+- WebKit 600.1.4 (iOS 8 相当)
+    - [172723](http://trac.webkit.org/changeset/172723) Implement CanvasRenderingContext2D [direction](http://www.whatwg.org/specs/web-apps/current-work/multipage/scripting.html#dom-context-2d-direction) attribute
+    - [172119](http://trac.webkit.org/changeset/172119) [iOS] strokeRect does not honor lineJoin.
+    - [170872](http://trac.webkit.org/changeset/170872) [iOS] Turn on accelerated drawing for WebKit2 by default
+        - DEFAULT_ACCELERATED_DRAWING_ENABLED
+        - DEFAULT_CANVAS_USES_ACCELERATED_DRAWING
+    - [170675](http://trac.webkit.org/changeset/170675) [iOS] Subsampled JPEG images do not draw correctly via the canvas APIs.
+    - [169484](http://trac.webkit.org/changeset/169484) Remove redundant GraphicsContext::drawImage() function.
+    - [168092](http://trac.webkit.org/changeset/168092) Calling createPattern with a broken image must throw an invalidstate error
+    - [167451](http://trac.webkit.org/changeset/167451) Remove CANVAS_PATH where possible
+    - [167248](http://trac.webkit.org/changeset/167248) Optimize Canvas fill and drawImage with SourceIn, DestinationIn, SourceOut, and DestinationAtop using transparencyLayer.
+    - [167123](http://trac.webkit.org/changeset/167123) Optimize Canvas fill and drawImage with SourceIn, DestinationIn, SourceOut, and DestinationAtop using transparencyLayer.
+    - [166836](http://trac.webkit.org/changeset/166836) stroke and strokeRect with SourceIn, DestinationIn, SourceOut, DestinationAtop and Copy have errors
+    - [166746](http://trac.webkit.org/changeset/166746) lineDashOffset does not handle negative numbers correctly
+    - [166660](http://trac.webkit.org/changeset/166660) Enable the CANVAS_PATH feature for Windows.
+    - [166246](http://trac.webkit.org/changeset/166246) Implement ImageData constructors and WebWorkers exposure
+    - [165976](http://trac.webkit.org/changeset/165976) Canvas methods clip/fill/stroke should not except 0 argument
+    - [165927](http://trac.webkit.org/changeset/165927) Implement isPointInPath and isPointInStroke with Path2D argument
+    - [165910](http://trac.webkit.org/changeset/165910) Implement method addPath for Path2D. ` new Path2D().addPath(new Path2D())`
+    - [165651](http://trac.webkit.org/changeset/165651) Refactor Path to Path2D and remove currentPath
+    - [155596](http://trac.webkit.org/changeset/155596) Canvas fillText and measureText handle ideographic spaces differently
+    - [155137](http://trac.webkit.org/changeset/155137) Rename supportsContext to probablySupportsContext
+    - [154819](http://trac.webkit.org/changeset/154819) canvas drawing on itself doesn't work with accelerated canvas
+    - [154316](http://trac.webkit.org/changeset/154316) Canvas putImageData is not working as expected.  ImageBufferCairo::putImageArray didn't perform pre-multiply in case of zero alpha value.  If the alpha value is not 255, image data should always be pre-multiplied.
+    - [153961](http://trac.webkit.org/changeset/153961) memory corruption with putImageData and accelerated canvas.
+- WebKit 537.51 (iOS 7 相当)
+    - [151298](http://trac.webkit.org/changeset/151298) Expose HTMLCanvasElement supportsContext
+    - [150137](http://trac.webkit.org/changeset/150137) Remove an overloaded strokeRect in &lt;canvas&gt;
+    - [150040](http://trac.webkit.org/changeset/150040) toDataURL can return an empty image in some cases
+    - [149723](http://trac.webkit.org/changeset/149723) Make optional arguments in CanvasRenderingContext2D match the spec.
+    - [149504](http://trac.webkit.org/changeset/149504) border-radius clipping a canvas does not always clip
+    - [149261](http://trac.webkit.org/changeset/149261) [Mac] Disable canvas backing store scaling (HIGH_DPI_CANVAS)
+    - [148859](http://trac.webkit.org/changeset/148859) Division by zero in CSSGradientValue::addStops()
+    - [143505](http://trac.webkit.org/changeset/143505) Enable CANVAS_PATH flag
+    - [143502](http://trac.webkit.org/changeset/143502) [Chromium] Add runtime flag for CanvasPath
