@@ -1,0 +1,30 @@
+### WebAudio
+- WebKit latest
+    - [172816](http://trac.webkit.org/changeset/172816) WebAudio FFT analysis uses incorrect scaling.
+    - [172657](http://trac.webkit.org/changeset/172657) [MSE] Implement a maximum buffer size for SourceBuffer
+- WebKit 600.1.4 (iOS 8 相当)
+    - [167309](http://trac.webkit.org/changeset/167309) ScriptProcessorNode is garbage collected while still active if unreachable (breaks multiple webaudio test)
+    - [167131](http://trac.webkit.org/changeset/167131) "playbackTime" parameter is not present in AudioProcessingEvent Interface as per W3C spec
+    - [159931](http://trac.webkit.org/changeset/159931) Fix a crash in the webaudio source provider when the audio track is going away.
+    - [155112](http://trac.webkit.org/changeset/155112) Precision updates in WebAudio.
+    - [152846](http://trac.webkit.org/changeset/152846) Only the first call to 'stop' method of AudioBufferSourceNode must be entertained.
+    - [152702](http://trac.webkit.org/changeset/152702) Add support for WaveShaperNode.oversample
+- WebKit 537.51 (iOS 7 相当)
+    - [152489](http://trac.webkit.org/changeset/152489) Update Exception handling in WebAudio.
+    - [151914](http://trac.webkit.org/changeset/151914) WaveTable name has changed to PeriodicWave
+    - [151606](http://trac.webkit.org/changeset/151606) REGRESSION (r150651): Web Audio doesn't work at all (silence or squawks) on Mountain Lion
+    - [151558](http://trac.webkit.org/changeset/151558) Avoid unwanted thread hops in ScriptProcessorNode when 'onaudioprocess' listener is not set.
+    - [151302](http://trac.webkit.org/changeset/151302) Restrict WebAudio from playing when disallowed by page.
+    - [151301](http://trac.webkit.org/changeset/151301) [iOS] Upstream iOS WebAudio behavior restrictions.
+    - [151101](http://trac.webkit.org/changeset/151101) 'onended' event is not received in AudioBufferSourceNode and OscillatorNode.
+    - [150905](http://trac.webkit.org/changeset/150905) Support the 'onended' EventListener property for AudioBufferSourceNode and OscillatorNode.
+    - [150810](http://trac.webkit.org/changeset/150810) Made AudioNode an EventTarget
+    - [150663](http://trac.webkit.org/changeset/150663) Remove custom code for webkitAudioContext global constructor getter
+    - [149175](http://trac.webkit.org/changeset/149175) Remove reduplicative addInput() in AnalyserNode.
+    - [148566](http://trac.webkit.org/changeset/148566) Repeated use of decodeAudioData() causes leak
+    - [148170](http://trac.webkit.org/changeset/148170) Replace ENABLE_LEGACY_WEB_AUDIO preprocessor statements in IDL files with Conditional attribute
+    - [147491](http://trac.webkit.org/changeset/147491) Add support for using ARM FFT in WebAudio
+    - [144720](http://trac.webkit.org/changeset/144720) Add audio hardware support for multi-channel by implementing AudioDestinationNode.maxChannelCount
+    - [144402](http://trac.webkit.org/changeset/144402) Implement the memory report on IPP FFTFrame on Web Audio
+    - [144235](http://trac.webkit.org/changeset/144235) Implement channel up-mixing and down-mixing rules
+
