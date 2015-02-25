@@ -1,6 +1,6 @@
-## iOS 8.x Changesets
+## iOS 8.x.x Changesets
 
-iOS 8 に盛り込まれる可能性の高い、WebKit 538.34.9(iOS 8 beta 1) 〜 WebKit 600.1.4 (iOS 8 GM Seed) 相当における変化をまとめました。
+WebKit 538.34.9 〜 WebKit 600.1.4 までの変化をまとめました。
 
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 

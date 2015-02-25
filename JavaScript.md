@@ -8,7 +8,7 @@
     - [177978](http://trac.webkit.org/changeset/177978) Implement ES6 String.prototype.repeat(count)
     - [177314](http://trac.webkit.org/changeset/177314) cloneNode(true) does not clone nested template elements contents. `${string template}` and `node.cloneNode(true)`
     - [176404](http://trac.webkit.org/changeset/176404) Rename `String.prototype.contains` to `String.prototype.includes`
-    - [174049](http://trac.webkit.org/changeset/174049) Simple ES6 feature: Number constructor extras. `Number.isNaN`, `Number.isSafeInteger`
+    - [174049](http://trac.webkit.org/changeset/174049) Simple ES6 feature: Number constructor extras. `Number.isNaN()`, `Number.isSafeInteger()`
     - [174036](http://trac.webkit.org/changeset/174036) Disable function.arguments
     - [173839](http://trac.webkit.org/changeset/173839) Simple ES6 feature: Number constructor extras.
         - `Number.EPSILON`
