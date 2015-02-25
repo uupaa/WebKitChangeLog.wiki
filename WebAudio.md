@@ -1,17 +1,20 @@
 ### WebAudio
-- latest
+- latest (iOS 9.x.x)
+    - [179843](http://trac.webkit.org/changeset/179843) [Mac] Disable the currentTime estimation code in HTMLMediaElement for Yosemite+
+    - [179838](http://trac.webkit.org/changeset/179838) AudioBufferSourceNodes should accurately play backwards if given a negative playbackRate.
+    - [179618](http://trac.webkit.org/changeset/179618) AudioBufferSourceNodes should accurately play backwards if given a negative playbackRate.
     - [176403](http://trac.webkit.org/changeset/176403) Add a way to mute an AudioContext.
     - [176311](http://trac.webkit.org/changeset/176311) start/stop method for AudioBufferSourceNodes and OscillatorNodes can take no args
     - [172816](http://trac.webkit.org/changeset/172816) WebAudio FFT analysis uses incorrect scaling.
     - [172657](http://trac.webkit.org/changeset/172657) [MSE] Implement a maximum buffer size for SourceBuffer
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [167309](http://trac.webkit.org/changeset/167309) ScriptProcessorNode is garbage collected while still active if unreachable (breaks multiple webaudio test)
     - [167131](http://trac.webkit.org/changeset/167131) "playbackTime" parameter is not present in AudioProcessingEvent Interface as per W3C spec
     - [159931](http://trac.webkit.org/changeset/159931) Fix a crash in the webaudio source provider when the audio track is going away.
     - [155112](http://trac.webkit.org/changeset/155112) Precision updates in WebAudio.
     - [152846](http://trac.webkit.org/changeset/152846) Only the first call to 'stop' method of AudioBufferSourceNode must be entertained.
     - [152702](http://trac.webkit.org/changeset/152702) Add support for WaveShaperNode.oversample
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [152489](http://trac.webkit.org/changeset/152489) Update Exception handling in WebAudio.
     - [151914](http://trac.webkit.org/changeset/151914) WaveTable name has changed to PeriodicWave
     - [151606](http://trac.webkit.org/changeset/151606) REGRESSION (r150651): Web Audio doesn't work at all (silence or squawks) on Mountain Lion

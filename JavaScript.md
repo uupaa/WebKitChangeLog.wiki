@@ -1,28 +1,64 @@
+### ES6
+- latest (iOS 9.x.x)
+    - [180370](http://trac.webkit.org/changeset/180370) Implement `Array.from()`
+    - [179429](http://trac.webkit.org/changeset/179429) Implement ES6 Symbol. `var sym = new Symbol()`
+    - [179371](http://trac.webkit.org/changeset/179371) Implement ES6 class syntax without inheritance support. `class Human { constructor() {} method() {} }`
+    - [178954](http://trac.webkit.org/changeset/178954) Add a build flag for ES6 class syntax. `ES6_CLASS_SYNTAX`
+    - [178662](http://trac.webkit.org/changeset/178662) Support Array.of construction. `Array.of("hello", "Array.of")`
+    - [177978](http://trac.webkit.org/changeset/177978) Implement ES6 String.prototype.repeat(count)
+    - [177314](http://trac.webkit.org/changeset/177314) cloneNode(true) does not clone nested template elements contents. `${string template}` and `node.cloneNode(true)`
+    - [176404](http://trac.webkit.org/changeset/176404) Rename `String.prototype.contains` to `String.prototype.includes`
+    - [174049](http://trac.webkit.org/changeset/174049) Simple ES6 feature: Number constructor extras. `Number.isNaN`, `Number.isSafeInteger`
+    - [174036](http://trac.webkit.org/changeset/174036) Disable function.arguments
+    - [173839](http://trac.webkit.org/changeset/173839) Simple ES6 feature: Number constructor extras.
+        - `Number.EPSILON`
+        - `Number.MAX_SAFE_INTEGER`
+        - `Number.MIN_SAFE_INTEGER`
+        - `Number.isFinite`
+        - `Number.isInteger`
+        - `Number.parseFloat`
+        - `Number.parseInt`
+    - [173761](http://trac.webkit.org/changeset/173761) Simple ES6 feature:String prototype additions.
+        - `String#startWith`
+        - `String#endWith`
+        - `String#contains`
+- WebKit 600.1.4 (iOS 8.x.x)
+    - [170517](http://trac.webkit.org/changeset/170517) [iOS] iOS 8 beta 2 ES6 'Set' clear() broken.
+    - [169751](http://trac.webkit.org/changeset/169751) In a certain app state, Array.prototype.filter() returns incorrect results
+    - [169598](http://trac.webkit.org/changeset/169598) ArrayIterator should not be exposed in Safari 8
+    - [169162](http://trac.webkit.org/changeset/169162) Array.prototype.find and findIndex should skip holes
+    - [167797](http://trac.webkit.org/changeset/167797) Implement Array.prototype.find()
+    - [167380](http://trac.webkit.org/changeset/167380) Simple ES6 feature: `Array.prototype.fill`
+    - [167189](http://trac.webkit.org/changeset/167189) Math.fround() should be an intrinsic
+    - [165795](http://trac.webkit.org/changeset/165795) Implement Math.hypot
+    - [165047](http://trac.webkit.org/changeset/165047) Implement Number.prototype.clz()
+    - [160876](http://trac.webkit.org/changeset/160876) Implement ArrayBuffer.isView
+    - [159031](http://trac.webkit.org/changeset/159031) Implement Set iterators
+    - [159008](http://trac.webkit.org/changeset/159008) Add Map Iterators
+    - [158929](http://trac.webkit.org/changeset/158929) Map.forEach crashes on deleted values
+    - [158793](http://trac.webkit.org/changeset/158793) Support iteration of the Arguments object. `for (... of arguments)`
+    - [158401](http://trac.webkit.org/changeset/158401) Implement basic ES6 Math functions
+    - [157545](http://trac.webkit.org/changeset/157545) Implement ES6 spread operator. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator
+    - [156791](http://trac.webkit.org/changeset/156791) Implement Array key, value and entries iterators
+    - [156785](http://trac.webkit.org/changeset/156785) [Destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) Implement prefixed-destructuring assignment. `var [a, b] = [b, a];`
+    - [156910](http://trac.webkit.org/changeset/156910) Support `for-of syntax
+    - [155473](http://trac.webkit.org/changeset/155473) Support WeakMap
+    - [155008](http://trac.webkit.org/changeset/155008) Support structured clone of Map and Set
+    - [154916](http://trac.webkit.org/changeset/154916) Implement ES6 Set class
+    - [154861](http://trac.webkit.org/changeset/154861) Implement ES6 Map object
+    - [154630](http://trac.webkit.org/changeset/154630) Object.defineProperty should be able to create a PropertyDescriptor where m_attributes == 0
+- WebKit 537.51 (iOS 7.x.x)
+    - [149159](http://trac.webkit.org/changeset/149159) Add support for Math.imul
+
 ### JavaScript
-- latest
+- latest (iOS 9.x.x)
     - [177505](http://trac.webkit.org/changeset/177505) [GTK] Add support for FTL JIT on ARM64
     - [177315](http://trac.webkit.org/changeset/177315) [EFL] FTL JIT not working on ARM64
     - [176297](http://trac.webkit.org/changeset/176297) Add a setting to toggle DOMTimer throttling support
     - [175441](http://trac.webkit.org/changeset/175441) Support throttling of DOMTimers using nested setTimeout() calls
-    - [174049](http://trac.webkit.org/changeset/174049) Simple ES6 feature: Number constructor extras
-        - Number.isNaN
-        - Number.isSafeInteger
-    - [174036](http://trac.webkit.org/changeset/174036) Disable function.arguments
     - [173851](http://trac.webkit.org/changeset/173851) [Cocoa] Add UI delegate callback when window.close() is called
-    - [173839](http://trac.webkit.org/changeset/173839) Simple ES6 feature: Number constructor extras.
-        - Number.EPSILON
-        - Number.MAX_SAFE_INTEGER
-        - Number.MIN_SAFE_INTEGER
-        - Number.isFinite
-        - Number.isInteger
-        - Number.parseFloat
-        - Number.parseInt
-    - [173761](http://trac.webkit.org/changeset/173761) Simple ES6 feature:String prototype additions.
-        - String#startWith
-        - String#endWith
-        - String#contains
     - [172380](http://trac.webkit.org/changeset/172380) JSC Lexer is allowing octals 08 and 09 in strict mode functions
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [171323](http://trac.webkit.org/changeset/171323) [TypedArray] new Int32Array(new ArrayBuffer(100), 1, 1) shouldn't throw an error that says "RangeError: Byte offset and length out of range of buffer"
     - [170063](http://trac.webkit.org/changeset/170063) Avoid synchronous layout in window.scrollTo(0,0) when already at (0,0)
     - [169316](http://trac.webkit.org/changeset/169316) Object.prototype.toString() should use cached strings for null/undefined.
@@ -65,7 +101,7 @@
     - [154881](http://trac.webkit.org/changeset/154881) `setAttributeNode()` does not set the new value to an existing attribute if specified attribute is in a different case.
     - [154614](http://trac.webkit.org/changeset/154614) `document.body.scrollTop` & `document.documentElement.scrollTop` differ cross-browser.
     - [152859](http://trac.webkit.org/changeset/152859) Make `atob()` / `btoa()` argument non optional
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [152554](http://trac.webkit.org/changeset/152554) `Range.getClientRects()` not working correctly for partially contained vertically styled text nodes
     - [152380](http://trac.webkit.org/changeset/152380) Guard remaining calls to decodeURIComponent with a try/catch.
     - [152005](http://trac.webkit.org/changeset/152005) getComputedStyle().width wrong after text changed
@@ -80,3 +116,4 @@
     - [145628](http://trac.webkit.org/changeset/145628) [Array#sort] `Array.prototype.sort` should at least try to be PTIME even when the array is in some bizarre mode
     - [144647](http://trac.webkit.org/changeset/144647) `getComputedStyle` not implemented for `-webkit-columns` shorthand
     - [144485](http://trac.webkit.org/changeset/144485) `getComputedStyle` not implemented for `-webkit-column-rule` shorthand
+

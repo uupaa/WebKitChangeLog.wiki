@@ -1,5 +1,6 @@
 ### IndexedDB
-- latest
+- latest (iOS 9.x.x)
+    - [180280](http://trac.webkit.org/changeset/180280) Crashes under IDBDatabase::closeConnection.
     - [175378](http://trac.webkit.org/changeset/175378) IndexedDB is deleting data when a PK is shared amongst two objectStores
     - [173324](http://trac.webkit.org/changeset/173324) IDB version changed events should have a valid eventType().
     - [172603](http://trac.webkit.org/changeset/172603) IndexedDB should respect SchemeRegistry's database access setting.

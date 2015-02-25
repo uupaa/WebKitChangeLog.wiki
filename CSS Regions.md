@@ -1,10 +1,11 @@
 ### CSS Regions
-- WebKit 600.1.4 (iOS 8 相当)
+- latest (iOS 9.x.x)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [169639](http://trac.webkit.org/changeset/169639) Region box incorrectly overlaps floating box
     - [168288](http://trac.webkit.org/changeset/168288) Elements with overflow:auto are not painted inside regions when following a float
     - [167215](http://trac.webkit.org/changeset/167215) Hit testing doesn't work in video
     - [159337](http://trac.webkit.org/changeset/159337) Implement visual overflow for first & last regions
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [151777](http://trac.webkit.org/changeset/151777) Add new regionOversetChange event
     - [151647](http://trac.webkit.org/changeset/151647) `::before` and `::after` pseudo-elements are not displayed for regions
     - [151570](http://trac.webkit.org/changeset/151570) [CSS Shapes] Respect bottom positioned shapes and content adjustment inside shapes

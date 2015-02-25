@@ -1,10 +1,11 @@
 ### SVG
-- latest
+- latest (iOS 9.x.x)
+    - [179626](http://trac.webkit.org/changeset/179626) When using SVG as an image, we should load datauri images when these images are not in the image cache.
     - [177330](http://trac.webkit.org/changeset/177330) Import Mozilla test suite for SVG.
     - [177155](http://trac.webkit.org/changeset/177155) [SVG Masking] Enable the use of <mask> elements for -webkit-mask-image
     - [176798](http://trac.webkit.org/changeset/176798) [SVG Masking] Add support for referencing <mask> elements from -webkit-mask-image
     - [176630](http://trac.webkit.org/changeset/176630) Missing support for innerHTML on SVGElement
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [170433](http://trac.webkit.org/changeset/170433) [CSS][Canvas] Add all blend modes to feBlend. feBlend should support all blend modes from CSS and Canvas
     - [169689](http://trac.webkit.org/changeset/169689) Subpixel rendering] Mask with transformed text does not render.
     - [169591](http://trac.webkit.org/changeset/169591) Lists styled with SVG fonts are not rendered as expected
@@ -28,7 +29,7 @@
     - [156393](http://trac.webkit.org/changeset/156393) Support kerning with SVG web fonts
     - [155178](http://trac.webkit.org/changeset/155178) Support SVG filters on -webkit-filter() function
     - [154896](http://trac.webkit.org/changeset/154896) SVG error parsing empty path
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [152167](http://trac.webkit.org/changeset/152167) Introduce SVGGraphicsElement IDL interface
     - [152105](http://trac.webkit.org/changeset/152105) [IOS] crash while navigating with SVG
     - [152020](http://trac.webkit.org/changeset/152020) Speed up SVG sprites by only painting the source rect in SVGImage::draw

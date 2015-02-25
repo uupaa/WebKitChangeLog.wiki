@@ -1,17 +1,28 @@
+
+
 ### CSS
-- latest
+- iOS で利用可能な CSS Keyword values
+    - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
+- latest (iOS 9.x.x)
+    - [180150](http://trac.webkit.org/changeset/180150) `text-underline-position: under` has multiple correctness issues
+    - [179883](http://trac.webkit.org/changeset/179883) `text-underline-position: under` is broken
+    - [178627](http://trac.webkit.org/changeset/178627) Converting time, angle and frequency units in CSS calc() function
+        - `-webkit-filter: hue-rotate(150deg)`
+        - `-webkit-filter: hue-rotate(calc(3turn/2))`
+        - `transition-delay: calc(300ms/2)`
+    - [178213](http://trac.webkit.org/changeset/178213) [iOS] Support additional text styles.
+    - [178029](http://trac.webkit.org/changeset/178029) Fix Border-radius clipping issue on a composited descendants
+    - [178010](http://trac.webkit.org/changeset/178010) Setting '-webkit-filter' to 'brightness(calc(10% * 2))' does not work
+    - [177950](http://trac.webkit.org/changeset/177950) Using calc() for -webkit-filter does not work. `-webkit-filter: calc(...)`
+    - [177947](http://trac.webkit.org/changeset/177947) Using calc() in repeat() for -webkit-grid-template-rows does not work. `-webkit-grid-template-rows: repeat(calc(...))`
+    - [177946](http://trac.webkit.org/changeset/177946) calc() cannot be used in steps() for -webkit-animation-timing-function. `-webkit-animation-timing-function: steps(calc(...))`
     - [177078](http://trac.webkit.org/changeset/177078) [GTK] Add support for text-decoration-skip
-    - [176473](http://trac.webkit.org/changeset/176473) Add support to -webkit-line-break property for CSS3 Text line-break property values and semantics.
-        - `-webkit-line-break`
-    - [176458](http://trac.webkit.org/changeset/176458) Crash when setting 'transition-delay' CSS property to a calculated value
-        - `transition-delay`
+    - [176473](http://trac.webkit.org/changeset/176473) Add support to -webkit-line-break property for CSS3 Text line-break property values and semantics.. `-webkit-line-break`
+    - [176458](http://trac.webkit.org/changeset/176458) Crash when setting 'transition-delay' CSS property to a calculated value. `transition-delay`
     - [176423](http://trac.webkit.org/changeset/176423) Support unprefixed animation event types
-    - [176050](http://trac.webkit.org/changeset/176050) Support unprefixed animation property names
-        - `-webkit-animation-*` unprefixed to `animation-*`
-    - [175654](http://trac.webkit.org/changeset/175654) AX: add "alt" as an overriding synonym of "-webkit-alt" (now in the CSS4 spec)
-        - `-webkit-alt`
-    - [175421](http://trac.webkit.org/changeset/175421) Remove webkit prefix from CSS columns
-        - `-webkit-column-*` unprefixed to `column-*`
+    - [176050](http://trac.webkit.org/changeset/176050) Support unprefixed animation property names. `-webkit-animation-*` unprefixed to `animation-*`
+    - [175654](http://trac.webkit.org/changeset/175654) AX: add "alt" as an overriding synonym of "-webkit-alt" (now in the CSS4 spec). `-webkit-alt`
+    - [175421](http://trac.webkit.org/changeset/175421) Remove webkit prefix from CSS columns. `-webkit-column-*` unprefixed to `column-*`
     - [174191](http://trac.webkit.org/changeset/174191) Add support for midpoint to CSS gradients
     - [172711](http://trac.webkit.org/changeset/172711) calc() doesn't work for SVG CSS properties
     - [172620](http://trac.webkit.org/changeset/172620) Preserve editing style for `-webkit-tap-highlight-color` on all ports that enable ENABLE_TOUCH_EVENTS
@@ -20,7 +31,7 @@
     - [173572](http://trac.webkit.org/changeset/173572) Unprefix the flexbox CSS properties.
     - [173295](http://trac.webkit.org/changeset/173295) border-radius should not force layer backing store.
     - [173294](http://trac.webkit.org/changeset/173294) CSS filter on a compositing layer should not cause unncessary backing store allocation.
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [172524](http://trac.webkit.org/changeset/172524) [Text] Add rendering support for the none value of text-justify property.
     - [172220](http://trac.webkit.org/changeset/172220) Compile scrollbar pseudoclass css selectors.
     - [171886](http://trac.webkit.org/changeset/171886) [Font Loading] Rename document.fontloader to document.fonts
@@ -89,7 +100,7 @@
     - [154133](http://trac.webkit.org/changeset/154133) [Filter] `-webkit-filter()` Implement CSS Image filter() function
     - [154081](http://trac.webkit.org/changeset/154081) [Exclusions] Minimal support for using an image to define a shape
     - [153624](http://trac.webkit.org/changeset/153624) [HIDPI] Implement img element's srcset attribute
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [152653](http://trac.webkit.org/changeset/152653) [SVG] Text with `text-overflow:ellipsis` and an SVG font do not render correctly
     - [152185](http://trac.webkit.org/changeset/152185) `-webkit-line-break: after-white-space` sometimes truncates DOM on copy and paste
     - [151622](http://trac.webkit.org/changeset/151622) `-webkit-backface-visibility` on a parent element stops `background-position` from updating

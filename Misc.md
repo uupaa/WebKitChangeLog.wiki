@@ -1,5 +1,8 @@
 ### Misc
-- latest
+- latest (iOS 9.x.x)
+    - [180621](http://trac.webkit.org/changeset/180621) [ARIA] Implement support for ARIA 1.1 'searchbox' role
+    - [180600](http://trac.webkit.org/changeset/180600) [ARIA] Implement support for ARIA 1.1 'switch' role
+    - [179567](http://trac.webkit.org/changeset/179567) Additional emoji support.
     - [177603](http://trac.webkit.org/changeset/177603) [iOS] Add WebKitSystemInterface for iOS 8.1
     - [175595](http://trac.webkit.org/changeset/175595) [iOS] Add long press support for links in WKPDFView
     - [175514](http://trac.webkit.org/changeset/175514) Workaround for Cortex-A53 erratum 835769
@@ -10,7 +13,7 @@
     - [174808](http://trac.webkit.org/changeset/174808) Update target platform to remove Leopard, Snow Leopard, Lion. Add Yosemite.
     - [174633](http://trac.webkit.org/changeset/174633) [EFL] Enable WebP support.
     - [173949](http://trac.webkit.org/changeset/173949) Remove WinCE port from trunk
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [173651](http://trac.webkit.org/changeset/173651) Add [Wayland](http://ja.wikipedia.org/wiki/Wayland)Display.
     - [172758](http://trac.webkit.org/changeset/172758) Remove ENABLE(SUBPIXEL_LAYOUT).
     - [172548](http://trac.webkit.org/changeset/172548) Enable CSS_SCROLL_SNAP for iOS
@@ -63,7 +66,7 @@
     - [161591](http://trac.webkit.org/changeset/161591) Remove the WebKit layer of the Blackberry port
     - [153928](http://trac.webkit.org/changeset/153928) Bootstrap canvas profiler
     - [152911](http://trac.webkit.org/changeset/152911) OSX: ePub: Unable to select text in vertical Japanese book
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [152529](http://trac.webkit.org/changeset/152529) Workaround for x86 optimizer bug in MSVC 2012.
     - [152207](http://trac.webkit.org/changeset/152207) REGRESSION(151586): multipart/x-mixed-replace images are broken
     - [151858](http://trac.webkit.org/changeset/151858) GraphicsContext3DNEON.h cannot be found on Windows and does not need to be found.

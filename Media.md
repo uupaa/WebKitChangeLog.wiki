@@ -1,5 +1,8 @@
 ### Media/Video/Audio
-- latest
+- latest (iOS 9.x.x)
+    - [180274](http://trac.webkit.org/changeset/180274) [iOS] pause video when a tab moves to the background on some devices
+    - [180183](http://trac.webkit.org/changeset/180183) [iOS] Unable to play .mp4 file over http with basic http authentication
+    - [178655](http://trac.webkit.org/changeset/178655) HTMLMediaElement::isPlayingAudio() should return false if the element is explicitly muted by script.
     - [177225](http://trac.webkit.org/changeset/177225) [MSE] Add support for SourceBuffer.mode
     - [176714](http://trac.webkit.org/changeset/176714) [Media] Audio content shouldn't have fullscreen buttons, even if in a video element
     - [176283](http://trac.webkit.org/changeset/176283) [iOS] allow host application to opt-out of alternate fullscreen
@@ -7,7 +10,7 @@
     - [175777](http://trac.webkit.org/changeset/175777) [iOS] video is sometimes allowed to play from the background
     - [172828](http://trac.webkit.org/changeset/172828) WebkitWebProcess crashing navigating away from ogg video element.
     - [171973](http://trac.webkit.org/changeset/171973) Support both window and view based video fullscreen.
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [172657](http://trac.webkit.org/changeset/172657) Implement a maximum buffer size for SourceBuffer.
     - [171081](http://trac.webkit.org/changeset/171081) [iOS] Some videos play as inline audio-only content.
     - [170815](http://trac.webkit.org/changeset/170815) [iOS] Prevent page zoom if it started in the video element
@@ -49,7 +52,7 @@
     - [154944](http://trac.webkit.org/changeset/154944) [Audio] Volume slider value should be 0 when audio is muted
     - [154921](http://trac.webkit.org/changeset/154921) [Video] with object-fit: cover can spill outside the box
     - [153431](http://trac.webkit.org/changeset/153431) REGRESSION(148300) GIFs not reanimated after resumeActiveDOMObjectAndAnimations
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [151684](http://trac.webkit.org/changeset/151684) [Video] element delays document load event for ~ 3 seconds
     - [151512](http://trac.webkit.org/changeset/151512) [Video] Allow for toggling fullscreen on `<video>` elements
     - [151003](http://trac.webkit.org/changeset/151003) [Video] WebKit's Enter Full Screen for `<video>` elements isn't working

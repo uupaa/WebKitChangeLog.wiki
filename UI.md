@@ -1,9 +1,7 @@
 ### UI
-- latest
+- latest (iOS 9.x.x)
     - [175779](http://trac.webkit.org/changeset/175779) Implement action menu support for videos
-- WebKit 600.1.4 (iOS 8 相当)
-    - iOS 8 β1 ではアドレスバーにIPアドレスを直接入力可能になりました
-        - iOS 6 では正しく機能していたのですが、iOS 7 では http://192.168.1.1 の形で入力しないとアクセスできませんでした
+- WebKit 600.1.4 (iOS 8.x.x)
     - [169245](http://trac.webkit.org/changeset/169245) [iOS][WK2] Add support for minimal-ui viewports
     - [167916](http://trac.webkit.org/changeset/167916) [iOS][WK2] Restore the scroll position and scale from the HistoryItem (mostly)
     - [167517](http://trac.webkit.org/changeset/167517) REGRESSION ([r155700](http://trac.webkit.org/changeset/155700)): Pasting an image into content-editable regions is broken.
@@ -16,7 +14,7 @@
     - [163666](http://trac.webkit.org/changeset/163666) [iOS][WK2] View Gestures (Swipe): Support for iOS
     - [161610](http://trac.webkit.org/changeset/161610) [iOS] Enable async scrolling for iOS
     - [156546](http://trac.webkit.org/changeset/156546) [Mac] Implement the media controls in JavaScript.
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [156257](http://trac.webkit.org/changeset/156257) iframe and scrollbar with "overflow:auto" should support autoscroll with mousedrag
     - [152335](http://trac.webkit.org/changeset/152335) Don't set z-index: 0 on lots of elements with -webkit-overflow-scrolling: touch
     - [152198](http://trac.webkit.org/changeset/152198) An element with -webkit-user-select: all should be selected on single click

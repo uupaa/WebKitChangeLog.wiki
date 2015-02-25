@@ -1,5 +1,6 @@
 ### Game Pad
-- WebKit 600.1.4 (iOS 8 相当)
+- latest (iOS 9.x.x)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [170957](http://trac.webkit.org/changeset/170957) Fire connected/disconnected events for Gamepads.
     - [170911](http://trac.webkit.org/changeset/170911) DOMWindows should register themselves with the GamepadManager when they have event listeners
     - [170553](http://trac.webkit.org/changeset/170553) The user pressing a button on a gamepad should cause gamepads to become visible to all NavigatorGamepads.

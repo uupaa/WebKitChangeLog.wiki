@@ -1,5 +1,6 @@
 ### CSS Grid Layout
-- WebKit 600.1.4 (iOS 8 相当)
+- latest (iOS 9.x.x)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [171010](http://trac.webkit.org/changeset/171010) Implement justify-self css property
     - [170996](http://trac.webkit.org/changeset/170996) Update grid-auto-flow to the new syntax
     - [170474](http://trac.webkit.org/changeset/170474) Properly support for z-index on grid items
@@ -12,6 +13,6 @@
     - [159808](http://trac.webkit.org/changeset/159808) Support `grid-definition-{rows|columns}` repeat() syntax
     - [158744](http://trac.webkit.org/changeset/158744) Add support for named grid areas
     - [157393](http://trac.webkit.org/changeset/157393) Implement support for `<flex>`
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [152479](http://trac.webkit.org/changeset/152479) Rename `grid-{rows|columns}` to `grid-definition-{rows|columns}`
     - [146274](http://trac.webkit.org/changeset/146274) Add parsing for `grid-auto-{row|column}`

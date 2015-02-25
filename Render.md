@@ -1,12 +1,12 @@
 ### Render
-- latest
+- latest (iOS 9.x.x)
     - [176212](http://trac.webkit.org/changeset/176212) Throttle timers that change the style of elements outside the viewport
     - [174971](http://trac.webkit.org/changeset/174971) Introduce an isCSSAnimated flag on RenderElement for performance
     - [174716](http://trac.webkit.org/changeset/174716) REGRESSION (Safari 7.1/8.0): Border-radius and overflow hidden renders incorrectly.
     - [173741](http://trac.webkit.org/changeset/173741) Improve fullscreen video rotation animation.
     - [172832](http://trac.webkit.org/changeset/172832) overflow:scroll elements should support rubber-banding.
     - [172797](http://trac.webkit.org/changeset/172797) Dashed/dotted borders do not paint.
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [172153](http://trac.webkit.org/changeset/172153) Text-shadow with (0, 0) offset and radius = 0 is ugly.
     - [171101](http://trac.webkit.org/changeset/171101) [iOS] Don't progressively re-render tiles while pinch-zooming under memory pressure.
     - [170830](http://trac.webkit.org/changeset/170830) [GIF] Don't throttle layer flushes when the main resource is a GIF
@@ -23,7 +23,7 @@
     - [165740](http://trac.webkit.org/changeset/165740) Safari should not render a cell if the `<td>` is empty
     - [157056](http://trac.webkit.org/changeset/157056) Animated images are not restarted when page visibility changes
     - [153701](http://trac.webkit.org/changeset/153701) Background doesn't fully repaint when body has margins.
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [151772](http://trac.webkit.org/changeset/151772) `background-color` and `text-decoration` are not preserved when merging paragraphs
     - [151624](http://trac.webkit.org/changeset/151624) Fixed backgrounds in composited layers not repainted on scrolling
     - [151623](http://trac.webkit.org/changeset/151623) Painting of fixed background images is wrong in composited layers

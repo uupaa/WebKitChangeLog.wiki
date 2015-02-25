@@ -1,6 +1,6 @@
 ### CSS JIT
-- latest
-- WebKit 600.1.4 (iOS 8 相当)
+- latest (iOS 9.x.x)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [172619](http://trac.webkit.org/changeset/172619) compile the :empty pseudo class
     - [172408](http://trac.webkit.org/changeset/172408) support :scope
     - [171588](http://trac.webkit.org/changeset/171588) Implement Pseudo Element.

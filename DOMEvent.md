@@ -1,10 +1,10 @@
 ### DOM Event
-- latest
+- latest (iOS 9.x.x)
     - [176305](http://trac.webkit.org/changeset/176305) iOS8 new "slow tap" heuristic fires mouse compat events despite preventDefault on touchend
         - "slow tap" - http://developer.telerik.com/featured/300-ms-click-delay-ios-8/
     - [172367](http://trac.webkit.org/changeset/172367) [Mac][LONG_MOUSE_PRESS] Implement long mouse press over links. Part of 135257 - Add long mouse press gesture.
 
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [170808](http://trac.webkit.org/changeset/170808) input type=range element should only fire change events after committing a value.
     - [170629](http://trac.webkit.org/changeset/170629) [iOS][WK2] The long press gesture recognizers should not block the pinch gesture.
     - [170622](http://trac.webkit.org/changeset/170622) [iOS][WK2] Improve double-tap-to-scroll on image documents.
@@ -22,7 +22,7 @@
     - [163558](http://trac.webkit.org/changeset/163558) Wheel events don't latch to inner scrollable elements
     - [162755](http://trac.webkit.org/changeset/162755) Improve latching behavior for wheel events
     - [154673](http://trac.webkit.org/changeset/154673) Implement DOM3 wheel event
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [151815](http://trac.webkit.org/changeset/151815) Enable DOM4 Events Constructor
     - [150861](http://trac.webkit.org/changeset/150861) Drag to move DOM nodes does not work
     - [150695](http://trac.webkit.org/changeset/150695) Unprefix Page Visibility API

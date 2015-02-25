@@ -1,5 +1,6 @@
 ### Web Replay
-- WebKit 600.1.4 (iOS 8 相当)
+- latest (iOS 9.x.x)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [172180](http://trac.webkit.org/changeset/172180) dispatch timing information should be stored out-of-line in a replay segment.
     - [167261](http://trac.webkit.org/changeset/167261) memoize fallback time values for document.lastModified
     - [167174](http://trac.webkit.org/changeset/167174) code generator should consider enclosing class when computing duplicate type names

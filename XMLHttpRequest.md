@@ -1,9 +1,9 @@
 ### XMLHttpRequest
-- latest
+- latest (iOS 9.x.x)
     - [175053](http://trac.webkit.org/changeset/175053) XMLHttpRequest should support attribute responseURL as per latest XHR spec.
     - [173552](http://trac.webkit.org/changeset/173552) The overrideMimeType in XMLHttpRequest should throw the exception.
     - [173254](http://trac.webkit.org/changeset/173254) XMLHttpRequest always defaults Content-Type to application/xml, while it should depend on data type
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [170960](http://trac.webkit.org/changeset/170960) overrideMimeType() should be able to change encoding in HEADERS RECEIVED state
     - [170530](http://trac.webkit.org/changeset/170530) open method must uppercase only standard method types.
     - [170534](http://trac.webkit.org/changeset/170534) XHR should keep attributes on instance.
@@ -16,5 +16,5 @@
     - [154992](http://trac.webkit.org/changeset/154992) Support the "json" responseType and JSON response entity in XHR (WebKit 537.68)
     - [154800](http://trac.webkit.org/changeset/154800) Stop throwing DOM exceptions in internal 'XMLHttpRequest' response getters
     - [153553](http://trac.webkit.org/changeset/153553) Reuse of XMLHttpRequests causes character corruption in response text
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [150938](http://trac.webkit.org/changeset/150938) WebKit should expose HSTS APIs to determine whether a host is in the HSTS cache and to reset HSTS policies

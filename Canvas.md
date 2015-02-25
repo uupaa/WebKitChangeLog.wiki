@@ -1,5 +1,15 @@
 ### Canvas
-- latest
+- latest (iOS 9.x.x)
+    - [180583](http://trac.webkit.org/changeset/180583) [iOS Media] Be specific about which document to use for the timeline background canvas. `-webkit-canvas`
+    - [180520](http://trac.webkit.org/changeset/180520) [iOS] Max canvas size is lower than expected
+    - [180511](http://trac.webkit.org/changeset/180511) Drawing an SVG image into a canvas using drawImage() ignores globalAlpha.
+    - [180492](http://trac.webkit.org/changeset/180492) Print a console warning when HTMLCanvasElement exceeds the maximum size
+        - MaxCanvasArea を超えた場合に警告を出すようになった
+        - MaxCanvasArea の値は iOS8までは 4580 * 1145 で、それ以外の環境では 32768 * 8192 だった
+            - http://trac.webkit.org/browser/trunk/Source/WebCore/html/HTMLCanvasElement.cpp?rev=180492#L72
+            - iOS 8 以降は GL_MAX_TEXTURE_SIZE = 2048 のデバイス(iPhone3GS/4)を気にする必要がなくなったため、[180520](http://trac.webkit.org/changeset/180520) の修正で 16384 * 16384 に統一された
+                - http://trac.webkit.org/browser/trunk/Source/WebCore/html/HTMLCanvasElement.cpp#L72
+    - [178637](http://trac.webkit.org/changeset/178637) Out of bounds write in canvas.toDataURL
     - [176144](http://trac.webkit.org/changeset/176144) Import w3c tests for canvas
         - 804 tests are ported from w3c canvas test suite. There are 39 tests failed on WebKit
           and there are 45 tests need to be changed such that they can be automatically verified.
@@ -10,7 +20,7 @@
         - https://developer.apple.com/library/mac/documentation/Miscellaneous/Reference/IOSurfaceAPI_header_reference/Reference/reference.html#//apple_ref/c/func/IOSurfaceGetPropertyMaximum
         - http://answers.unity3d.com/questions/563094/mobile-max-texture-size.html
         - これにより、2048px 以上の Canvas を生成すると GPUアクセラレーションモード を OFF に出来るというワークアラウンドな知識はもはや通用しない
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [172723](http://trac.webkit.org/changeset/172723) Implement CanvasRenderingContext2D [direction](http://www.whatwg.org/specs/web-apps/current-work/multipage/scripting.html#dom-context-2d-direction) attribute
     - [172119](http://trac.webkit.org/changeset/172119) [iOS] strokeRect does not honor lineJoin.
     - [170872](http://trac.webkit.org/changeset/170872) [iOS] Turn on accelerated drawing for WebKit2 by default
@@ -35,7 +45,7 @@
     - [154819](http://trac.webkit.org/changeset/154819) canvas drawing on itself doesn't work with accelerated canvas
     - [154316](http://trac.webkit.org/changeset/154316) Canvas putImageData is not working as expected.  ImageBufferCairo::putImageArray didn't perform pre-multiply in case of zero alpha value.  If the alpha value is not 255, image data should always be pre-multiplied.
     - [153961](http://trac.webkit.org/changeset/153961) memory corruption with putImageData and accelerated canvas.
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [151298](http://trac.webkit.org/changeset/151298) Expose HTMLCanvasElement supportsContext
     - [150137](http://trac.webkit.org/changeset/150137) Remove an overloaded strokeRect in &lt;canvas&gt;
     - [150040](http://trac.webkit.org/changeset/150040) toDataURL can return an empty image in some cases

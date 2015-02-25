@@ -9,13 +9,13 @@
     - [iOS8 to iOS9](diff_iOS8_iOS9)
 - Develop
     - [Develop](Develop)
-    - [Web Inspector](WebInspector)
 - Hardware
     - [Device](Device)
     - [Battery](Battery)
     - [Game Pad](GamePad)
     - [Vibration](Vibration)
 - HTML5
+    - [Stream](Stream)
     - [Web Crypto](WebCrypto)
     - [Web Replay](WebReplay)
     - [Web Timing](WebTiming)
@@ -23,9 +23,8 @@
     - [Pointer Lock](PointerLock)
     - [Web Notification](WebNotification)
 - JavaScript
-    - [JavaScript](JavaScript)
+    - [ES6, JavaScript](JavaScript)
     - [Promises](Promises)
-    - [ES6](ES6)
 - Media
     - [Media](Media)
     - [Image](Image)

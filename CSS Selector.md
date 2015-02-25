@@ -1,5 +1,6 @@
 ### CSS Selector
-- latest
+- latest (iOS 9.x.x)
+    - [179819](http://trac.webkit.org/changeset/179819) Add parsing support for CSS Selector L4's case-insensitive attribute
     - [176241](http://trac.webkit.org/changeset/176241) Add parsing for :role()
     - [175889](http://trac.webkit.org/changeset/175889) CSS4 Selectors: Add multiple pseudo elements support to :matches
     - [175848](http://trac.webkit.org/changeset/175848) Add parsing support for the extended :nth-last-child(An+B of selector-list) defined
@@ -8,5 +9,5 @@
     - [173328](http://trac.webkit.org/changeset/173328) Update the current matching of :read-only and :read-write to the latest spec.
     - [172833](http://trac.webkit.org/changeset/172833) REGRESSION: CSS not() selector does not work when it appears after or within @supports.
     - [172826](http://trac.webkit.org/changeset/172826) Implement the :placeholder-shown pseudo-class from Selectors Level 4.
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [172023](http://trac.webkit.org/changeset/172023) Add a flag for the CSS Selectors level 4 implementation

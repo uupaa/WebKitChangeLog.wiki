@@ -1,5 +1,21 @@
+### WebGL2
+- latest (iOS 9.x.x)
+    - [180285](http://trac.webkit.org/changeset/180285) Promote various WebGL1 extensions to core for WebGL2.
+    - [179842](http://trac.webkit.org/changeset/179842) Texture call format, internal format, and type validation.
+    - [179530](http://trac.webkit.org/changeset/179530) Implement spec section 3.7.1 Setting and getting state (Part 2).
+    - [179482](http://trac.webkit.org/changeset/179482) Implement spec section 3.7.1 Setting and getting state (Part 1).
+    - [179233](http://trac.webkit.org/changeset/179233) Disable various extensions on WebGL2 context that have been promoted to core.
+    - [179158](http://trac.webkit.org/changeset/179158) Actually allow for experimental-webgl2 context creation.
+        - `canvas.getContext("experimental-webgl2")`
+    - [179142](http://trac.webkit.org/changeset/179142) Update IDL for WebGL2.
+    - [178963](http://trac.webkit.org/changeset/178963) Create empty interface files for new WebGL2 objects.
+    - [178674](http://trac.webkit.org/changeset/178674) WebGL2 (spec section 3.1): Add new types to WebGL2 API.
+    - [178390](http://trac.webkit.org/changeset/178390) Support webgl2 context creation.
+
 ### WebGL
-- latest
+- latest (iOS 9.x.x)
+    - [180609](http://trac.webkit.org/changeset/180609) Destroy the GLContext if a GPU restart has been detected.
+    - [179859](http://trac.webkit.org/changeset/179859) Update 1.0.2 conformance layout tests and address new failure.
     - [177235](http://trac.webkit.org/changeset/177235) Implement EXT_blend_minmax as a WebGL 1 extension.
     - [177194](http://trac.webkit.org/changeset/177194) Implement frag depth as a WebGL 1 extension.
     - [177099](http://trac.webkit.org/changeset/177099) Implement Multiple Render Targets as WebGL 1 extension.
@@ -10,7 +26,7 @@
     - [174414](http://trac.webkit.org/changeset/174414) Safari 8 on OSX 10.10 does not run WebGL in Retina HiDPI mode.
     - [173776](http://trac.webkit.org/changeset/173776) Multithreaded WebGL is a bad idea - remove it.
     - [173323](http://trac.webkit.org/changeset/173323) Increase number of maximum active WebGL contexts.
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [170718](http://trac.webkit.org/changeset/170718) Fix crash when glsl expressions are too complex.
     - [170849](http://trac.webkit.org/changeset/170849) [iOS] Fix crash with too many nested glsl functions.
     - [170295](http://trac.webkit.org/changeset/170295) [iOS] Fix video in WebGL.
@@ -52,7 +68,7 @@
     - [155379](http://trac.webkit.org/changeset/155379) Enable WebGL for OS X nightlies
     - [155189](http://trac.webkit.org/changeset/155189) WebGL rendering is slow.
     - [154793](http://trac.webkit.org/changeset/154793) CoreGraphics can provide greyscale image data
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [152531](http://trac.webkit.org/changeset/152531) REGRESSION(r151957): WebGL textures do not show
     - [151226](http://trac.webkit.org/changeset/151226) Support using GLContext from multiple threads
     - [146820](http://trac.webkit.org/changeset/146820) WEBGL_compressed_texture_pvrtc needs implementation

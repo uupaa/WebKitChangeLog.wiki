@@ -1,9 +1,11 @@
 ### WebWorkers
-- WebKit 600.1.4 (iOS 8 相当)
+- latest (iOS 9.x.x)
+    - [178310](http://trac.webkit.org/changeset/178310) Remove support for SharedWorkers
+- WebKit 600.1.4 (iOS 8.x.x)
     - [167436](http://trac.webkit.org/changeset/167436) Add INDEXED_DATABASE_IN_WORKERS
     - [156277](http://trac.webkit.org/changeset/156277) SharedWorkerProcess code is dead
     - [152885](http://trac.webkit.org/changeset/152885) WorkerGlobalScope should support onoffline/ononline event handlers
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 537.51 (iOS 7.x.x)
     - [152100](http://trac.webkit.org/changeset/152100) Remove [NoInterfaceObject] from WorkerGlobalScope
     - [151956](http://trac.webkit.org/changeset/151956) Update AbstractWorker, http://trac.webkit.org/changeset/165740and SharedWorker to match the specification
     - [151169](http://trac.webkit.org/changeset/151169) Automatically generate WorkerContext constructor attributes

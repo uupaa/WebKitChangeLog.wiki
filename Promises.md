@@ -1,7 +1,7 @@
 ### Promises
-- latest
+- latest (iOS 9.x.x)
     - [173681](http://trac.webkit.org/changeset/173681) Drop Promise.cast.
-- WebKit 600.1.4 (iOS 8 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
     - [164722](http://trac.webkit.org/changeset/164722) ENABLE_PROMISES is improperly specified as ENABLE_PROMISE in Features.pm
     - [164396](http://trac.webkit.org/changeset/164396) Convert Promise.prototype.catch to be a built-in
     - [161365](http://trac.webkit.org/changeset/161365) Implement Promise.all()

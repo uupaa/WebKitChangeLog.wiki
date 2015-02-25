@@ -1,10 +1,8 @@
-### Blink
-### Chromium
-### Android
-- latest
+### Blink/Chromium/Android
+- latest (iOS 9.x.x)
     - [172883](http://trac.webkit.org/changeset/172883) Remove LevelDB.
-- WebKit 600.1.4 (iOS 8 相当)
-- WebKit 537.51 (iOS 7 相当)
+- WebKit 600.1.4 (iOS 8.x.x)
+- WebKit 537.51 (iOS 7.x.x)
     - [167760](http://trac.webkit.org/changeset/167760) [Blink][Chromiun] Remove screenColorProfile(). Only chromium used screenColorProfile() since [r120789](http://trac.webkit.org/changeset/120789).
     - [149270](http://trac.webkit.org/changeset/149270) [Blink][Chromium] Remove Chromium code from Tools/BuildSlaveSupport
     - [147893](http://trac.webkit.org/changeset/147893) [Blink][Android] Remove the android code from WebCore
