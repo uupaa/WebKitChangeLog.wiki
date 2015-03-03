@@ -1,5 +1,6 @@
 ### Web Notification
 - latest (iOS 9.x.x)
+    - [180871](http://trac.webkit.org/changeset/180871) Make NotificationCenter / Notification suspendable
     - [177073](http://trac.webkit.org/changeset/177073) [GTK][WK2] Add HTML5 Notifications support
 - WebKit 600.1.4 (iOS 8.x.x)
 - WebKit 537.51 (iOS 7.x.x)

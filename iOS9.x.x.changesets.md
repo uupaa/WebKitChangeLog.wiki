@@ -2,48 +2,38 @@
 
 WebKit 600.1.4 以降の変化をまとめました。
 
-- Canvas
-    - Canvas の最大サイズが 2048x2048 から 16384x16384 に変更されました
-    - 2048px 以上の Canvas を作成することで GPU アクセラレーションをOFFにするワークアラウンドは機能しなくなりました
-- CSS
-    - CSS 4 の取り込みが始まりました
-    - `calc()` の不具合が多数修正されています
-    - grad や ms といった単位が利用可能になりました
-    - `-webkit-animation-*` がアンプレフィックスになりました
-- Develop
-    - console.table が実装されました
-- DOM
-    - ES6 のテンプレート文字列を cloneNode(true)できない不具合が修正されました
+- HTML/DOM/CSS
+    - ES6 のテンプレート文字列を node.cloneNode(true)できない不具合が修正されました
+    - `<attachment>` の実装が始まりました
+    - CSS 4 の実装が始まりました
+    - `calc()` の不具合が多数修正されました
+    - CSS calc で grad や ms などの単位系が利用可能になりました
+    - `-webkit-animation-*` がアンプレフィックスされました
 - JavaScript/ES6
-    - add `Array.from()`
-    - add `Array.of()`
     - add `new Symbol()`
     - add `class Foo { }`
-    - add `String#repeat()`
-    - add `Number.isNaN()`
-    - add `Number.isSafeInteger()`
-    - add `Number.EPSILON`
-    - add `Number.MAX_SAFE_INTEGER`
-    - add `Number.MIN_SAFE_INTEGER`
-    - add `Number.isFinite()`
-    - add `Number.isInteger()`
-    - add `Number.parseFloat()`
-    - add `Number.parseInt()`
-    - add `String#startWith()`
-    - add `String#endWith()`
-    - add `String#contains()` -> `String#includes()`
+    - add `Array.from()`, `Array.of()`
+    - add `Number.isNaN()`, `Number.isSafeInteger()`
+    - add `Number.EPSILON`, `Number.MAX_SAFE_INTEGER`, `Number.MIN_SAFE_INTEGER`
+    - add `Number.isFinite()`, `Number.isInteger()`, `Number.parseFloat()`, `Number.parseInt()`
+    - add `String#repeat()`, `String#startWith()`, `String#endWith()`, `String#includes()`
+    - add `console.table()`
     - drop `Promise.cast()`
+- Canvas
+    - ctx.ellipse() が実装されました
+    - Canvas の最大サイズが 2048x2048 から 16384x16384 に変更されました
+    - 2048px 以上の Canvas を作成することで GPU アクセラレーションをOFFにするワークアラウンドは機能しなくなりました
 - Stream
-    - add ReadableStream
+    - Stream の実装が始まりました
 - SVG
-    - add `-webkit-mask-image`
+    - `-webkit-mask-image` が実装されました
 - WebGL
-    - implement some WebGL1 extension support.
-    - begin WebGL2 support
+    - WebGL2 の実装が始まりました
+    - 幾つかの WebGL1 extension がサポートされました
 - Web Notifications
-    - support
+    - Web Notifications の実装が始まりました
 - WebSQL
-    - remove function on WebWorkers
+    - WebWorkers で WebSQL が利用不能になりました
 - WebWorkers
-    - remove support for SharedWorkers
+    - SharedWorkers が再び利用不能になりました
 

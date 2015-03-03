@@ -1,7 +1,10 @@
 ### HTML
 - latest (iOS 9.x.x)
-    - [179102](http://trac.webkit.org/changeset/179102) Setting HTMLMarqueeElement.trueSpeed doesn't work
-        - `marquee.trueSpeed = true`
+    - [180785](http://trac.webkit.org/changeset/180785) Adding support for serializing `HTMLAttachment` elements.
+    - [180784](http://trac.webkit.org/changeset/180784) `<attachment>` should have an inactive style (gray in background)
+    - [180780](http://trac.webkit.org/changeset/180780) `<attachment>` label baseline should match that of the surrounding text
+    - [180720](http://trac.webkit.org/changeset/180720) Implement `<attachment>` element appearance on Mac
+    - [179102](http://trac.webkit.org/changeset/179102) Setting HTMLMarqueeElement.trueSpeed doesn't work. `marquee.trueSpeed = true`
 - WebKit 600.1.4 (iOS 8.x.x)
 - WebKit 537.51 (iOS 7.x.x)
 - latest

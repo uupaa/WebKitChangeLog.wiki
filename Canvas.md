@@ -1,5 +1,7 @@
 ### Canvas
 - latest (iOS 9.x.x)
+    - [180882](http://trac.webkit.org/changeset/180882) Make clip-path work on `<video>`, `<canvas>` etc.
+    - [180790](http://trac.webkit.org/changeset/180790) Add support for canvas `ellipse` method
     - [180583](http://trac.webkit.org/changeset/180583) [iOS Media] Be specific about which document to use for the timeline background canvas. `-webkit-canvas`
     - [180520](http://trac.webkit.org/changeset/180520) [iOS] Max canvas size is lower than expected
     - [180511](http://trac.webkit.org/changeset/180511) Drawing an SVG image into a canvas using drawImage() ignores globalAlpha.

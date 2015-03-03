@@ -1,5 +1,6 @@
 ### Media/Video/Audio
 - latest (iOS 9.x.x)
+    - [180774](http://trac.webkit.org/changeset/180774) MediaSource should be suspendable when closed
     - [180274](http://trac.webkit.org/changeset/180274) [iOS] pause video when a tab moves to the background on some devices
     - [180183](http://trac.webkit.org/changeset/180183) [iOS] Unable to play .mp4 file over http with basic http authentication
     - [178655](http://trac.webkit.org/changeset/178655) HTMLMediaElement::isPlayingAudio() should return false if the element is explicitly muted by script.
