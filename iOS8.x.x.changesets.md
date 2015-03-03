@@ -48,6 +48,9 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
 - [未検証][Scroll] 非同期スクロールが有効化されました(Enable async scrolling for iOS) [161610](http://trac.webkit.org/changeset/161610)
 
 ### 削除された機能
+- iOS 8.1 で performance.now() が disabled になりました
+    - https://developer.apple.com/library/ios/releasenotes/Miscellaneous/RN-iOSSDK-8.1/index.html#//apple_ref/doc/uid/TP40014993
+        - The Navigation Timing API has been disabled only on iOS due to performance issues
 - Blink 由来の以下の機能がリポジトリから削除されました
     - ENABLE_SHADOW_DOM
     - ENABLE_STYLE_SCOPED `<style scoped>`
