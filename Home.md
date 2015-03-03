@@ -7,6 +7,8 @@
 - [iOS 8.x](./iOS-8.x-Changesets)
 - [iOS 7.x](./iOS-7.x-Changesets)
 
+GitHub wiki を横断的に検索する場合は、[GitHub wiki search 拡張機能](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc)をインストールすると便利です。(in Chrome)
+
 <!-- 今 175395 (10/30) まで調査済み -->
 
 ## WebKit1(WK1) と WebKit2(WK2) について
