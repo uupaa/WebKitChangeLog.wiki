@@ -1,6 +1,7 @@
 ### CSS Blending
 - latest (iOS 9.x.x)
-    - [178710](http://trac.webkit.org/changeset/178710) Support "plus-darker" in mix-blend mode. (aka `Addition`)
+    - [181191](http://trac.webkit.org/changeset/181191) Support `plus-lighter` in mix-blend mode. `<img style="mix-blend-mode: plus-lighter" src="resources/ducky.png">`
+    - [178710](http://trac.webkit.org/changeset/178710) Support `plus-darker` in mix-blend mode. (aka `Addition`)
         - http://trac.webkit.org/browser/trunk/Source/WebCore/platform/graphics/cg/GraphicsContextCG.cpp?rev=178710#L1537
         - http://trac.webkit.org/browser/trunk/LayoutTests/css3/blending/blend-mode-simple-composited.html?rev=178710
         - http://trac.webkit.org/browser/trunk/LayoutTests/platform/mac/css3/blending/blend-mode-simple-expected.png?rev=178710

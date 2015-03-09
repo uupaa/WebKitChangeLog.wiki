@@ -1,5 +1,6 @@
 ### HTML
 - latest (iOS 9.x.x)
+    - [181114](http://trac.webkit.org/changeset/181114) `<attachment>` should support indication of download progress.
     - [180785](http://trac.webkit.org/changeset/180785) Adding support for serializing `HTMLAttachment` elements.
     - [180784](http://trac.webkit.org/changeset/180784) `<attachment>` should have an inactive style (gray in background)
     - [180780](http://trac.webkit.org/changeset/180780) `<attachment>` label baseline should match that of the surrounding text

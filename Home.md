@@ -9,7 +9,7 @@
 
 GitHub wiki を横断的に検索するには、[拡張機能](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc)のインストールがお勧めです。(in Chrome)
 
-<!-- 今 180933 (2015-03-03) まで調査済み -->
+<!--  181275 (2015-03-10) まで調査済み -->
 
 ## WebKit1(WK1) と WebKit2(WK2) について
 

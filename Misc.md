@@ -1,5 +1,6 @@
 ### Misc
 - latest (iOS 9.x.x)
+    - [181107](http://trac.webkit.org/changeset/181107) Add basic support for character sets to the URL Filter parser.
     - [180621](http://trac.webkit.org/changeset/180621) [ARIA] Implement support for ARIA 1.1 'searchbox' role
     - [180600](http://trac.webkit.org/changeset/180600) [ARIA] Implement support for ARIA 1.1 'switch' role
     - [179567](http://trac.webkit.org/changeset/179567) Additional emoji support.

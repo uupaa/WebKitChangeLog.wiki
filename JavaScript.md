@@ -1,5 +1,9 @@
 ### ES6
 - latest (iOS 9.x.x)
+    - [181183](http://trac.webkit.org/changeset/181183) Object Literal Extensions - Methods. `o={foo(){return 10;}};o.foo()`
+    - [181121](http://trac.webkit.org/changeset/181121) Object Literal Extensions - Shorthand Properties (Identifiers). `Object.keys({a,b}).join() === "a,b"`
+    - [181084](http://trac.webkit.org/changeset/181084) Implement ES6 StringIterator.
+    - [181077](http://trac.webkit.org/changeset/181077) Upgrade ES6 Iterator interfaces
     - [180370](http://trac.webkit.org/changeset/180370) Implement `Array.from()`
     - [179429](http://trac.webkit.org/changeset/179429) Implement ES6 Symbol. `var sym = new Symbol()`
     - [179371](http://trac.webkit.org/changeset/179371) Implement ES6 class syntax without inheritance support. `class Human { constructor() {} method() {} }`

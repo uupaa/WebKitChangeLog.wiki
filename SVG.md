@@ -1,5 +1,6 @@
 ### SVG
 - latest (iOS 9.x.x)
+    - [181155](http://trac.webkit.org/changeset/181155) [iOS] SVG fonts are garbled
     - [179626](http://trac.webkit.org/changeset/179626) When using SVG as an image, we should load datauri images when these images are not in the image cache.
     - [177330](http://trac.webkit.org/changeset/177330) Import Mozilla test suite for SVG.
     - [177155](http://trac.webkit.org/changeset/177155) [SVG Masking] Enable the use of <mask> elements for -webkit-mask-image

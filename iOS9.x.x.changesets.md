@@ -9,7 +9,10 @@ WebKit 600.1.4 以降の変化をまとめました。
     - `calc()` の不具合が多数修正されました
     - CSS calc で grad や ms などの単位系が利用可能になりました
     - `-webkit-animation-*` がアンプレフィックスされました
+    - `style="mix-blend-mode:plus-lighter"` と `plus-darker` がサポートされました
 - JavaScript/ES6
+    - Object Literal の省略記法が実装されました `{a,b}`
+    - String Iterator がサポートされました
     - add `new Symbol()`
     - add `class Foo { }`
     - add `Array.from()`, `Array.of()`
