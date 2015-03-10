@@ -25,7 +25,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - drop `Promise.cast()`
 - Canvas
     - ctx.ellipse() が実装されました
-    - Canvas の最大サイズが 2048x2048 から 16384x16384 に変更されました
+    - iOS Mobile Safari における Canvas の最大サイズが 2048 x 2048 から 16384 x 16384 に変更されました
     - 2048px 以上の Canvas を作成することで GPU アクセラレーションをOFFにするワークアラウンドは機能しなくなりました
 - Stream
     - Stream の実装が始まりました
@@ -40,4 +40,3 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - WebWorkers で WebSQL が利用不能になりました
 - WebWorkers
     - SharedWorkers が再び利用不能になりました
-
