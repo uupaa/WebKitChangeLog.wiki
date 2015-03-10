@@ -1,6 +1,7 @@
 ## iOS 9.x.x Changesets
 
-WebKit 600.1.4 以降の変化をまとめました。
+WebKit 600.1.4 以降の変化をまとめました。  
+WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 
 - HTML/DOM/CSS
     - ES6 のテンプレート文字列を node.cloneNode(true)できない不具合が修正されました
