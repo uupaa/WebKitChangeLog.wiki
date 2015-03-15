@@ -6,9 +6,6 @@
     - [180780](http://trac.webkit.org/changeset/180780) `<attachment>` label baseline should match that of the surrounding text
     - [180720](http://trac.webkit.org/changeset/180720) Implement `<attachment>` element appearance on Mac
     - [179102](http://trac.webkit.org/changeset/179102) Setting HTMLMarqueeElement.trueSpeed doesn't work. `marquee.trueSpeed = true`
-- WebKit 600.1.4 (iOS 8.x.x)
-- WebKit 537.51 (iOS 7.x.x)
-- latest
     - [178097](http://trac.webkit.org/changeset/178097) HTMLSelectElement and HTMLOptionsCollection add() method should support index as second argument.
     - [172989](http://trac.webkit.org/changeset/172989) FileReader cannot read files selected with `<input type="file">` in iOS 8
     - [172914](http://trac.webkit.org/changeset/172914) Merge r172317 - HTML `<sub>` and `<sup>` elements do not work in some 64-bit builds.

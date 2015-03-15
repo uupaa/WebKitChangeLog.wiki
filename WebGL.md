@@ -5,8 +5,7 @@
     - [179530](http://trac.webkit.org/changeset/179530) Implement spec section 3.7.1 Setting and getting state (Part 2).
     - [179482](http://trac.webkit.org/changeset/179482) Implement spec section 3.7.1 Setting and getting state (Part 1).
     - [179233](http://trac.webkit.org/changeset/179233) Disable various extensions on WebGL2 context that have been promoted to core.
-    - [179158](http://trac.webkit.org/changeset/179158) Actually allow for experimental-webgl2 context creation.
-        - `canvas.getContext("experimental-webgl2")`
+    - [179158](http://trac.webkit.org/changeset/179158) Actually allow for experimental-webgl2 context creation. `canvas.getContext("experimental-webgl2")`
     - [179142](http://trac.webkit.org/changeset/179142) Update IDL for WebGL2.
     - [178963](http://trac.webkit.org/changeset/178963) Create empty interface files for new WebGL2 objects.
     - [178674](http://trac.webkit.org/changeset/178674) WebGL2 (spec section 3.1): Add new types to WebGL2 API.
