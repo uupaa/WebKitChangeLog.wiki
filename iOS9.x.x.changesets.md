@@ -12,7 +12,14 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - `-webkit-animation-*` がアンプレフィックスされました
     - `style="mix-blend-mode:plus-lighter"` と `plus-darker` がサポートされました
 - JavaScript/ES6
-    - Object Literal の省略記法が実装されました `{a,b}`
+    - Object Literal Property Value Shorthand が実装されました
+
+        ```js
+            var a = 1, b = 2;
+            var es5obj = { a: 1, b: 2 };
+            var es6obj = { a, b }; // プロパティ名と変数名が同じなら省略可能
+        ```
+
     - String Iterator がサポートされました
     - add `new Symbol()`
     - add `class Foo { }`
