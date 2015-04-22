@@ -1,5 +1,7 @@
 ### Misc
 - latest (iOS 9.x.x)
+    - [181351](http://trac.webkit.org/changeset/181351) Add support for more emoji with variation.
+    - [181286](http://trac.webkit.org/changeset/181286) [iOS] Add WebKitSystemInterface for iOS 8.2
     - [181107](http://trac.webkit.org/changeset/181107) Add basic support for character sets to the URL Filter parser.
     - [180621](http://trac.webkit.org/changeset/180621) [ARIA] Implement support for ARIA 1.1 'searchbox' role
     - [180600](http://trac.webkit.org/changeset/180600) [ARIA] Implement support for ARIA 1.1 'switch' role

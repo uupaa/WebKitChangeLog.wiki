@@ -1,5 +1,7 @@
 ### Canvas
 - latest (iOS 9.x.x)
+    - [181415](http://trac.webkit.org/changeset/181415) Users of Heap::deprecatedReportExtraMemory should switch to reportExtraMemoryAllocated+reportExtraMemoryVisited
+    - [181301](http://trac.webkit.org/changeset/181301) [iOS][cocoa][CG] Have Canvas use the IOSurfacePool
     - [180882](http://trac.webkit.org/changeset/180882) Make clip-path work on `<video>`, `<canvas>` etc.
     - [180790](http://trac.webkit.org/changeset/180790) Add support for canvas `ellipse` method
     - [180583](http://trac.webkit.org/changeset/180583) [iOS Media] Be specific about which document to use for the timeline background canvas. `-webkit-canvas`

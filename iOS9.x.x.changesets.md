@@ -4,6 +4,8 @@ WebKit 600.1.4 以降の変化をまとめました。
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 
 - HTML/DOM/CSS
+    - CSS Animations Level 2 のサポートに向けた作業が開始されました。`CSS_ANIMATIONS_LEVEL_2`
+        - `-webkit-animation-trigger`
     - ES6 のテンプレート文字列を node.cloneNode(true)できない不具合が修正されました
     - `<attachment>` の実装が始まりました
     - CSS 4 の実装が始まりました
@@ -20,9 +22,12 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
             var es6obj = { a, b }; // プロパティ名と変数名が同じなら省略可能
         ```
 
-    - String Iterator がサポートされました
+    - Octet literal の実装が入りました。 `Number("0o12") === 0x0a`
+    - Binary literal の実装が入りました。 `Number("0b1010") === 0x0a`
+    - String
+        - String Iterator の実装が入りました
     - add `new Symbol()`
-    - add `class Foo { }`
+    - add `class Foo extends Base { super }`
     - add `Array.from()`, `Array.of()`
     - add `Number.isNaN()`, `Number.isSafeInteger()`
     - add `Number.EPSILON`, `Number.MAX_SAFE_INTEGER`, `Number.MIN_SAFE_INTEGER`
@@ -31,6 +36,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - add `console.table()`
     - drop `Promise.cast()`
 - Canvas
+    - 多数のCanvasを持つページにおけるCanvasのキャッシュヒット率が改善されました
     - ctx.ellipse() が実装されました
     - iOS Mobile Safari における Canvas の最大サイズが 2048 x 2048 から 16384 x 16384 に変更されました
     - 2048px 以上の Canvas を作成することで GPU アクセラレーションをOFFにするワークアラウンドは機能しなくなりました

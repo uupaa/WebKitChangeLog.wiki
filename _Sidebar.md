@@ -42,6 +42,7 @@
         - [Shaders](CSS Shaders)
         - [Blending](CSS Blending)
         - [Selector](CSS Selector)
+        - [Animation](CSS Animation)
         - [Grid Layout](CSS GridLayout)
         - [Multicolumn](CSS Multicolumn)
         - [Custom Filter](CSS CustomFilter)

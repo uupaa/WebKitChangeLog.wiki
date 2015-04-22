@@ -1,5 +1,8 @@
 ### WebGL2
 - latest (iOS 9.x.x)
+    - [181596](http://trac.webkit.org/changeset/181596) Instancing draw calls.
+    - [181573](http://trac.webkit.org/changeset/181573) Multiple Render Targets
+    - [181571](http://trac.webkit.org/changeset/181571) Vertex Array Objects.
     - [180285](http://trac.webkit.org/changeset/180285) Promote various WebGL1 extensions to core for WebGL2.
     - [179842](http://trac.webkit.org/changeset/179842) Texture call format, internal format, and type validation.
     - [179530](http://trac.webkit.org/changeset/179530) Implement spec section 3.7.1 Setting and getting state (Part 2).

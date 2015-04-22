@@ -1,5 +1,10 @@
 ### ES6
 - latest (iOS 9.x.x)
+    - [181618](http://trac.webkit.org/changeset/181618) Enable ES6 classes by default
+    - [181497](http://trac.webkit.org/changeset/181497) Add binary and octal literal support
+    - [181419](http://trac.webkit.org/changeset/181419) "static" should not be a reserved keyword in non-strict mode even when ES6 class is enabled
+    - [181333](http://trac.webkit.org/changeset/181333) Upgrade Map, Set and WeakMap constructor interface
+    - [181293](http://trac.webkit.org/changeset/181293) Support extends and super keywords. `class Foo extends Base { super }`
     - [181183](http://trac.webkit.org/changeset/181183) Object Literal Extensions - Methods. `o={foo(){return 10;}};o.foo()`
     - [181121](http://trac.webkit.org/changeset/181121) Object Literal Extensions - Shorthand Properties (Identifiers). `Object.keys({a,b}).join() === "a,b"`
     - [181084](http://trac.webkit.org/changeset/181084) Implement ES6 StringIterator.

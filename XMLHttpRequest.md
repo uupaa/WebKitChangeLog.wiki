@@ -1,5 +1,6 @@
 ### XMLHttpRequest
 - latest (iOS 9.x.x)
+    - [181480](http://trac.webkit.org/changeset/181480) XMLHttpRequests should not prevent a page from entering PageCache
     - [175053](http://trac.webkit.org/changeset/175053) XMLHttpRequest should support attribute responseURL as per latest XHR spec.
     - [173552](http://trac.webkit.org/changeset/173552) The overrideMimeType in XMLHttpRequest should throw the exception.
     - [173254](http://trac.webkit.org/changeset/173254) XMLHttpRequest always defaults Content-Type to application/xml, while it should depend on data type

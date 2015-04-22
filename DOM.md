@@ -1,5 +1,6 @@
 ### DOM
 - latest (iOS 9.x.x)
+    - [181396](http://trac.webkit.org/changeset/181396) Optimize offsetWidth and offsetHeight to avoid doing layouts.
     - [177372](http://trac.webkit.org/changeset/177372) Nested template contents are not cloned by document.importNode
     - [177366](http://trac.webkit.org/changeset/177366) Document.contentType implementation
     - [174336](http://trac.webkit.org/changeset/174336) Add a deprecation warning for Element.webkitMatchesSelector
