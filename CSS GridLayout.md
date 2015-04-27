@@ -1,5 +1,6 @@
 ### CSS Grid Layout
 - latest (iOS 9.x.x)
+    - [182613](http://trac.webkit.org/changeset/182613) Implement `justify-self` and `justify-item` css properties.
 - WebKit 600.1.4 (iOS 8.x.x)
     - [171010](http://trac.webkit.org/changeset/171010) Implement justify-self css property
     - [170996](http://trac.webkit.org/changeset/170996) Update grid-auto-flow to the new syntax

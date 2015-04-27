@@ -1,5 +1,18 @@
+### ES7
+- latest (iOS 9.x.x)
+    - [181871](http://trac.webkit.org/changeset/181871) Implement `Array.prototype.includes`
+
 ### ES6
 - latest (iOS 9.x.x)
+    - [183141](http://trac.webkit.org/changeset/183141) Implement `String.codePointAt()`
+    - [183006](http://trac.webkit.org/changeset/183006) Implement `Object.is`
+    - [182994](http://trac.webkit.org/changeset/182994) Implement `WeakSet`
+    - [182915](http://trac.webkit.org/changeset/182915) Implement `Symbol.for` and `Symbol.keyFor`
+    - [182911](http://trac.webkit.org/changeset/182911) Use specific functions for `@@iterator` functions
+    - [182668](http://trac.webkit.org/changeset/182668) Implement `Array.prototype.values`
+    - [182653](http://trac.webkit.org/changeset/182653) Enable `Symbol` in web pages
+    - [182343](http://trac.webkit.org/changeset/182343) Implement ES6 `Object.getOwnPropertySymbols`
+    - [182218](http://trac.webkit.org/changeset/182218) class syntax should allow static setters and getters
     - [181618](http://trac.webkit.org/changeset/181618) Enable ES6 classes by default
     - [181497](http://trac.webkit.org/changeset/181497) Add binary and octal literal support
     - [181419](http://trac.webkit.org/changeset/181419) "static" should not be a reserved keyword in non-strict mode even when ES6 class is enabled
@@ -61,6 +74,7 @@
 
 ### JavaScript
 - latest (iOS 9.x.x)
+    - [181868](http://trac.webkit.org/changeset/181868) defineGetter/defineSetter should throw exceptions
     - [177505](http://trac.webkit.org/changeset/177505) [GTK] Add support for FTL JIT on ARM64
     - [177315](http://trac.webkit.org/changeset/177315) [EFL] FTL JIT not working on ARM64
     - [176297](http://trac.webkit.org/changeset/176297) Add a setting to toggle DOMTimer throttling support

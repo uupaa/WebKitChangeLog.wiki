@@ -2,6 +2,8 @@
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
 - latest (iOS 9.x.x)
+    - [182525](http://trac.webkit.org/changeset/182525) Remove CSS functions min() and max() which had been dropped from specification. `-webkit-min()`, `-webkit-max()`
+    - [181824](http://trac.webkit.org/changeset/181824) Remove the prefix for CSS Transforms. `style.webkitTransform`
     - [180150](http://trac.webkit.org/changeset/180150) `text-underline-position: under` has multiple correctness issues
     - [179883](http://trac.webkit.org/changeset/179883) `text-underline-position: under` is broken
     - [178627](http://trac.webkit.org/changeset/178627) Converting time, angle and frequency units in CSS calc() function

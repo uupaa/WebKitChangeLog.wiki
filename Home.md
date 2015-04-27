@@ -1,3 +1,5 @@
+last update: 2015-04-27
+
 [WebKit Changeset](http://trac.webkit.org/) にある情報を元に、次期 iOS に搭載される可能性の高いトピックをピックアップしています。
 
 以下のリンクも参照してください。
@@ -10,7 +12,6 @@
 
 GitHub wiki を横断的に検索するには、[拡張機能](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc)のインストールがお勧めです。(in Chrome)
 
-<!--  181686 (2015-03-17) まで調査済み -->
 ## WebKit1(WK1) と WebKit2(WK2) について
 
 - WebKit1 と WebKit2 には互換性がありません
