@@ -42,17 +42,24 @@
 
 ## ForceMouseEvent
 
-`window.WebKitMouseForceEvent`, `HTMLElement#webkitmouseforcecancelled`, `HTMLElement#webkitmouseforcechanged`, `HTMLElement#webkitmouseforceclick`, `HTMLElement#webkitmouseforcedown`, `HTMLElement#webkitmouseforceup`, `HTMLElement#webkitmouseforcewillbegin`
-`MouseEvent#force` property が追加されました
+MouseEvent にタッチの強弱を示すイベントが追加されています。
 
-```IDL
- interface MouseEvent : UIEvent {
-     [Conditional=POINTER_LOCK]      readonly attribute long             movementX;
-     [Conditional=POINTER_LOCK]      readonly attribute long             movementY;
-+    [Conditional=MOUSE_FORCE_EVENTS]readonly attribute double           force;
- }
-```
+- `window.WebKitMouseForceEvent`
+- `webkitmouseforcecancelled`
+- `webkitmouseforcechanged`
+- `webkitmouseforceclick`
+- `webkitmouseforcedown`
+- `webkitmouseforceup`
+- `webkitmouseforcewillbegin`
+- `MouseEvent#force` property
 
+    ```IDL
+     interface MouseEvent : UIEvent {
+         [Conditional=POINTER_LOCK]      readonly attribute long   movementX;
+         [Conditional=POINTER_LOCK]      readonly attribute long   movementY;
+    +    [Conditional=MOUSE_FORCE_EVENTS]readonly attribute double force;
+     }
+    ```
 
 # ES6
 

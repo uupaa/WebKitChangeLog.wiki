@@ -31,10 +31,10 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - `WeakSet` が実装されました
     - `Symbol` が実装されました
     - `Array.prototype.values` が実装されました
-    - `Object.assign` が実装されました ( [例](./Examples#object-assign) )
-    - `Object.getOwnPropertySymbols` が実装されました ( [例](./Examples#object-getownpropertysymbols) )
-    - Object Literal Property Value Shorthand が実装されました ( [例](./Examples#objectliteralpropertyvalueshorthand) )
-    - Octet literal と Binary literal の実装が入りました ( [例](./Examples#octetandbinaryliteral) )
+    - `Object.assign` が実装されました ( [例](./Examples#objectassign) )
+    - `Object.getOwnPropertySymbols` が実装されました ( [例](./Examples#objectgetownpropertysymbols) )
+    - Object Literal Property Value Shorthand が実装されました ( [例](./Examples#object-literal-property-value-shorthand) )
+    - Octet literal と Binary literal の実装が入りました ( [例](./Examples#octet-and-binary-literal) )
     - String Iterator の実装が入りました。
     - `class Foo extends Base { super }` が利用可能になりました
     - `Array.from()`, `Array.of()` が実装されました
