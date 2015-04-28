@@ -4,14 +4,13 @@ WebKit 600.1.4 以降の変化をまとめました。
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 
 - Feature List (2015-03-30)
-    - Feature list in WebKit の提供が開始されようとしています ( [例](./Example#featurelistinwebkit) )
+    - Feature list in WebKit の提供が開始されようとしています ( [例](./Examples#featurelistinwebkit) )
         - [WebCore](http://trac.webkit.org/browser/trunk/Source/WebCore/features.json)
         - [JavaScriptCore](http://trac.webkit.org/browser/trunk/Source/JavaScriptCore/features.json)
-    - [Chromium feature list](https://www.chromestatus.com/features)
-    - [IE feature table](https://status.modern.ie/)
+    - これは [Chromium feature list](https://www.chromestatus.com/features) や [IE feature list](https://status.modern.ie/) と同様の情報を提供する準備と思われます
 
 - HTML/DOM/CSS
-    - `ForceMouseEvent` の実装が開始されました ( [例](./Example#forcemouseevent) )
+    - `ForceMouseEvent` の実装が開始されました ( [例](./Examples#forcemouseevent) )
     - CSS Animations Level 2 のサポートに向けた作業が開始されました。`CSS_ANIMATIONS_LEVEL_2`
         - `-webkit-animation-trigger`
     - ES6 のテンプレート文字列を node.cloneNode(true)できない不具合が修正されました
@@ -32,10 +31,10 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - `WeakSet` が実装されました
     - `Symbol` が実装されました
     - `Array.prototype.values` が実装されました
-    - `Object.assign` が実装されました ( [例](./Example#object-assign) )
-    - `Object.getOwnPropertySymbols` が実装されました ( [例](./Example#object-getownpropertysymbols) )
-    - Object Literal Property Value Shorthand が実装されました ( [例](./Example#objectliteralpropertyvalueshorthand) )
-    - Octet literal と Binary literal の実装が入りました ( [例](./Example#octetandbinaryliteral) )
+    - `Object.assign` が実装されました ( [例](./Examples#object-assign) )
+    - `Object.getOwnPropertySymbols` が実装されました ( [例](./Examples#object-getownpropertysymbols) )
+    - Object Literal Property Value Shorthand が実装されました ( [例](./Examples#objectliteralpropertyvalueshorthand) )
+    - Octet literal と Binary literal の実装が入りました ( [例](./Examples#octetandbinaryliteral) )
     - String Iterator の実装が入りました。
     - `class Foo extends Base { super }` が利用可能になりました
     - `Array.from()`, `Array.of()` が実装されました
