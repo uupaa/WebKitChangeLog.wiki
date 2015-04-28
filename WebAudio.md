@@ -1,5 +1,6 @@
 ### WebAudio
 - latest (iOS 9.x.x)
+    - [183424](http://trac.webkit.org/changeset/183424) AudioContext does not remove user-gesture restriction during resume()
     - [182141](http://trac.webkit.org/changeset/182141) [iOS] When Web Audio is interrupted by a phone call, it cannot be restarted.
     - [180934](http://trac.webkit.org/changeset/180934) Make AudioContext suspendable when it is not rendering
     - [179843](http://trac.webkit.org/changeset/179843) [Mac] Disable the currentTime estimation code in HTMLMediaElement for Yosemite+

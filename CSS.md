@@ -2,6 +2,7 @@
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
 - latest (iOS 9.x.x)
+    - [183304](http://trac.webkit.org/changeset/183304) Implement parsing support for `font-synthesis` CSS property
     - [182525](http://trac.webkit.org/changeset/182525) Remove CSS functions min() and max() which had been dropped from specification. `-webkit-min()`, `-webkit-max()`
     - [181824](http://trac.webkit.org/changeset/181824) Remove the prefix for CSS Transforms. `style.webkitTransform`
     - [180150](http://trac.webkit.org/changeset/180150) `text-underline-position: under` has multiple correctness issues

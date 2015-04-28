@@ -4,7 +4,11 @@
 
 ### ES6
 - latest (iOS 9.x.x)
-    - [183141](http://trac.webkit.org/changeset/183141) Implement `String.codePointAt()`
+    - [183373](http://trac.webkit.org/changeset/183373) Implement ES6 template literals
+    - [183358](http://trac.webkit.org/changeset/183358) Implement `Math.clz32()`, remove `Number.clz()`
+    - [183315](http://trac.webkit.org/changeset/183315) Implement `String.fromCodePoint`
+    - [183199](http://trac.webkit.org/changeset/183199) Implement `Object.assign`
+    - [183141](http://trac.webkit.org/changeset/183141) Implement `String.codePointAt`
     - [183006](http://trac.webkit.org/changeset/183006) Implement `Object.is`
     - [182994](http://trac.webkit.org/changeset/182994) Implement `WeakSet`
     - [182915](http://trac.webkit.org/changeset/182915) Implement `Symbol.for` and `Symbol.keyFor`
