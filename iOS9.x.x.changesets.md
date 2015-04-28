@@ -4,10 +4,10 @@ WebKit 600.1.4 以降の変化をまとめました。
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 
 - Feature List (2015-03-30)
-    - Feature list in WebKit の提供が開始されようとしています ( [例](./Examples#featurelistinwebkit) )
+    - WebKit版の feature list の提供が始まるかもしれません ( [例](./Examples#featurelistinwebkit) )
         - [WebCore](http://trac.webkit.org/browser/trunk/Source/WebCore/features.json)
         - [JavaScriptCore](http://trac.webkit.org/browser/trunk/Source/JavaScriptCore/features.json)
-    - これは [Chromium feature list](https://www.chromestatus.com/features) や [IE feature list](https://status.modern.ie/) と同様の情報を提供する準備と思われます
+    - これは [Chromium feature list](https://www.chromestatus.com/features) や [IE feature list](https://status.modern.ie/) とよく似た情報を、サードパーティ開発者(我々WebDeveloper)に提供する準備のようにも見えます
 
 - HTML/DOM/CSS
     - `ForceMouseEvent` の実装が開始されました ( [例](./Examples#forcemouseevent) )
