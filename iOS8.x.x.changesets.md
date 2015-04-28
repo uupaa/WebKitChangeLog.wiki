@@ -1,5 +1,3 @@
-## iOS 8.x.x Changesets
-
 WebKit 538.34.9 〜 WebKit 600.1.4 までの変化をまとめました。
 
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。

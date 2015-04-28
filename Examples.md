@@ -1,42 +1,43 @@
 # Feature list in WebKit
-    - [WebCore](http://trac.webkit.org/browser/trunk/Source/WebCore/features.json)
-        - Streams
-        - CSS Grid Layout Level 1
-        - CSS Selectors Level 4
-        - CSS Media Queries Level 4
-        - CSS Positioned Layout Module Level 3
-        - CSS Shapes Level 1
-        - Element.closest()
-        - Force Click Events (Prototyping)
-        - Readable Streams
-        - CSS Selector :any-link
-        - CSS Selector :lang() level 4
-        - CSS Selector :matches()
-        - CSS Selector :not() level 4
-        - CSS Selector :nth-child(An+B of selector list) and :nth-last-child(An+B of selector list)
-        - CSS Selector :placeholder-shown
-        - Case-insensitive attribute selectors
-        - Interaction Media Features (pointer, hover, any-pointer, any-hover)
-        - MicroData (Removed)
-        - Navigator.hardwareConcurrency
-        - Position: sticky
-        - Readable Streams
-        - Shape outside for floats
-        - Shared Web Workers(Removed)
-    - [JavaScriptCore](http://trac.webkit.org/browser/trunk/Source/JavaScriptCore/features.json)
-        - ASM.js
-        - ES6
-            - Classes
-            - WeakMap
-            - Map data structure
-            - Set data structure
-            - Number extensions (ES6)
-            - Octal and binary literals
-            - Promise Objects
-            - Symbol Objects
-            - for...of loops
-        - ES7
-            - Array.prototype.includes
+
+- [WebCore](http://trac.webkit.org/browser/trunk/Source/WebCore/features.json)
+    - Streams
+    - CSS Grid Layout Level 1
+    - CSS Selectors Level 4
+    - CSS Media Queries Level 4
+    - CSS Positioned Layout Module Level 3
+    - CSS Shapes Level 1
+    - Element.closest()
+    - Force Click Events (Prototyping)
+    - Readable Streams
+    - CSS Selector :any-link
+    - CSS Selector :lang() level 4
+    - CSS Selector :matches()
+    - CSS Selector :not() level 4
+    - CSS Selector :nth-child(An+B of selector list) and :nth-last-child(An+B of selector list)
+    - CSS Selector :placeholder-shown
+    - Case-insensitive attribute selectors
+    - Interaction Media Features (pointer, hover, any-pointer, any-hover)
+    - MicroData (Removed)
+    - Navigator.hardwareConcurrency
+    - Position: sticky
+    - Readable Streams
+    - Shape outside for floats
+    - Shared Web Workers(Removed)
+- [JavaScriptCore](http://trac.webkit.org/browser/trunk/Source/JavaScriptCore/features.json)
+    - ASM.js
+    - ES6
+        - Classes
+        - WeakMap
+        - Map data structure
+        - Set data structure
+        - Number extensions (ES6)
+        - Octal and binary literals
+        - Promise Objects
+        - Symbol Objects
+        - for...of loops
+    - ES7
+        - Array.prototype.includes
 
 # HTML/DOM/CSS
 

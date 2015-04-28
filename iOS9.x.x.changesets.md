@@ -1,13 +1,12 @@
-## iOS 9.x.x Changesets
-
 WebKit 600.1.4 以降の変化をまとめました。  
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 
 - Feature List (2015-03-30)
-    - WebKit版の feature list の提供が始まるかもしれません ( [例](./Examples#featurelistinwebkit) )
-        - [WebCore](http://trac.webkit.org/browser/trunk/Source/WebCore/features.json)
-        - [JavaScriptCore](http://trac.webkit.org/browser/trunk/Source/JavaScriptCore/features.json)
-    - これは [Chromium feature list](https://www.chromestatus.com/features) や [IE feature list](https://status.modern.ie/) とよく似た情報を、サードパーティ開発者(我々WebDeveloper)に提供する準備のようにも見えます
+    - WebKit でも [Feature List](http://www.webkit.org/status.html) の提供が始まりました
+        - こちらからリストの元となる json が見られます
+            - [WebCore](http://trac.webkit.org/browser/trunk/Source/WebCore/features.json)
+            - [JavaScriptCore](http://trac.webkit.org/browser/trunk/Source/JavaScriptCore/features.json)
+    - [Chromium](https://www.chromestatus.com/features) や [IE](https://status.modern.ie/) の Feature List と合わせ見することで、いつ頃機能が利用可能になるのか把握しやすくなりました
 
 - HTML/DOM/CSS
     - `ForceMouseEvent` の実装が開始されました ( [例](./Examples#forcemouseevent) )
@@ -64,6 +63,6 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
 - WebWorkers
     - SharedWorkers が再び利用不能になりました
 - WebAudio
-    - WebAudio 再生中 ▶ phone call ▶ WebAudio をリスタートできない不具合が修正されました
+    - WebAudio 再生中に電話がかかってくると WebAudio をリスタートできない不具合が修正されました
 
 

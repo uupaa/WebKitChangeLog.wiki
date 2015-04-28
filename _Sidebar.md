@@ -27,7 +27,7 @@
     - [ES6, JavaScript](JavaScript)
     - [Promises](Promises)
 - Media
-    - [WebRTC](WebRTC):
+    - [WebRTC](WebRTC)
     - [Media](Media)
     - [Image](Image)
     - [WebGL](WebGL)

@@ -1,5 +1,3 @@
-## iOS 7.x Changesets
-
 WebKit 536.26.0 〜 537.51.2 までの変化をまとめました。
 
 - http://trac.webkit.org/changeset/151951 [DOM] add support `document.currentScript` property
