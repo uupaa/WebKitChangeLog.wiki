@@ -6,6 +6,7 @@
 |----------------|------------|-----------|-----------------------------------------|
 | iOS 8.4 beta 2 | 2015-04-27 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.4 beta 1 | 2015-04-15 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
+| iOS 8.3        | 2015-04-08 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.3 beta 2 | 2015-02-24 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.2        | 2015-03-10 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.2 beta 5 | 2015-02-03 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
