@@ -99,4 +99,4 @@ CSS Filter ではなかなか表現できなかった事が、より簡単に表
 
 ## Other
 
-より細かな部分の変更点について知りたい方は https://github.com/uupaa/WebKitChangeLog/wiki/iOS9.x.x.changesets も参照してください
+より細かな変更点について知りたい方は https://github.com/uupaa/WebKitChangeLog/wiki/iOS9.x.x.changesets も参照してください
