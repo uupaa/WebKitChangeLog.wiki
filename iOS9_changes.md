@@ -75,7 +75,7 @@ if (video.webkitSupportsPresentationMode && typeof video.webkitSetPresentationMo
 ## CSS Scroll Snapping のサポート
 
 ユーザの操作を起点としたコンテンツのスクロール終了時に、スナップをどうするか指定できます
-(ここで言うスナップとは、カルーセルUIに並べられた写真をスッスッと左右に指で送る動作をイメージしてください)。
+(ここで言うスナップとは、カルーセルUIに並べられた写真をスッスッと左右に指で送る動作の事です)。
 
 言葉で説明するとちょっとわかりづらいので[動画](https://www.youtube.com/watch?v=mOIjdFNlFtc)も参照してください。
 
