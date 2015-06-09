@@ -44,7 +44,10 @@ JSON でブロックしたいターゲットを指定できるようです。
 
 ## Picture in Picture モードのサポート
 
-iPad の小さな画面で動画等を再生するモードを判別する仕組みが追加されました。
+iOS 9 から iPad で画面分割モードが追加されています。  
+その中の１つに、ピクチャー・イン・ピクチャーモードがあり、画面の四隅で YouTube などの動画を再生できるようです。
+
+それに伴い、動画コンテンツのプレゼンテーションモードをコントロールするための仕組みが追加されました。
 
 ```js
 if (video.webkitSupportsPresentationMode && typeof video.webkitSetPresentationMode === "function") {
