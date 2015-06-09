@@ -12,6 +12,10 @@ last update: 2015-04-27
 
 GitHub wiki を横断的に検索するには、[拡張機能](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc)のインストールがお勧めです。(in Chrome)
 
+## iOS 9 における変化について
+
+iOS Mobile Safari 9 における変化が発表になりました。[こちらのエントリ](./iOS9_changes)で説明します。
+
 ## WebKit1(WK1) と WebKit2(WK2) について
 
 - WebKit1 と WebKit2 には互換性がありません
