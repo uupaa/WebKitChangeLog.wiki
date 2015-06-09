@@ -62,7 +62,8 @@ if (video.webkitSupportsPresentationMode && typeof video.webkitSetPresentationMo
 
 ## ピン止めされたタブと、SVG アイコンをサポート
 
-SVG アイコンが利用可能になるとのことです。`sizes="any" mask` が特徴的です。
+タブを固定(ピン止め)できるようになるとの事です。  
+また SVG アイコンが利用可能になるとのことです。`sizes="any" mask` が特徴的です。
 
 ```html
 <link rel="icon" sizes="any" mask href="website_icon.svg">
