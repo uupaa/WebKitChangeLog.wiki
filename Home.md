@@ -1,5 +1,3 @@
-last update: 2015-04-27
-
 [WebKit Changeset](http://trac.webkit.org/) にある情報を元に、次期 iOS に搭載される可能性の高いトピックをピックアップしています。
 
 以下のリンクも参照してください。
