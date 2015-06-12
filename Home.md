@@ -12,6 +12,16 @@ last update: 2015-04-27
 
 GitHub wiki を横断的に検索するには、[拡張機能](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc)のインストールがお勧めです。(in Chrome)
 
+## Feature List
+
+[Feature List](http://www.webkit.org/status.html) の提供が始まりました。
+
+- こちらからリストの元となる json が見られます
+    - [WebCore](http://trac.webkit.org/browser/trunk/Source/WebCore/features.json)
+    - [JavaScriptCore](http://trac.webkit.org/browser/trunk/Source/JavaScriptCore/features.json)
+
+[Chromium](https://www.chromestatus.com/features) や [IE](https://status.modern.ie/) の Feature List と合わせ見することで、機能の利用可能時期が把握しやすくなりました。
+
 ## iOS 9 における変化について
 
 iOS Mobile Safari 9 における変化が発表になりました。[こちらのエントリ](./iOS9_changes)で説明します。

@@ -2,7 +2,14 @@
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
 - latest (iOS 9.x.x)
-    - [183304](http://trac.webkit.org/changeset/183304) Implement parsing support for `font-synthesis` CSS property
+    - [184065](http://trac.webkit.org/changeset/184065) `background-position` sometimes doesn't work properly with `background-attachment: fixed`
+    - [183878](http://trac.webkit.org/changeset/183878) [Font][CJK][FreeType] Vertical CJK glyphs should not be rendered with synthetic oblique
+    - [183610](http://trac.webkit.org/changeset/183610) Create a named CSS property for system colors
+        - `-apple-system-blue`, `-apple-system-brown`, `-apple-system-gray`
+        - `-apple-system-green`, `-apple-system-orange`, `-apple-system-pink`
+        - `-apple-system-purple`, `-apple-system-red`, `-apple-system-yellow`
+    - [183494](http://trac.webkit.org/changeset/183494) [Font] Implement `font-synthesis` CSS property
+    - [183304](http://trac.webkit.org/changeset/183304) [Font] Implement parsing support for `font-synthesis` CSS property
     - [182525](http://trac.webkit.org/changeset/182525) Remove CSS functions min() and max() which had been dropped from specification. `-webkit-min()`, `-webkit-max()`
     - [181824](http://trac.webkit.org/changeset/181824) Remove the prefix for CSS Transforms. `style.webkitTransform`
     - [180150](http://trac.webkit.org/changeset/180150) `text-underline-position: under` has multiple correctness issues

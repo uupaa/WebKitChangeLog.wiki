@@ -4,6 +4,9 @@
 
 ### ES6
 - latest (iOS 9.x.x)
+    - [183928](http://trac.webkit.org/changeset/183928) Special-case Int32 values in `JSON.stringify`
+    - [183552](http://trac.webkit.org/changeset/183552) Implement Unicode code point escapes
+    - [183450](http://trac.webkit.org/changeset/183450) Add support for typed arrays to the Array profiling
     - [183373](http://trac.webkit.org/changeset/183373) Implement ES6 template literals
     - [183358](http://trac.webkit.org/changeset/183358) Implement `Math.clz32()`, remove `Number.clz()`
     - [183315](http://trac.webkit.org/changeset/183315) Implement `String.fromCodePoint`
@@ -78,6 +81,10 @@
 
 ### JavaScript
 - latest (iOS 9.x.x)
+    - [183985](http://trac.webkit.org/changeset/183985) Throttle `requestAnimationFrame` in subframes that are outside the viewport
+    - [183961](http://trac.webkit.org/changeset/183961) Optimize serialization of quoted JSON strings.
+    - [183787](http://trac.webkit.org/changeset/183787) Large array shouldn't be slow
+    - [183692](http://trac.webkit.org/changeset/183692) `Math.abs()` returns negative
     - [181868](http://trac.webkit.org/changeset/181868) defineGetter/defineSetter should throw exceptions
     - [177505](http://trac.webkit.org/changeset/177505) [GTK] Add support for FTL JIT on ARM64
     - [177315](http://trac.webkit.org/changeset/177315) [EFL] FTL JIT not working on ARM64

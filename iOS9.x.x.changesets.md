@@ -1,14 +1,9 @@
 WebKit 600.1.4 以降の変化をまとめました。  
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 
-- Feature List (2015-03-30)
-    - WebKit でも [Feature List](http://www.webkit.org/status.html) の提供が始まりました
-        - こちらからリストの元となる json が見られます
-            - [WebCore](http://trac.webkit.org/browser/trunk/Source/WebCore/features.json)
-            - [JavaScriptCore](http://trac.webkit.org/browser/trunk/Source/JavaScriptCore/features.json)
-    - [Chromium](https://www.chromestatus.com/features) や [IE](https://status.modern.ie/) の Feature List と合わせ見することで、いつ頃機能が利用可能になるのか把握しやすくなりました
-
 - HTML/DOM/CSS
+    - `Document.scrollingElement` が実装されました
+    - `<img srcset sizes>` の実装が開始されました
     - `ForceMouseEvent` の実装が開始されました ( [例](./Examples#forcemouseevent) )
     - CSS Animations Level 2 のサポートに向けた作業が開始されました。`CSS_ANIMATIONS_LEVEL_2`
         - `-webkit-animation-trigger`
@@ -22,6 +17,12 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - CSS `mix-blend-mode:plus-lighter"` と `mix-blend-mode:plus-darker` が実装されました
     - CSS `font-synthesis` が実装されました
 - JavaScript/ES6/ES7
+    - String.raw が実装されました
+    - viewport の外にあるサブフレーム(描画する必要がないフレーム)で発生する requestAnimationFrame はスロットリング(間引き)が行われます
+    - JSON.stringify( "..." ) が12%速くなりました。クォート処理に対する最適化が行われました
+    - JSON.stringify( Int32 ) が2倍速になりました。Int32 に対する最適化が行われました
+    - [Unicode code point escape](http://trac.webkit.org/browser/trunk/LayoutTests/js/script-tests/unicode-escape-sequences.js) が実装されました
+    - Array.prototype.map などのメソッドが TypedArray でも使用可能になりました
     - `template literals` が実装されました
     - `Number.clz` が削除され `Math.clz32` が実装されました
     - `String.fromCodePoint` が実装されました

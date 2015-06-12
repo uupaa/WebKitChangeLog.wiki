@@ -1,5 +1,6 @@
 ### Canvas
 - latest (iOS 9.x.x)
+    - [184093](http://trac.webkit.org/changeset/184093) Merge r183088 - [Cairo] Implement `Path::addPath`
     - [182750](http://trac.webkit.org/changeset/182750) Canvas `drawImage()` has a security hole when the image isn't yet fully loaded.
     - [181415](http://trac.webkit.org/changeset/181415) Users of Heap::deprecatedReportExtraMemory should switch to reportExtraMemoryAllocated+reportExtraMemoryVisited
     - [181301](http://trac.webkit.org/changeset/181301) [iOS][cocoa][CG] Have Canvas use the IOSurfacePool
