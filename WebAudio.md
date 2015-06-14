@@ -1,5 +1,6 @@
 ### WebAudio
 - latest (iOS 9.x.x)
+    - [184641](http://trac.webkit.org/changeset/184641) AudioContext suspend/resume/close should resolve promises immediately when state is already suspended/active/closed
     - [183424](http://trac.webkit.org/changeset/183424) AudioContext does not remove user-gesture restriction during resume()
     - [182141](http://trac.webkit.org/changeset/182141) [iOS] When Web Audio is interrupted by a phone call, it cannot be restarted.
     - [180934](http://trac.webkit.org/changeset/180934) Make AudioContext suspendable when it is not rendering

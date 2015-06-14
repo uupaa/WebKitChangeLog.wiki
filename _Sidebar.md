@@ -2,11 +2,9 @@ last update: 2015-06-12
 
 [Home](./Home)
 
-<!-- 184287 (2015-05-12) まで調査済み -->
-<!-- 183445 (2015-04-27) まで調査済み -->
+<!-- 185544 (2015-06-13) まで調査済み -->
 
 - [Version Table](VersionTable)
-- [Feature Define](FeatureDefine)
 - Mobile Safari Changesets
     - [iOS 9.x](iOS9.x.x.changesets)
     - [iOS 8.x](iOS8.x.x.changesets)
@@ -61,6 +59,7 @@ last update: 2015-06-12
     - [SVG](SVG)
     - [Font](Font)
     - [HTML](HTML)
+    - [Timer](Timer)
     - [Render](Render)
     - [WebView](WebView)
     - [Subpixel Rendering](SubpixelRendering)

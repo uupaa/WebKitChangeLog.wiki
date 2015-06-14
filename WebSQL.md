@@ -1,5 +1,6 @@
 ### WebSQL
 - latest (iOS 9.x.x)
+    - [185003](http://trac.webkit.org/changeset/185003) WebSQL default functions can bypass authorizer.
     - [184002](http://trac.webkit.org/changeset/184002) [iOS] WebSQL operations are not performed after device is locked
     - [178188](http://trac.webkit.org/changeset/178188) Start removing Web Database support from workers
 - WebKit 600.1.4 (iOS 8.x.x)

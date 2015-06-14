@@ -3,7 +3,6 @@
 以下のリンクも参照してください。
 
 - [Version table](./VersionTable)
-- [Feature define](./FeatureDefine)
 - [iOS 9.x](./iOS9.x.x.changesets)
 - [iOS 8.x](./iOS8.x.x.changesets)
 - [iOS 7.x](./iOS7.x.x.changesets)

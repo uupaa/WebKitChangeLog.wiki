@@ -2,6 +2,8 @@
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
 - latest (iOS 9.x.x)
+    - [185470](http://trac.webkit.org/changeset/185470) Add an appearance keyword for wireless playback / airplay icon.
+        - `-webkit-appearance: -apple-airplay`
     - [184065](http://trac.webkit.org/changeset/184065) `background-position` sometimes doesn't work properly with `background-attachment: fixed`
     - [183878](http://trac.webkit.org/changeset/183878) [Font][CJK][FreeType] Vertical CJK glyphs should not be rendered with synthetic oblique
     - [183610](http://trac.webkit.org/changeset/183610) Create a named CSS property for system colors

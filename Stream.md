@@ -1,5 +1,8 @@
 ### Stream
 - latest (iOS 9.x.x)
+    - [185406](http://trac.webkit.org/changeset/185406) Implement pulling of a source by a ReadableStream
+    - [185114](http://trac.webkit.org/changeset/185114) Implement ReadableStreamReader read method in closed and errored state
+    - [185039](http://trac.webkit.org/changeset/185039) Implement ReadableStreamController constructor
     - [183107](http://trac.webkit.org/changeset/183107) Implement ReadableStreamController
 
         ```IDL

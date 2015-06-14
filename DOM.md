@@ -1,12 +1,12 @@
 ### DOM
 - latest (iOS 9.x.x)
+    - [184435](http://trac.webkit.org/changeset/184435) Add getElementById to DocumentFragment
     - [183967](http://trac.webkit.org/changeset/183967) Consider implementing `Document.scrollingElement`
     - [181396](http://trac.webkit.org/changeset/181396) Optimize offsetWidth and offsetHeight to avoid doing layouts.
     - [177372](http://trac.webkit.org/changeset/177372) Nested template contents are not cloned by document.importNode
     - [177366](http://trac.webkit.org/changeset/177366) Document.contentType implementation
     - [174336](http://trac.webkit.org/changeset/174336) Add a deprecation warning for Element.webkitMatchesSelector
     - [174324](http://trac.webkit.org/changeset/174324) Implement Element.closest() API
-    - [173694](http://trac.webkit.org/changeset/173694) DOM timer throttling for hidden plugins.
 - WebKit 600.1.4 (iOS 8.x.x)
     - [167818](http://trac.webkit.org/changeset/167818) Crash applying editing commands from iframe onload event
     - [162062](http://trac.webkit.org/changeset/162062) DocumentFragment should be constructable.

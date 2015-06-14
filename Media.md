@@ -1,5 +1,11 @@
 ### Media/Video/Audio
 - latest (iOS 9.x.x)
+    - [185402](http://trac.webkit.org/changeset/185402) 3D-transformed video does not display on platforms without accelerated video rendering
+    - [185389](http://trac.webkit.org/changeset/185389) Implement MediaSessionManager to keep track of all MediaSessions.
+    - [185357](http://trac.webkit.org/changeset/185357) [iOS] UI process memory spike, hang when uploading a very large JPEG
+    - [185179](http://trac.webkit.org/changeset/185179) Add basic Media Session support to HTMLMediaElement.
+        - HTMLMediaElement#kind
+        - HTMLMediaElement#session
     - [181120](http://trac.webkit.org/changeset/181120) Implement new fullscreen media controls on Mac.
     - [180774](http://trac.webkit.org/changeset/180774) MediaSource should be suspendable when closed
     - [180274](http://trac.webkit.org/changeset/180274) [iOS] pause video when a tab moves to the background on some devices

@@ -1,5 +1,6 @@
 ### IndexedDB
 - latest (iOS 9.x.x)
+    - [185480](http://trac.webkit.org/changeset/185480) IndexedDB onupgradeneeded event has incorrect value for oldVersion.
     - [180771](http://trac.webkit.org/changeset/180771) Make IDBDatabase / IDBRequest suspendable
     - [180280](http://trac.webkit.org/changeset/180280) Crashes under IDBDatabase::closeConnection.
     - [175378](http://trac.webkit.org/changeset/175378) IndexedDB is deleting data when a PK is shared amongst two objectStores

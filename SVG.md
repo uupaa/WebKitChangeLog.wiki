@@ -1,5 +1,6 @@
 ### SVG
 - latest (iOS 9.x.x)
+    - [185395](http://trac.webkit.org/changeset/185395) SVG Fragment is not rendered if it is the css background image of an HTML element
     - [183956](http://trac.webkit.org/changeset/183956) Applying a filter on an SVG element, which is larger than 4096 pixels, causes this element to be rendered shifted to the left
     - [181155](http://trac.webkit.org/changeset/181155) [iOS] SVG fonts are garbled
     - [179626](http://trac.webkit.org/changeset/179626) When using SVG as an image, we should load datauri images when these images are not in the image cache.

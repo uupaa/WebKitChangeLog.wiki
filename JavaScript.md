@@ -4,6 +4,11 @@
 
 ### ES6
 - latest (iOS 9.x.x)
+    - [185432](http://trac.webkit.org/changeset/185432) Implement RegExp.prototype.flags
+    - [185041](http://trac.webkit.org/changeset/185041) Drop `WeakMap#clear`
+    - [184863](http://trac.webkit.org/changeset/184863) Implement `Array.prototype.copyWithin`
+    - [184642](http://trac.webkit.org/changeset/184642) Implement `Object.setPrototypeOf`
+    - [184337](http://trac.webkit.org/changeset/184337) Implement tagged templates
     - [183928](http://trac.webkit.org/changeset/183928) Special-case Int32 values in `JSON.stringify`
     - [183552](http://trac.webkit.org/changeset/183552) Implement Unicode code point escapes
     - [183450](http://trac.webkit.org/changeset/183450) Add support for typed arrays to the Array profiling
@@ -81,22 +86,20 @@
 
 ### JavaScript
 - latest (iOS 9.x.x)
-    - [183985](http://trac.webkit.org/changeset/183985) Throttle `requestAnimationFrame` in subframes that are outside the viewport
+    - [185446](http://trac.webkit.org/changeset/185446) [iOS] Update presentation mode JS API to using 'picture-in-picture'
+    - [184767](http://trac.webkit.org/changeset/184767) Speed up new array construction in `Array.prototype.splice`
     - [183961](http://trac.webkit.org/changeset/183961) Optimize serialization of quoted JSON strings.
     - [183787](http://trac.webkit.org/changeset/183787) Large array shouldn't be slow
     - [183692](http://trac.webkit.org/changeset/183692) `Math.abs()` returns negative
     - [181868](http://trac.webkit.org/changeset/181868) defineGetter/defineSetter should throw exceptions
     - [177505](http://trac.webkit.org/changeset/177505) [GTK] Add support for FTL JIT on ARM64
     - [177315](http://trac.webkit.org/changeset/177315) [EFL] FTL JIT not working on ARM64
-    - [176297](http://trac.webkit.org/changeset/176297) Add a setting to toggle DOMTimer throttling support
-    - [175441](http://trac.webkit.org/changeset/175441) Support throttling of DOMTimers using nested setTimeout() calls
     - [173851](http://trac.webkit.org/changeset/173851) [Cocoa] Add UI delegate callback when window.close() is called
     - [172380](http://trac.webkit.org/changeset/172380) JSC Lexer is allowing octals 08 and 09 in strict mode functions
 - WebKit 600.1.4 (iOS 8.x.x)
     - [171323](http://trac.webkit.org/changeset/171323) [TypedArray] new Int32Array(new ArrayBuffer(100), 1, 1) shouldn't throw an error that says "RangeError: Byte offset and length out of range of buffer"
     - [170063](http://trac.webkit.org/changeset/170063) Avoid synchronous layout in window.scrollTo(0,0) when already at (0,0)
     - [169316](http://trac.webkit.org/changeset/169316) Object.prototype.toString() should use cached strings for null/undefined.
-    - [169299](http://trac.webkit.org/changeset/169299) [iOS][WK2] REGRESSION (iOS WebKit2): requestAnimationFrame fires more than once between layer tree commits
     - [169017](http://trac.webkit.org/changeset/169017) navigator.hardwareConcurrency
     - [167951](http://trac.webkit.org/changeset/167951) String.prototype.trim removes U+200B from strings.
     - [167584](http://trac.webkit.org/changeset/167584) Add Element.matches, the standard name for webkitMatchesSelector
@@ -144,9 +147,7 @@
     - [150883](http://trac.webkit.org/changeset/150883) `String(new Date(2010,10,1))` is wrong in KRAT, YAKT
     - [150659](http://trac.webkit.org/changeset/150659) We broke `!(0/0)`
     - [150469](http://trac.webkit.org/changeset/150469) dispatchEvent call can execute javascript and blow away endRoot from underneath
-    - [150015](http://trac.webkit.org/changeset/150015) `requestAnimationFrame` performance issues
     - [149152](http://trac.webkit.org/changeset/149152) Fix problems with processing negative zero on DFG.
-    - [146704](http://trac.webkit.org/changeset/146704) Add runtime setting for hidden page DOM timer throttling and CSS animation suspension
     - [145628](http://trac.webkit.org/changeset/145628) [Array#sort] `Array.prototype.sort` should at least try to be PTIME even when the array is in some bizarre mode
     - [144647](http://trac.webkit.org/changeset/144647) `getComputedStyle` not implemented for `-webkit-columns` shorthand
     - [144485](http://trac.webkit.org/changeset/144485) `getComputedStyle` not implemented for `-webkit-column-rule` shorthand

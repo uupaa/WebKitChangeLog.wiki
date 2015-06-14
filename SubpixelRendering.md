@@ -1,5 +1,7 @@
 ### Subpixel Rendering
 - latest (iOS 9.x.x)
+    - [185343](http://trac.webkit.org/changeset/185343) Clip-path does not work properly on subpixel positions.
+    - [185152](http://trac.webkit.org/changeset/185152) Composited layer with subpixel gap does not get painted properly when its position changes.
     - [177412](http://trac.webkit.org/changeset/177412) Animating HTML elements leaves trails when embedded to a subpxiel positioned iframe.
 - WebKit 600.1.4 (iOS 8.x.x)
     - [169620](http://trac.webkit.org/changeset/169620) border-radius painting falls back to rectangle when the snapped rounded rect becomes non-renderable.

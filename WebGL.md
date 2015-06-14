@@ -1,5 +1,6 @@
 ### WebGL2
 - latest (iOS 9.x.x)
+    - [185128](http://trac.webkit.org/changeset/185128) Crash in GraphicsContext3D::getInternalFramebufferSize
     - [181596](http://trac.webkit.org/changeset/181596) Instancing draw calls.
     - [181573](http://trac.webkit.org/changeset/181573) Multiple Render Targets
     - [181571](http://trac.webkit.org/changeset/181571) Vertex Array Objects.
