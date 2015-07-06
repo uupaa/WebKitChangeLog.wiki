@@ -1,5 +1,7 @@
 ### IndexedDB
 - latest (iOS 9.x.x)
+    - [185604](http://trac.webkit.org/changeset/185604) array index keys are concatenated across cursor lifetime
+    - [185599](http://trac.webkit.org/changeset/185599) Records table migration doesn't work with all versions of SQLite.
     - [185480](http://trac.webkit.org/changeset/185480) IndexedDB onupgradeneeded event has incorrect value for oldVersion.
     - [180771](http://trac.webkit.org/changeset/180771) Make IDBDatabase / IDBRequest suspendable
     - [180280](http://trac.webkit.org/changeset/180280) Crashes under IDBDatabase::closeConnection.

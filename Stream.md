@@ -1,5 +1,8 @@
 ### Stream
 - latest (iOS 9.x.x)
+    - [185648](http://trac.webkit.org/changeset/185648) ReadableJSStream should handle promises returned by JS source pull callback
+    - [185641](http://trac.webkit.org/changeset/185641) Implement ReadableStream locked property
+    - [185586](http://trac.webkit.org/changeset/185586) Sync tests with spec
     - [185406](http://trac.webkit.org/changeset/185406) Implement pulling of a source by a ReadableStream
     - [185114](http://trac.webkit.org/changeset/185114) Implement ReadableStreamReader read method in closed and errored state
     - [185039](http://trac.webkit.org/changeset/185039) Implement ReadableStreamController constructor

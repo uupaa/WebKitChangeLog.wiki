@@ -2,6 +2,8 @@
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
 - latest (iOS 9.x.x)
+    - [185606](http://trac.webkit.org/changeset/185606) CSS Scroll Snap - support snapping to nested elements
+    - [185576](http://trac.webkit.org/changeset/185576) [iOS WK2] position:fixed elements sometimes truncated on scroll view bouncing
     - [185470](http://trac.webkit.org/changeset/185470) Add an appearance keyword for wireless playback / airplay icon.
         - `-webkit-appearance: -apple-airplay`
     - [184065](http://trac.webkit.org/changeset/184065) `background-position` sometimes doesn't work properly with `background-attachment: fixed`
