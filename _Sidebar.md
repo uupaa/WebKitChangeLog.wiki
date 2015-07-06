@@ -2,7 +2,7 @@ last update: 2015-06-14
 
 [Home](./Home)
 
-<!-- 185694 (2015-06-17) まで調査済み -->
+<!-- 185739 (2015-06-18) まで調査済み -->
 
 - [Version Table](VersionTable)
 - Mobile Safari Changesets

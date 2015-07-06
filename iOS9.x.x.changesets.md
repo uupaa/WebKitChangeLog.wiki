@@ -2,6 +2,7 @@ WebKit 600.1.4 以降の変化をまとめました。
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 
 - HTML/DOM/CSS
+    - `word-break:keep-all` が実装されました
     - `DocumentFragment` に `getElementById` が実装されました
     - `Document.scrollingElement` が実装されました
     - `<img srcset sizes>` の実装が開始されました
@@ -56,6 +57,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - 多数のCanvasを持つページにおけるCanvasのキャッシュヒット率が改善されました
     - ctx.ellipse() が実装されました
     - iOS Mobile Safari における Canvas の最大サイズが 2048 x 2048 から 16384 x 16384 に変更されました
+        - 再度変更され最大4096 x 4096 になりました
     - 2048px 以上の Canvas を作成することで GPU アクセラレーションをOFFにするワークアラウンドは機能しなくなりました
 - Stream
     - Stream の実装が始まりました

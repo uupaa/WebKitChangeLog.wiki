@@ -4,7 +4,8 @@
 
 ### ES6
 - latest (iOS 9.x.x)
-    - [185577](http://trac.webkit.org/changeset/185577) [ES6] Introduce %IteratorPrototype% and drop all XXXIteratorConstructor
+    - [185699](http://trac.webkit.org/changeset/185699) Support default values in deconstruction parameter nodes
+    - [185577](http://trac.webkit.org/changeset/185577) Introduce %IteratorPrototype% and drop all XXXIteratorConstructor
     - [185432](http://trac.webkit.org/changeset/185432) Implement RegExp.prototype.flags
     - [185041](http://trac.webkit.org/changeset/185041) Drop `WeakMap#clear`
     - [184863](http://trac.webkit.org/changeset/184863) Implement `Array.prototype.copyWithin`
