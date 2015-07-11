@@ -1,7 +1,9 @@
 ### Canvas
 - latest (iOS 9.x.x)
+    - [185779](http://trac.webkit.org/changeset/185779) Extremely large canvas crashes on pre-El Capitan machines.
+        - MacOS では Canvas の最大サイズが 8192 x 8192 になった
     - [185603](http://trac.webkit.org/changeset/185603) Canvas dimensions should be limited to 4096x4096 pixels on iOS devices.
-        - http://trac.webkit.org/changeset/180492 の修正が再度変更され iOS では Canvas の最大サイズは 4096 x 4096 になった
+        - http://trac.webkit.org/changeset/180492 の修正が再度変更され iOS では Canvas の最大サイズが 4096 x 4096 になった
     - [184093](http://trac.webkit.org/changeset/184093) Merge r183088 - [Cairo] Implement `Path::addPath`
     - [182750](http://trac.webkit.org/changeset/182750) Canvas `drawImage()` has a security hole when the image isn't yet fully loaded.
     - [181415](http://trac.webkit.org/changeset/181415) Users of Heap::deprecatedReportExtraMemory should switch to reportExtraMemoryAllocated+reportExtraMemoryVisited

@@ -2,7 +2,7 @@ last update: 2015-06-14
 
 [Home](./Home)
 
-<!-- 185739 (2015-06-18) まで調査済み -->
+<!-- http://trac.webkit.org/changeset/186707 (2015-07-10) まで調査済み -->
 
 - [Version Table](VersionTable)
 - Mobile Safari Changesets

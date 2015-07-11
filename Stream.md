@@ -1,5 +1,18 @@
 ### Stream
 - latest (iOS 9.x.x)
+    - [186414](http://trac.webkit.org/changeset/186414) Remove ReadableStreamReader.read() custom binding
+    - [186323](http://trac.webkit.org/changeset/186323) Remove ReadableStream custom constructor
+    - [186257](http://trac.webkit.org/changeset/186257) Remove ReadableStream and Reader cancel() custom binding
+    - [186231](http://trac.webkit.org/changeset/186231) Remove ReadableStreamController.enqueue() custom binding
+    - [186113](http://trac.webkit.org/changeset/186113) Finish pulling must always be done asynchronously as it is the expected promise behavior (according to the spec)
+    - [186112](http://trac.webkit.org/changeset/186112) Synced bad strategy test with reference implementation
+    - [186111](http://trac.webkit.org/changeset/186111) Remove ReadableStream.getReader() custom binding
+    - [186109](http://trac.webkit.org/changeset/186109) ReadableStreamReader.closed should use DOMPromise
+    - [186044](http://trac.webkit.org/changeset/186044) Add support for chunks with customized sizes
+    - [186024](http://trac.webkit.org/changeset/186024) Implement ReadableStreamController.desiredSize property
+    - [185953](http://trac.webkit.org/changeset/185953) Implement HighWaterMark
+    - [185872](http://trac.webkit.org/changeset/185872) Implement ReadableStream js source "'cancel" callback
+    - [185826](http://trac.webkit.org/changeset/185826) Implement ReadableStream cancel (abstract part)
     - [185697](http://trac.webkit.org/changeset/185697) Implement ReadableStreamReader.releaseLock
     - [185695](http://trac.webkit.org/changeset/185695) Rejected start promise test does not timeout anymore
     - [185648](http://trac.webkit.org/changeset/185648) ReadableJSStream should handle promises returned by JS source pull callback

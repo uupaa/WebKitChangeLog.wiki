@@ -1,5 +1,9 @@
 ### Media/Video/Audio
 - latest (iOS 9.x.x)
+    - [186123](http://trac.webkit.org/changeset/186123) Media Session: implement algorithm for updating a media element's session (6.1)
+    - [186074](http://trac.webkit.org/changeset/186074) [iOS] Pausing a media element should discard buffered data immediately if under memory pressure.
+    - [186064](http://trac.webkit.org/changeset/186064) Add support for 'Default' media session types
+    - [186054](http://trac.webkit.org/changeset/186054) Drop buffered data in paused media elements on memory pressure.
     - [185402](http://trac.webkit.org/changeset/185402) 3D-transformed video does not display on platforms without accelerated video rendering
     - [185389](http://trac.webkit.org/changeset/185389) Implement MediaSessionManager to keep track of all MediaSessions.
     - [185357](http://trac.webkit.org/changeset/185357) [iOS] UI process memory spike, hang when uploading a very large JPEG

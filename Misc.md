@@ -1,5 +1,6 @@
 ### Misc
 - latest (iOS 9.x.x)
+    - [185885](http://trac.webkit.org/changeset/185885) Support releasing media sessions
     - [183909](http://trac.webkit.org/changeset/183909) [iOS][WK2] Pause/resume database thread when UIProcess enters/leaves the background
     - [181351](http://trac.webkit.org/changeset/181351) Add support for more emoji with variation.
     - [181286](http://trac.webkit.org/changeset/181286) [iOS] Add WebKitSystemInterface for iOS 8.2

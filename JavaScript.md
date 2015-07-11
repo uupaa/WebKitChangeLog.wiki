@@ -4,6 +4,12 @@
 
 ### ES6
 - latest (iOS 9.x.x)
+    - [186298](http://trac.webkit.org/changeset/186298) Implement the latest Promise spec in JS
+    - [186161](http://trac.webkit.org/changeset/186161) Implement ECMAScript Internationalization API
+    - [186047](http://trac.webkit.org/changeset/186047) Implement ES6 arrow function syntax. No Line terminator between function parameters and =>
+    - [185989](http://trac.webkit.org/changeset/185989) Implement ES6 arrow function syntax. Parser of arrow function with execution as common function.
+    - [185981](http://trac.webkit.org/changeset/185981) Support rest element in destructuring assignments
+    - [185791](http://trac.webkit.org/changeset/185791) Destructuring assignment need to accept iterables
     - [185699](http://trac.webkit.org/changeset/185699) Support default values in deconstruction parameter nodes
     - [185577](http://trac.webkit.org/changeset/185577) Introduce %IteratorPrototype% and drop all XXXIteratorConstructor
     - [185432](http://trac.webkit.org/changeset/185432) Implement RegExp.prototype.flags
@@ -77,7 +83,7 @@
     - [157545](http://trac.webkit.org/changeset/157545) Implement ES6 spread operator. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator
     - [156791](http://trac.webkit.org/changeset/156791) Implement Array key, value and entries iterators
     - [156785](http://trac.webkit.org/changeset/156785) [Destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) Implement prefixed-destructuring assignment. `var [a, b] = [b, a];`
-    - [156910](http://trac.webkit.org/changeset/156910) Support `for-of syntax
+    - [156910](http://trac.webkit.org/changeset/156910) Support `for-of` syntax
     - [155473](http://trac.webkit.org/changeset/155473) Support WeakMap
     - [155008](http://trac.webkit.org/changeset/155008) Support structured clone of Map and Set
     - [154916](http://trac.webkit.org/changeset/154916) Implement ES6 Set class
@@ -88,6 +94,9 @@
 
 ### JavaScript
 - latest (iOS 9.x.x)
+    - [186161](http://trac.webkit.org/changeset/186161) Implement ECMAScript Internationalization API
+        - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl
+        - http://www.ecma-international.org/ecma-402/1.0/#sec-8
     - [185446](http://trac.webkit.org/changeset/185446) [iOS] Update presentation mode JS API to using 'picture-in-picture'
     - [184767](http://trac.webkit.org/changeset/184767) Speed up new array construction in `Array.prototype.splice`
     - [183961](http://trac.webkit.org/changeset/183961) Optimize serialization of quoted JSON strings.

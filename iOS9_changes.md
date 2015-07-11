@@ -4,7 +4,7 @@
 source: https://developer.apple.com/library/prerelease/mac/releasenotes/General/WhatsNewInSafari/Articles/Safari_9.html#//apple_ref/doc/uid/TP40014305-CH9-SW6 
 
 
-## フォースタッチイベントのサポート
+## Support Force Touch Event
 
 マウスイベントの一部として、フォースタッチイベントがサポートされました。これは iPhone 6s などの今後発売される新しいデバイスで利用可能になると思われます。
 
