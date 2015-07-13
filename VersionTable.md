@@ -4,8 +4,7 @@
 
 | iOS Version    | iOS beta<br />Release date | WebKit<br />Version | WebKit<br />[Changeset](http://trac.webkit.org/search?q=Versioning) |
 |----------------|------------|-----------|-----------------------------------------|
-| iOS 9.0 beta 3 | 2015-07-09 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 9.0 beta 2 | 2015-06-23 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
+| iOS 9.0 beta 3 | 2015-07-09 | 601.1.37  | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.4        | 2015-07-01 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.4 beta 4 | 2015-06-09 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.4 beta 3 | 2015-05-12 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
