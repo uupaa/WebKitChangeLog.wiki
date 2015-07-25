@@ -4,6 +4,10 @@
 
 ### ES6
 - latest (iOS 9.x.x)
+    - [187351](http://trac.webkit.org/changeset/187351) Add support for default parameters
+    - [187012](http://trac.webkit.org/changeset/187012) Add support for block scope `const`
+    - [186860](http://trac.webkit.org/changeset/186860) implement block scoping to enable `let`
+    - [186822](http://trac.webkit.org/changeset/186822) Recognize calls in tail position
     - [186298](http://trac.webkit.org/changeset/186298) Implement the latest Promise spec in JS
     - [186161](http://trac.webkit.org/changeset/186161) Implement ECMAScript Internationalization API
     - [186047](http://trac.webkit.org/changeset/186047) Implement ES6 arrow function syntax. No Line terminator between function parameters and =>
@@ -94,6 +98,7 @@
 
 ### JavaScript
 - latest (iOS 9.x.x)
+    - [186959](http://trac.webkit.org/changeset/186959) Function parameters should be parsed in the same parser arena as the function body
     - [186161](http://trac.webkit.org/changeset/186161) Implement ECMAScript Internationalization API
         - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl
         - http://www.ecma-international.org/ecma-402/1.0/#sec-8

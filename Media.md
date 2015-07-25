@@ -1,21 +1,30 @@
-### Media/Video/Audio
+### MesiaSession
 - latest (iOS 9.x.x)
+    - [187006](http://trac.webkit.org/changeset/187006) Media Session: Add support for `Content` interruption types
+        - https://mediasession.spec.whatwg.org/#content-attribute-value
     - [186123](http://trac.webkit.org/changeset/186123) Media Session: implement algorithm for updating a media element's session (6.1)
-    - [186074](http://trac.webkit.org/changeset/186074) [iOS] Pausing a media element should discard buffered data immediately if under memory pressure.
     - [186064](http://trac.webkit.org/changeset/186064) Add support for 'Default' media session types
-    - [186054](http://trac.webkit.org/changeset/186054) Drop buffered data in paused media elements on memory pressure.
-    - [185402](http://trac.webkit.org/changeset/185402) 3D-transformed video does not display on platforms without accelerated video rendering
     - [185389](http://trac.webkit.org/changeset/185389) Implement MediaSessionManager to keep track of all MediaSessions.
-    - [185357](http://trac.webkit.org/changeset/185357) [iOS] UI process memory spike, hang when uploading a very large JPEG
     - [185179](http://trac.webkit.org/changeset/185179) Add basic Media Session support to HTMLMediaElement.
         - HTMLMediaElement#kind
         - HTMLMediaElement#session
+
+### MediaSourceExtensions
+- latest (iOS 9.x.x)
+    - [187377](http://trac.webkit.org/changeset/187377) [MSE] Incorrect sample timestamps when using "sequence" mode
+    - [177225](http://trac.webkit.org/changeset/177225) [MSE] Add support for SourceBuffer.mode
+
+### Media/Video/Audio
+- latest (iOS 9.x.x)
+    - [186074](http://trac.webkit.org/changeset/186074) [iOS] Pausing a media element should discard buffered data immediately if under memory pressure.
+    - [186054](http://trac.webkit.org/changeset/186054) Drop buffered data in paused media elements on memory pressure.
+    - [185402](http://trac.webkit.org/changeset/185402) 3D-transformed video does not display on platforms without accelerated video rendering
+    - [185357](http://trac.webkit.org/changeset/185357) [iOS] UI process memory spike, hang when uploading a very large JPEG
     - [181120](http://trac.webkit.org/changeset/181120) Implement new fullscreen media controls on Mac.
     - [180774](http://trac.webkit.org/changeset/180774) MediaSource should be suspendable when closed
     - [180274](http://trac.webkit.org/changeset/180274) [iOS] pause video when a tab moves to the background on some devices
     - [180183](http://trac.webkit.org/changeset/180183) [iOS] Unable to play .mp4 file over http with basic http authentication
     - [178655](http://trac.webkit.org/changeset/178655) HTMLMediaElement::isPlayingAudio() should return false if the element is explicitly muted by script.
-    - [177225](http://trac.webkit.org/changeset/177225) [MSE] Add support for SourceBuffer.mode
     - [176714](http://trac.webkit.org/changeset/176714) [Media] Audio content shouldn't have fullscreen buttons, even if in a video element
     - [176283](http://trac.webkit.org/changeset/176283) [iOS] allow host application to opt-out of alternate fullscreen
     - [175794](http://trac.webkit.org/changeset/175794) Implement round-rect clipping on video elements

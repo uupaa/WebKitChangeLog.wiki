@@ -1,8 +1,8 @@
-last update: 2015-06-14
+last update: 2015-07-25
 
 [Home](./Home)
 
-<!-- http://trac.webkit.org/changeset/186707 (2015-07-10) まで調査済み -->
+<!-- http://trac.webkit.org/changeset/187389 (2015-07-25) まで調査済み -->
 
 - [Version Table](VersionTable)
 - Mobile Safari Changesets
@@ -26,6 +26,7 @@ last update: 2015-06-14
     - [Web Notification](WebNotification)
 - JavaScript
     - [ES6, JavaScript](JavaScript)
+    - [WebAssembly](WebAssembly)
     - [Promises](Promises)
 - Media
     - [WebRTC](WebRTC)
@@ -74,3 +75,4 @@ last update: 2015-06-14
     - [Misc](Misc)
     - [Plugin](Plugin)
     - [Blink](Blink)
+

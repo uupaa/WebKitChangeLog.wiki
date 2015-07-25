@@ -1,5 +1,6 @@
 ### DOM
 - latest (iOS 9.x.x)
+    - [186803](http://trac.webkit.org/changeset/186803) DOM4: prepend, append, before, after & replace
     - [184435](http://trac.webkit.org/changeset/184435) Add getElementById to DocumentFragment
     - [183967](http://trac.webkit.org/changeset/183967) Consider implementing `Document.scrollingElement`
     - [181396](http://trac.webkit.org/changeset/181396) Optimize offsetWidth and offsetHeight to avoid doing layouts.

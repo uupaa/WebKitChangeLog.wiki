@@ -74,5 +74,11 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - SharedWorkers が再び利用不能になりました
 - WebAudio
     - WebAudio 再生中に電話がかかってくると WebAudio をリスタートできない不具合が修正されました
+- MediaSession
+    - 実装が始まりました
+- WebAssembly
+    - WebAssembly の実装が始まりました
+- WebComponents, Shadow DOM, Custom Elements, HTML imports
+    - しばらくは実装する予定がないそうです
 
 
