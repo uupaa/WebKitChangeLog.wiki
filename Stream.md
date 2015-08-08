@@ -1,5 +1,6 @@
 ### Stream
 - latest (iOS 9.x.x)
+    - [188127](http://trac.webkit.org/changeset/188127) Create CountQueuingStrategy object as per spec
     - [186769](http://trac.webkit.org/changeset/186769) Change MediaPlayer Media Stream method signatures to use references
     - [186740](http://trac.webkit.org/changeset/186740) Templating ReadableJSStream
     - [186414](http://trac.webkit.org/changeset/186414) Remove ReadableStreamReader.read() custom binding

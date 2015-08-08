@@ -1,5 +1,6 @@
 ### Font
 - latest (iOS 9.x.x)
+    - [188146](http://trac.webkit.org/changeset/188146) Implement font-feature-settings. `node.style.webkitFontFeatureSettings`
     - [186205](http://trac.webkit.org/changeset/186205) [iOS] Support bold and thin italicized system fonts
         - `<div style="font:100px -apple-system"><span style="font-weight:100">a</span><span style="font-weight:700">a</span></div>`
     - [177774](http://trac.webkit.org/changeset/177774) [Mac] Enable kerning, ligatures, and printer fonts

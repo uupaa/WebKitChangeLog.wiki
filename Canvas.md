@@ -1,5 +1,6 @@
 ### Canvas
 - latest (iOS 9.x.x)
+    - [188148](http://trac.webkit.org/changeset/188148) Shadows don't draw on `fillText` when using a gradient fill
     - [185779](http://trac.webkit.org/changeset/185779) Extremely large canvas crashes on pre-El Capitan machines.
         - MacOS では Canvas の最大サイズが 8192 x 8192 になった
     - [185603](http://trac.webkit.org/changeset/185603) Canvas dimensions should be limited to 4096x4096 pixels on iOS devices.

@@ -2,6 +2,7 @@ WebKit 600.1.4 以降の変化をまとめました。
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 
 - HTML/DOM/CSS
+    - `node.style.webkitFontFeatureSettings` が実装されました
     - `word-break:keep-all` が実装されました
     - `DocumentFragment` に `getElementById` が実装されました
     - `Document.scrollingElement` が実装されました
@@ -19,6 +20,9 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - CSS `mix-blend-mode:plus-lighter"` と `mix-blend-mode:plus-darker` が実装されました
     - CSS `font-synthesis` が実装されました
 - JavaScript/ES6/ES7
+    - 非アクティブなページではバッテリーの消費を抑えるためGPSをOFFにします
+    - Module Syntax が実装されました
+    - [INTL] [i18n] Implement basic types for ECMAScript Internationalization API.
     - [CSS] `-webkit-appearance: -apple-airplay`
     - [iOS] Update presentation mode JS API to using 'picture-in-picture'
     - `RegExp#flags` が実装されました

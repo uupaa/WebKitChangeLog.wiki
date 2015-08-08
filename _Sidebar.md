@@ -1,8 +1,8 @@
-last update: 2015-07-25
+last update: 2015-08-09
 
 [Home](./Home)
 
-<!-- http://trac.webkit.org/changeset/187389 (2015-07-25) まで調査済み -->
+<!-- http://trac.webkit.org/changeset/188189 (2015-08-07) まで調査済み -->
 
 - [Version Table](VersionTable)
 - Mobile Safari Changesets

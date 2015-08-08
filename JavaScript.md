@@ -1,9 +1,26 @@
+### WebAssembly
+- [188099](http://trac.webkit.org/changeset/188099) Parse the entire WebAssembly modules
+- [187550](http://trac.webkit.org/changeset/187550) Implement WebAssembly module parser
+- [187531](http://trac.webkit.org/changeset/187531) Implement WebAssembly module parser
+
+
 ### ES7
 - latest (iOS 9.x.x)
     - [181871](http://trac.webkit.org/changeset/181871) Implement `Array.prototype.includes`
 
 ### ES6
 - latest (iOS 9.x.x)
+    - [188018](http://trac.webkit.org/changeset/188018) Class parser does not allow methods named set and get.
+    - [187890](http://trac.webkit.org/changeset/187890) Support Module Syntax
+    - [187680](http://trac.webkit.org/changeset/187680) ES6 `class` syntax should use block scoping
+    - [187575](http://trac.webkit.org/changeset/187575) [INTL] [i18n] Implement basic types for ECMAScript Internationalization API
+    - [187529](http://trac.webkit.org/changeset/187529) Add ENABLE_ES6_MODULES compile time flag with the default value "false"
+    - [187483](http://trac.webkit.org/changeset/187483) Implement `Reflect.enumerate`
+    - [187479](http://trac.webkit.org/changeset/187479) Implement `Reflect.preventExtensions`
+    - [187410](http://trac.webkit.org/changeset/187410) Implement `Reflect.isExtensible`
+    - [187408](http://trac.webkit.org/changeset/187408) Implement `Reflect.ownKeys`
+    - [187407](http://trac.webkit.org/changeset/187407) Implement `Reflect.apply`
+    - [187401](http://trac.webkit.org/changeset/187401) Add Reflect namespace and add `Reflect.deleteProperty`
     - [187351](http://trac.webkit.org/changeset/187351) Add support for default parameters
     - [187012](http://trac.webkit.org/changeset/187012) Add support for block scope `const`
     - [186860](http://trac.webkit.org/changeset/186860) implement block scoping to enable `let`
