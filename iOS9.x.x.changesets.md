@@ -1,17 +1,14 @@
 WebKit 600.1.4 以降の変化をまとめました。  
 WebKit の Changeset から読み取れる情報を元に構成されており、検証中のものが多く含まれています。あくまで予想です。
 
-- HTML/DOM/CSS
+- HTML/DOM
     - `node.style.webkitFontFeatureSettings` が実装されました
-    - `word-break:keep-all` が実装されました
     - `DocumentFragment` に `getElementById` が実装されました
     - `Document.scrollingElement` が実装されました
     - `<img srcset sizes>` の実装が開始されました
     - `ForceMouseEvent` の実装が開始されました ( [例](./Examples#forcemouseevent) )
-    - CSS Animations Level 2 のサポートに向けた作業が開始されました。`CSS_ANIMATIONS_LEVEL_2`
-        - `-webkit-animation-trigger`
-    - ES6 のテンプレート文字列を node.cloneNode(true)できない不具合が修正されました
     - `<attachment>` の実装が始まりました
+- CSS
     - CSS 4 の実装が始まりました
     - `calc()` の不具合が多数修正されました
     - CSS calc で grad や ms などの単位系が利用可能になりました
@@ -19,50 +16,51 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - CSS `-webkit-transform-*` のプレフィックスが取れました
     - CSS `mix-blend-mode:plus-lighter"` と `mix-blend-mode:plus-darker` が実装されました
     - CSS `font-synthesis` が実装されました
-- JavaScript/ES6/ES7
-    - 非アクティブなページではバッテリーの消費を抑えるためGPSをOFFにします
-    - Module Syntax が実装されました
-    - [INTL] [i18n] Implement basic types for ECMAScript Internationalization API.
-    - [CSS] `-webkit-appearance: -apple-airplay`
+    - CSS Animations Level 2 のサポートに向けた作業が開始されました。`CSS_ANIMATIONS_LEVEL_2`
+        - `-webkit-animation-trigger`
+    - `word-break:keep-all` が実装されました
+    - [CSS] `-webkit-appearance: -apple-airplay` が実装されました
+- JavaScript
+    - ES7 の一部機能が実装されています
+        - `Array#includes`
+    - ES6 の大部分の機能が実装されています
+        - 以下は実装中のため iOS 9.0 では利用できません
+            - ES6 Modules, ES6 Reflect, ES6 Tail Call Elimination
+        - 以下の機能が利用できます
+            - `class A extends B { super }`
+            - `Object.is`, [`Object.assign`](./Examples#objectassign), [`Object.getOwnPropertySymbols`](./Examples#objectgetownpropertysymbols)
+            - `Object.setPrototypeOf`, [Object Literal Property Value Shorthand](./Examples#object-literal-property-value-shorthand)
+            - `String Iterator`, `String.fromCodePoint`, `String.codePointAt`
+            - `String#repeat`, `String#startWith`, `String#endWith`, `String#includes`
+            - [String.raw](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/template_strings#Raw_strings)
+            - [Unicode code point escape](http://trac.webkit.org/browser/trunk/LayoutTests/js/script-tests/unicode-escape-sequences.js)
+            - `template literals`
+            - [Tagged templates](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/template_strings#Tagged_template_strings)
+            - `Array.from`, `Array.of`, `Array#values`,  `Array#copyWithin`
+            - TypedArray#forEach, map, some, every, reduce...
+            - `Number.isNaN`, `Number.isSafeInteger`
+            - `Number.EPSILON`, `Number.MAX_SAFE_INTEGER`, `Number.MIN_SAFE_INTEGER`
+            - `Number.isFinite`, `Number.isInteger`, `Number.parseFloat`, `Number.parseInt`
+            - `Math.clz32`
+            - `RegExp#flags`,
+            - `WeakSet`
+            - `Symbol`
+            - `console.table`
+            - Octet literal と Binary literal の実装が入りました ( [例](./Examples#octet-and-binary-literal) )
+        - `Promise.cast()` が削除されました
+    - ES6 のテンプレート文字列を node.cloneNode(true)できない不具合が修正されました
+    - 非アクティブなページではバッテリーの消費を抑えるためGPSがOFFになります
+    - [INTL] [i18n] API が実装されました
     - [iOS] Update presentation mode JS API to using 'picture-in-picture'
-    - `RegExp#flags` が実装されました
-    - `Array#copyWithin` が実装されました
-    - `Object.setPrototypeOf` が実装されました
-    - [Tagged templates](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/template_strings#Tagged_template_strings) が実装されました
-    - [String.raw](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/template_strings#Raw_strings) が実装されました
-    - viewport の外にあるサブフレーム(描画する必要がないフレーム)で発生する requestAnimationFrame と DOMTimer はスロットリング(間引き)が行われます
     - JSON.stringify( "..." ) が12%速くなりました。クォート処理に対する最適化が行われました
     - JSON.stringify( Int32 ) が2倍速になりました。Int32 に対する最適化が行われました
-    - [Unicode code point escape](http://trac.webkit.org/browser/trunk/LayoutTests/js/script-tests/unicode-escape-sequences.js) が実装されました
-    - Array#map などのメソッドが TypedArray でも使用可能になりました
-    - `template literals` が実装されました
-    - `Number.clz` が削除され `Math.clz32` が実装されました
-    - `String.fromCodePoint` が実装されました
-    - `String.codePointAt` が実装されました
-    - `Object.is` が実装されました
-    - `WeakSet` が実装されました
-    - `Symbol` が実装されました
-    - `Array#values` が実装されました
-    - `Object.assign` が実装されました ( [例](./Examples#objectassign) )
-    - `Object.getOwnPropertySymbols` が実装されました ( [例](./Examples#objectgetownpropertysymbols) )
-    - Object Literal Property Value Shorthand が実装されました ( [例](./Examples#object-literal-property-value-shorthand) )
-    - Octet literal と Binary literal の実装が入りました ( [例](./Examples#octet-and-binary-literal) )
-    - String Iterator の実装が入りました。
-    - `class Foo extends Base { super }` が利用可能になりました
-    - `Array.from()`, `Array.of()` が実装されました
-    - `Number.isNaN()`, `Number.isSafeInteger()` が実装されました
-    - `Number.EPSILON`, `Number.MAX_SAFE_INTEGER`, `Number.MIN_SAFE_INTEGER` が実装されました
-    - `Number.isFinite()`, `Number.isInteger()`, `Number.parseFloat()`, `Number.parseInt()` が実装されました
-    - `String#repeat()`, `String#startWith()`, `String#endWith()`, `String#includes()` が実装されまました
-    - `console.table()` が実装されました
-    - `Promise.cast()` が削除されました
 - Canvas
     - `drawImage()` の security hole が修正されました
     - 多数のCanvasを持つページにおけるCanvasのキャッシュヒット率が改善されました
     - ctx.ellipse() が実装されました
     - iOS Mobile Safari における Canvas の最大サイズが 2048 x 2048 から 16384 x 16384 に変更されました
         - 再度変更され最大4096 x 4096 になりました
-    - 2048px 以上の Canvas を作成することで GPU アクセラレーションをOFFにするワークアラウンドは機能しなくなりました
+        - 2048px 以上の Canvas を作成することで GPU アクセラレーションをOFFにするワークアラウンドは機能しなくなりました
 - Stream
     - Stream の実装が始まりました
 - SVG
@@ -72,6 +70,8 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - 幾つかの WebGL1 extension がサポートされました
 - Web Notifications
     - Web Notifications の実装が始まりました
+- WebRTC
+    - 実装が進んでいます
 - WebSQL
     - WebWorkers で WebSQL が利用不能になりました
 - WebWorkers
@@ -84,5 +84,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - WebAssembly の実装が始まりました
 - WebComponents, Shadow DOM, Custom Elements, HTML imports
     - しばらくは実装する予定がないそうです
+- その他
+    - viewport の外にあるサブフレーム(描画する必要がないフレーム)で発生する requestAnimationFrame と DOMTimer はスロットリング(間引き)が行われます
 
 

@@ -1,5 +1,7 @@
 ### Canvas
 - latest (iOS 9.x.x)
+    - [188379](http://trac.webkit.org/changeset/188379) [Cairo] Improve image quality when using newer versions of cairo/pixman
+    - [188194](http://trac.webkit.org/changeset/188194) Remove the webkit prefix from CanvasRenderingContext2D `imageSmoothingEnabled`
     - [188148](http://trac.webkit.org/changeset/188148) Shadows don't draw on `fillText` when using a gradient fill
     - [185779](http://trac.webkit.org/changeset/185779) Extremely large canvas crashes on pre-El Capitan machines.
         - MacOS では Canvas の最大サイズが 8192 x 8192 になった

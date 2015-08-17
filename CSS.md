@@ -1,7 +1,11 @@
 ### CSS
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
+- latest (iOS 10.x.x)
+    - [188530](http://trac.webkit.org/changeset/188530) `will-change` should sometimes trigger compositing
+    - [188512](http://trac.webkit.org/changeset/188512) Implement parsing for CSS `will-change`
 - latest (iOS 9.x.x)
+    - [188202](http://trac.webkit.org/changeset/188202) Remove -webkit-color-correction CSS property
     - [186911](http://trac.webkit.org/changeset/186911) Fix disappearing position:fixed elements in fixed layout mode
     - [185846](http://trac.webkit.org/changeset/185846) Element with blur backdrop-filter shows edge duplication and dark edges
     - [185729](http://trac.webkit.org/changeset/185729) [CSS3] Add support for the `word-break:keep-all` CSS property

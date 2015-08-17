@@ -1,5 +1,6 @@
 ### Misc
 - latest (iOS 9.x.x)
+    - [188484](http://trac.webkit.org/changeset/188484) Web Inspector: Add visual editors for CSS properties
     - [188068](http://trac.webkit.org/changeset/188068) Toggle GPS state based on page visibility to save battery
     - [187886](http://trac.webkit.org/changeset/187886) Implement NPAPI redirect handling
     - [185885](http://trac.webkit.org/changeset/185885) Support releasing media sessions

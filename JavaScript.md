@@ -9,7 +9,16 @@
     - [181871](http://trac.webkit.org/changeset/181871) Implement `Array.prototype.includes`
 
 ### ES6
+- latest (iOS 10.x.x)
+    - [188529](http://trac.webkit.org/changeset/188529) Implement `Reflect.getOwnPropertyDescriptor`
+    - [188498](http://trac.webkit.org/changeset/188498) ES6 `class A { ['a'+'b']() { return 211; } }; (new A).ab() === 211` syntax should allow computed name method
+    - [188361](http://trac.webkit.org/changeset/188361) Implement `Reflect.defineProperty`
+    - [188355](http://trac.webkit.org/changeset/188355) Add ES6 `Modules` preparsing phase to collect the dependencies
 - latest (iOS 9.x.x)
+    - [188264](http://trac.webkit.org/changeset/188264) Implement `Reflect.has`
+    - [188262](http://trac.webkit.org/changeset/188262) Implement `Reflect.getPrototypeOf` and `Reflect.setPrototypeOf`
+    - [188253](http://trac.webkit.org/changeset/188253) Ensure that `Reflect.enumerate` does not produce the deleted keys
+    - [188252](http://trac.webkit.org/changeset/188252) The `prototype` property on interface objects should not be enumerable
     - [188018](http://trac.webkit.org/changeset/188018) Class parser does not allow methods named set and get.
     - [187890](http://trac.webkit.org/changeset/187890) Support Module Syntax
     - [187680](http://trac.webkit.org/changeset/187680) ES6 `class` syntax should use block scoping
@@ -115,6 +124,8 @@
 
 ### JavaScript
 - latest (iOS 9.x.x)
+    - [188333](http://trac.webkit.org/changeset/188333) `XHR.setRequestHeader` should remove trailing and leading whitespaces from the header value
+    - [188329](http://trac.webkit.org/changeset/188329) Implementation JavaScript watchdog using WTF::WorkQueue.
     - [186959](http://trac.webkit.org/changeset/186959) Function parameters should be parsed in the same parser arena as the function body
     - [186161](http://trac.webkit.org/changeset/186161) Implement ECMAScript Internationalization API
         - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl

@@ -1,5 +1,6 @@
 ### SVG
 - latest (iOS 9.x.x)
+    - [188271](http://trac.webkit.org/changeset/188271) `feMorphology` is not rendered correctly on Retina display
     - [185395](http://trac.webkit.org/changeset/185395) SVG Fragment is not rendered if it is the css background image of an HTML element
     - [183956](http://trac.webkit.org/changeset/183956) Applying a filter on an SVG element, which is larger than 4096 pixels, causes this element to be rendered shifted to the left
     - [181155](http://trac.webkit.org/changeset/181155) [iOS] SVG fonts are garbled
