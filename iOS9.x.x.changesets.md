@@ -5,9 +5,9 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - `node.style.webkitFontFeatureSettings` が実装されました
     - `DocumentFragment` に `getElementById` が実装されました
     - `Document.scrollingElement` が実装されました
-    - `<img srcset sizes>` の実装が開始されました
-    - `ForceMouseEvent` の実装が開始されました ( [例](./Examples#forcemouseevent) )
-    - `<attachment>` の実装が始まりました
+    - `<img srcset sizes>` の一部機能が実装されました
+    - `ForceMouseEvent` が実装されました ( [例](./Examples#forcemouseevent) )
+    - `<attachment>` の一部機能が実装されました
 - CSS
     - CSS 4 の実装が始まりました
     - `calc()` の不具合が多数修正されました
@@ -86,5 +86,4 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - しばらくは実装する予定がないそうです
 - その他
     - viewport の外にあるサブフレーム(描画する必要がないフレーム)で発生する requestAnimationFrame と DOMTimer はスロットリング(間引き)が行われます
-
 
