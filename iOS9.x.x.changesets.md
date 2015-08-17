@@ -48,6 +48,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
             - `console.table`
             - Octet literal と Binary literal の実装が入りました ( [例](./Examples#octet-and-binary-literal) )
         - `Promise.cast()` が削除されました
+    - performance.now() が iOS 9.0 βで復活しています(パフォーマンス上の理由から iOS 8.1 で OFF になっていました)
     - ES6 のテンプレート文字列を node.cloneNode(true)できない不具合が修正されました
     - 非アクティブなページではバッテリーの消費を抑えるためGPSがOFFになります
     - [INTL] [i18n] API が実装されました
@@ -86,4 +87,3 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - しばらくは実装する予定がないそうです
 - その他
     - viewport の外にあるサブフレーム(描画する必要がないフレーム)で発生する requestAnimationFrame と DOMTimer はスロットリング(間引き)が行われます
-
