@@ -1,4 +1,7 @@
 ### DOM
+- latest (iOS 10.x.x)
+    - [188809](http://trac.webkit.org/changeset/188809) document.getElementsByTagName should return an HTMLCollection
+    - [188735](http://trac.webkit.org/changeset/188735) `getElementsByClassName`() should return an `HTMLCollection`
 - latest (iOS 9.x.x)
     - [186803](http://trac.webkit.org/changeset/186803) DOM4: prepend, append, before, after & replace
     - [184435](http://trac.webkit.org/changeset/184435) Add getElementById to DocumentFragment

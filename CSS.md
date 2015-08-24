@@ -2,6 +2,7 @@
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
 - latest (iOS 10.x.x)
+    - [188647](http://trac.webkit.org/changeset/188647) Support CSS filters without webkit prefix
     - [188530](http://trac.webkit.org/changeset/188530) `will-change` should sometimes trigger compositing
     - [188512](http://trac.webkit.org/changeset/188512) Implement parsing for CSS `will-change`
 - latest (iOS 9.x.x)

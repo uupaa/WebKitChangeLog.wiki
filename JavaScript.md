@@ -10,6 +10,10 @@
 
 ### ES6
 - latest (iOS 10.x.x)
+    - [188824](http://trac.webkit.org/changeset/188824) [JSC] Static hash tables should be 100% compile-time constant.
+    - [188752](http://trac.webkit.org/changeset/188752) prototyping `module` loader in JSC shell
+    - [188545](http://trac.webkit.org/changeset/188545) Implement ES6 arrow function syntax. Arrow function specific features. Lexical bind of this
+    - [188532](http://trac.webkit.org/changeset/188532) Implement `Reflect.get`
     - [188529](http://trac.webkit.org/changeset/188529) Implement `Reflect.getOwnPropertyDescriptor`
     - [188498](http://trac.webkit.org/changeset/188498) ES6 `class A { ['a'+'b']() { return 211; } }; (new A).ab() === 211` syntax should allow computed name method
     - [188361](http://trac.webkit.org/changeset/188361) Implement `Reflect.defineProperty`

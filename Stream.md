@@ -1,4 +1,6 @@
 ### Stream
+- latest (iOS 10.x.x)
+    - [188580](http://trac.webkit.org/changeset/188580) Update implementation with the latest spec
 - latest (iOS 9.x.x)
     - [188127](http://trac.webkit.org/changeset/188127) Create CountQueuingStrategy object as per spec
     - [186769](http://trac.webkit.org/changeset/186769) Change MediaPlayer Media Stream method signatures to use references
