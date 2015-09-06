@@ -1,5 +1,11 @@
 ### DOM
 - latest (iOS 10.x.x)
+    - [189408](http://trac.webkit.org/changeset/189408) Import a Chromium `<input type=color>` test.
+    - [189354](http://trac.webkit.org/changeset/189354) Document.body should return the first body / frameset child of the html element
+    - [189271](http://trac.webkit.org/changeset/189271) MutationObserver should accept attributeFilter, attributeOldValue, and characterDataOldValue on their own
+    - [189253](http://trac.webkit.org/changeset/189253) [XML] `document.createProcessingInstruction` does not behave according to specification
+    - [189225](http://trac.webkit.org/changeset/189225) Range.insersectsNode(node) is supposed to return true if node.parent is null
+    - [188917](http://trac.webkit.org/changeset/188917) compareDocumentPosition() should report PRECEDING or FOLLOWING information even if nodes are disconnected
     - [188809](http://trac.webkit.org/changeset/188809) document.getElementsByTagName should return an HTMLCollection
     - [188735](http://trac.webkit.org/changeset/188735) `getElementsByClassName`() should return an `HTMLCollection`
 - latest (iOS 9.x.x)

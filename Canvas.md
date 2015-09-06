@@ -1,4 +1,8 @@
 ### Canvas
+- latest (iOS 10.x.x)
+    - [189421](http://trac.webkit.org/changeset/189421) Crash when font completes downloading after calling 2D canvas `setText`() multiple times
+    - [189216](http://trac.webkit.org/changeset/189216) [Cairo][WebGL] Upload the accelerated canvas as a texture by copying via GPU directly
+    - [188968](http://trac.webkit.org/changeset/188968) [Cairo] Accelerated canvas should fall back to non-accelerated canvas on creation failure
 - latest (iOS 9.x.x)
     - [188379](http://trac.webkit.org/changeset/188379) [Cairo] Improve image quality when using newer versions of cairo/pixman
     - [188194](http://trac.webkit.org/changeset/188194) Remove the webkit prefix from CanvasRenderingContext2D `imageSmoothingEnabled`

@@ -1,4 +1,6 @@
 ### WebGL2
+- latest (iOS 10.x.x)
+    - [189407](http://trac.webkit.org/changeset/189407) Update WebGL 1.0.3 conformance tests
 - latest (iOS 9.x.x)
     - [186868](http://trac.webkit.org/changeset/186868) Tag WebGL layers with sRGB colorspace
     - [186198](http://trac.webkit.org/changeset/186198) Disable the experimental WebGL2 implementation
@@ -18,6 +20,8 @@
     - [178390](http://trac.webkit.org/changeset/178390) Support webgl2 context creation.
 
 ### WebGL
+- latest (iOS 10.x.x)
+    - [189216](http://trac.webkit.org/changeset/189216) [Cairo][WebGL] Upload the accelerated canvas as a texture by copying via GPU directly
 - latest (iOS 9.x.x)
     - [180609](http://trac.webkit.org/changeset/180609) Destroy the GLContext if a GPU restart has been detected.
     - [179859](http://trac.webkit.org/changeset/179859) Update 1.0.2 conformance layout tests and address new failure.

@@ -1,4 +1,6 @@
 ### XMLHttpRequest
+- latest (iOS 10.x.x)
+    - [189445](http://trac.webkit.org/changeset/189445) XHR2 timeout property should allow late updates
 - latest (iOS 9.x.x)
     - [181480](http://trac.webkit.org/changeset/181480) XMLHttpRequests should not prevent a page from entering PageCache
     - [175053](http://trac.webkit.org/changeset/175053) XMLHttpRequest should support attribute responseURL as per latest XHR spec.

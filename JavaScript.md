@@ -1,8 +1,14 @@
 ### WebAssembly
-- [188099](http://trac.webkit.org/changeset/188099) Parse the entire WebAssembly modules
-- [187550](http://trac.webkit.org/changeset/187550) Implement WebAssembly module parser
-- [187531](http://trac.webkit.org/changeset/187531) Implement WebAssembly module parser
-
+- latest (iOS 10.x.x)
+    - [189405](http://trac.webkit.org/changeset/189405) Implement the division and modulo instructions in WebAssembly
+    - [189396](http://trac.webkit.org/changeset/189396) Implement the signed division instruction in WebAssembly
+    - [189382](http://trac.webkit.org/changeset/189382) Implement the GetLocal and SetLocal instructions in WebAssembly
+    - [189303](http://trac.webkit.org/changeset/189303) Implement some arithmetic instructions in WebAssembly
+    - [189284](http://trac.webkit.org/changeset/189284) Initial implementation of WebAssembly function compiler
+    - [189079](http://trac.webkit.org/changeset/189079) Create WebAssembly functions
+    - [188099](http://trac.webkit.org/changeset/188099) Parse the entire WebAssembly modules
+    - [187550](http://trac.webkit.org/changeset/187550) Implement WebAssembly module parser
+    - [187531](http://trac.webkit.org/changeset/187531) Implement WebAssembly module parser
 
 ### ES7
 - latest (iOS 9.x.x)
@@ -10,6 +16,27 @@
 
 ### ES6
 - latest (iOS 10.x.x)
+    - [189431](http://trac.webkit.org/changeset/189431) Enable ES6 Module in JSC shell by default
+    - [189429](http://trac.webkit.org/changeset/189429) Implement ModuleNamespaceObject
+    - [189341](http://trac.webkit.org/changeset/189341) Implement ES6 arrow function syntax. Prototype of arrow function should be undefined
+    - [189335](http://trac.webkit.org/changeset/189335) Add more strict mode tests
+    - [189333](http://trac.webkit.org/changeset/189333) JavaScriptCore should have some ES6 conformance tests
+    - [189162](http://trac.webkit.org/changeset/189162) JSON.stringify should ignore object properties that have symbol values and convert the symbol values in array to null
+    - [189064](http://trac.webkit.org/changeset/189064) Add TypedArray.prototype functionality.
+        - (every):
+        - (find):
+        - (findIndex):
+        - (forEach):
+        - (some):
+        - (sort.min):
+        - (sort.merge):
+        - (sort.mergeSort):
+        - (sort):
+        - (reduce):
+        - (reduceRight):
+        - (map):
+        - (filter):
+        - (toLocaleString):
     - [188824](http://trac.webkit.org/changeset/188824) [JSC] Static hash tables should be 100% compile-time constant.
     - [188752](http://trac.webkit.org/changeset/188752) prototyping `module` loader in JSC shell
     - [188545](http://trac.webkit.org/changeset/188545) Implement ES6 arrow function syntax. Arrow function specific features. Lexical bind of this

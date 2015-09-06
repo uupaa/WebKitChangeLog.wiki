@@ -1,4 +1,7 @@
 ### DOM Event
+- latest (iOS 10.x.x)
+    - [189386](http://trac.webkit.org/changeset/189386) dispatchEvent() should throw an InvalidStateError if the event's initialized flag is not set
+    - [189282](http://trac.webkit.org/changeset/189282) document.createEvent("eventname") should do a case-insensitive match on the event name
 - latest (iOS 9.x.x)
     - [181907](http://trac.webkit.org/changeset/181907) Add events related to force click gesture.
         - `WebKitMouseForceEvent`, `webkitmouseforcecancelled`, `webkitmouseforcechanged`, `webkitmouseforceclick`, `webkitmouseforcedown`, `webkitmouseforceup`, `webkitmouseforcewillbegin`
