@@ -35,6 +35,7 @@ last update: 2015-09-07
     - [WebGL](WebGL)
     - [Canvas](Canvas)
     - [WebAudio](WebAudio)
+    - [FullScreen](Media#fullScreen)
 - Network
     - [Network](Network)
     - [WebSocket](WebSocket)

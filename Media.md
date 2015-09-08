@@ -14,23 +14,42 @@
     - [187377](http://trac.webkit.org/changeset/187377) [MSE] Incorrect sample timestamps when using "sequence" mode
     - [177225](http://trac.webkit.org/changeset/177225) [MSE] Add support for SourceBuffer.mode
 
+### FullScreen
+- latest (iOS 9.x.x)
+    - [185446](http://trac.webkit.org/changeset/185446) [iOS] Update presentation mode JS API to using 'picture-in-picture'
+        - rename `optimized` to `picture-in-picture`
+        - `video.webkitSupportsPresentationMode`
+        - `video.webkitSetPresentationMode`
+        - `video.webkitPresentationMode`
+        - `enum VideoPresentationMode { "fullscreen", "picture-in-picture", "inline" }; `
+    - [181120](http://trac.webkit.org/changeset/181120) Implement new fullscreen media controls on Mac.
+    - [177622](http://trac.webkit.org/changeset/177622) [iOS] add optimized fullscreen API
+    - [176714](http://trac.webkit.org/changeset/176714) [Media] Audio content shouldn't have fullscreen buttons, even if in a video element
+    - [176283](http://trac.webkit.org/changeset/176283) [iOS] allow host application to opt-out of alternate fullscreen
+    - [171973](http://trac.webkit.org/changeset/171973) Support both window and view based video fullscreen.
+- WebKit 600.1.4 (iOS 8.x.x)
+    - [168169](http://trac.webkit.org/changeset/168169) [Video] Pause playback on exit fullscreen when inline playback not allowed.
+    - [167153](http://trac.webkit.org/changeset/167153) [Video][iOS][WK2] Videos should animate into and out of fullscreen.
+    - [167044](http://trac.webkit.org/changeset/167044) [Video] Enable fullscreen captions selection
+    - [166939](http://trac.webkit.org/changeset/166939) [Video][iOS] Consecutive videos in full screen display only black
+    - [166268](http://trac.webkit.org/changeset/166268) [iOS] Enable caption support in full screen.
+- WebKit 537.51 (iOS 7.x.x)
+    - [151512](http://trac.webkit.org/changeset/151512) [Video] Allow for toggling fullscreen on `<video>` elements
+    - [151003](http://trac.webkit.org/changeset/151003) [Video] WebKit's Enter Full Screen for `<video>` elements isn't working
+
 ### Media/Video/Audio
 - latest (iOS 9.x.x)
     - [186074](http://trac.webkit.org/changeset/186074) [iOS] Pausing a media element should discard buffered data immediately if under memory pressure.
     - [186054](http://trac.webkit.org/changeset/186054) Drop buffered data in paused media elements on memory pressure.
     - [185402](http://trac.webkit.org/changeset/185402) 3D-transformed video does not display on platforms without accelerated video rendering
     - [185357](http://trac.webkit.org/changeset/185357) [iOS] UI process memory spike, hang when uploading a very large JPEG
-    - [181120](http://trac.webkit.org/changeset/181120) Implement new fullscreen media controls on Mac.
     - [180774](http://trac.webkit.org/changeset/180774) MediaSource should be suspendable when closed
     - [180274](http://trac.webkit.org/changeset/180274) [iOS] pause video when a tab moves to the background on some devices
     - [180183](http://trac.webkit.org/changeset/180183) [iOS] Unable to play .mp4 file over http with basic http authentication
     - [178655](http://trac.webkit.org/changeset/178655) HTMLMediaElement::isPlayingAudio() should return false if the element is explicitly muted by script.
-    - [176714](http://trac.webkit.org/changeset/176714) [Media] Audio content shouldn't have fullscreen buttons, even if in a video element
-    - [176283](http://trac.webkit.org/changeset/176283) [iOS] allow host application to opt-out of alternate fullscreen
     - [175794](http://trac.webkit.org/changeset/175794) Implement round-rect clipping on video elements
     - [175777](http://trac.webkit.org/changeset/175777) [iOS] video is sometimes allowed to play from the background
     - [172828](http://trac.webkit.org/changeset/172828) WebkitWebProcess crashing navigating away from ogg video element.
-    - [171973](http://trac.webkit.org/changeset/171973) Support both window and view based video fullscreen.
 - WebKit 600.1.4 (iOS 8.x.x)
     - [172657](http://trac.webkit.org/changeset/172657) Implement a maximum buffer size for SourceBuffer.
     - [171081](http://trac.webkit.org/changeset/171081) [iOS] Some videos play as inline audio-only content.
@@ -41,7 +60,6 @@
     - [169743](http://trac.webkit.org/changeset/169743) [MediaStream] Add getTracks() support to MediaStream.
     - [169611](http://trac.webkit.org/changeset/169611) [MediaStream] MediaStream.addTrack should not check for tracks ended state.
     - [169596](http://trac.webkit.org/changeset/169596) [iOS] allow UA to specify network interface
-    - [168169](http://trac.webkit.org/changeset/168169) [Video] Pause playback on exit fullscreen when inline playback not allowed.
     - [168125](http://trac.webkit.org/changeset/168125) [Video][Audio][iOS] audio and video should automatically play to active external device
     - [168075](http://trac.webkit.org/changeset/168075) [Video][iOS] do not pause video when entering background while playing to external device
     - [167962](http://trac.webkit.org/changeset/167962) [Video][Mac][iOS] Support caption activation via JS webkitHasClosedCaptions method
@@ -50,13 +68,9 @@
     - [167750](http://trac.webkit.org/changeset/167750) [Video][MediaStream] Implement MediaStream active attribute
     - [167670](http://trac.webkit.org/changeset/167670) [Vidoe][Mac] Begin implementation of video using Media Foundation.
     - [167282](http://trac.webkit.org/changeset/167282) [Mac] video.currentTime is sometimes negative.
-    - [167153](http://trac.webkit.org/changeset/167153) [Video][iOS][WK2] Videos should animate into and out of fullscreen.
     - [167057](http://trac.webkit.org/changeset/167057) [iOS] Media controls should resize as the user zooms
-    - [167044](http://trac.webkit.org/changeset/167044) [Video] Enable fullscreen captions selection
-    - [166939](http://trac.webkit.org/changeset/166939) [Video][iOS] Consecutive videos in full screen display only black
     - [166892](http://trac.webkit.org/changeset/166892) [Video][Audio][iOS] MediaDocument should allow autoplay
     - [166423](http://trac.webkit.org/changeset/166423) [Video][Audio] Implement support for SourceBuffer.remove()
-    - [166268](http://trac.webkit.org/changeset/166268) [iOS] Enable caption support in full screen.
     - [166247](http://trac.webkit.org/changeset/166247) [iOS] Playing video does not disable display sleep.
     - [164174](http://trac.webkit.org/changeset/164174) Setting currentTime on HTMLMediaElement with media controller should throw exception.
     - [164142](http://trac.webkit.org/changeset/164142) Add support for specced event handlers to HTMLMediaElement
@@ -75,8 +89,6 @@
     - [153431](http://trac.webkit.org/changeset/153431) REGRESSION(148300) GIFs not reanimated after resumeActiveDOMObjectAndAnimations
 - WebKit 537.51 (iOS 7.x.x)
     - [151684](http://trac.webkit.org/changeset/151684) [Video] element delays document load event for ~ 3 seconds
-    - [151512](http://trac.webkit.org/changeset/151512) [Video] Allow for toggling fullscreen on `<video>` elements
-    - [151003](http://trac.webkit.org/changeset/151003) [Video] WebKit's Enter Full Screen for `<video>` elements isn't working
     - [150971](http://trac.webkit.org/changeset/150971) HTMLMediaElement will not unthrottle page when playback stops for nreasons other than user-initiated pause.
     - [150651](http://trac.webkit.org/changeset/150651) [Video][Mac] Set the default audio buffer size to a large value for &lt;video&gt; elements.
     - [150066](http://trac.webkit.org/changeset/150066) [Video] cannot seek after video finished

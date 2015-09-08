@@ -161,7 +161,6 @@
     - [186161](http://trac.webkit.org/changeset/186161) Implement ECMAScript Internationalization API
         - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl
         - http://www.ecma-international.org/ecma-402/1.0/#sec-8
-    - [185446](http://trac.webkit.org/changeset/185446) [iOS] Update presentation mode JS API to using 'picture-in-picture'
     - [184767](http://trac.webkit.org/changeset/184767) Speed up new array construction in `Array.prototype.splice`
     - [183961](http://trac.webkit.org/changeset/183961) Optimize serialization of quoted JSON strings.
     - [183787](http://trac.webkit.org/changeset/183787) Large array shouldn't be slow
