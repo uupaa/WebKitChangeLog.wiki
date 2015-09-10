@@ -4,7 +4,7 @@
 
 | iOS Version    | iOS beta<br />Release date | WebKit<br />Version | WebKit<br />[Changeset](http://trac.webkit.org/search?q=Versioning) |
 |----------------|------------|-----------|-----------------------------------------|
-| iOS 9 GM Seed  | 2015-09-?? | 601.1.52  | [2015-08-15](http://trac.webkit.org/changeset/188501) |
+| iOS 9 GM Seed  | 2015-09-09 | 601.1.46  | [2015-08-01](http://trac.webkit.org/changeset/187716) |
 | iOS 9 beta 5   | 2015-08-06 | 601.1.46  | [2015-08-01](http://trac.webkit.org/changeset/187716) |
 | iOS 9 beta 4   | 2015-07-22 | 601.1.39  | [2015-06-30](http://trac.webkit.org/changeset/186171) |
 | iOS 9 beta 3   | 2015-07-09 | 601.1.37  |  |
@@ -35,16 +35,17 @@ Mobile Safari は iOS のメジャーバージョンアップ(iOS 6 → iOS 7)�
 ## iOS 9 beta release schedule
 
 iOS 9 は WWDC2015(2015-06-08) に発表されました。  
-iOS 9 に搭載される WebKit は b5(または b6) 時点の 600.1.46 〜 600.1.52 になると予想されています。
+iOS 9 に搭載される WebKit は b5 時点の 600.1.46 が搭載されました。  
+何らかの理由により b6 はスキップされてしまったものと思われます
 
 ```
    6/1  7  14  21  28  7/5  12  19  26 8/2  9  16  23  30  9/6  13
 ----|-----------------------------------------------------------|-------
-                 ^       ^       ^       ^       ^        ^
-                 b2      b3      b4      b5      b6?      GM?
+                 ^       ^       ^       ^                    ^
+                 b2      b3      b4      b5      
          ^                                 ^                      ^
         WWDC                              WebKit               iOS 9.0
-                                          branch ?             release ?
+                                          branch               release
 ```
 
 
