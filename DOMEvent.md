@@ -3,6 +3,8 @@
     - [189386](http://trac.webkit.org/changeset/189386) dispatchEvent() should throw an InvalidStateError if the event's initialized flag is not set
     - [189282](http://trac.webkit.org/changeset/189282) document.createEvent("eventname") should do a case-insensitive match on the event name
 - latest (iOS 9.x.x)
+    - [182748](http://trac.webkit.org/changeset/182748) Add force property to MouseEvents
+        - `event.force`
     - [181907](http://trac.webkit.org/changeset/181907) Add events related to force click gesture.
         - `WebKitMouseForceEvent`, `webkitmouseforcecancelled`, `webkitmouseforcechanged`, `webkitmouseforceclick`, `webkitmouseforcedown`, `webkitmouseforceup`, `webkitmouseforcewillbegin`
     - [176305](http://trac.webkit.org/changeset/176305) iOS8 new "slow tap" heuristic fires mouse compat events despite preventDefault on touchend
