@@ -1,5 +1,6 @@
 ### WebGL2
 - latest (iOS 10.x.x)
+    - [189581](http://trac.webkit.org/changeset/189581) [WebGL][GLES] bad shaders should not be linked not only for GL but also for GL ES
     - [189407](http://trac.webkit.org/changeset/189407) Update WebGL 1.0.3 conformance tests
 - latest (iOS 9.x.x)
     - [186868](http://trac.webkit.org/changeset/186868) Tag WebGL layers with sRGB colorspace

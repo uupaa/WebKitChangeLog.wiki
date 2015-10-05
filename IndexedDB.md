@@ -1,5 +1,8 @@
 ### IndexedDB
-- latest (iOS 9.x.x)
+- iOS 10
+    - [189831](http://trac.webkit.org/changeset/189831) Add empty IDBFactory implementation for Modern IDB.
+    - [189746](http://trac.webkit.org/changeset/189746) Rename current concrete IDB implementation to "Legacy".
+- iOS 9
     - [185604](http://trac.webkit.org/changeset/185604) array index keys are concatenated across cursor lifetime
     - [185599](http://trac.webkit.org/changeset/185599) Records table migration doesn't work with all versions of SQLite.
     - [185480](http://trac.webkit.org/changeset/185480) IndexedDB onupgradeneeded event has incorrect value for oldVersion.

@@ -1,6 +1,8 @@
 ### Misc
 - latest (iOs 10.x.x)
+    - [189659](http://trac.webkit.org/changeset/189659) [iOS] Allow UDP networking
     - [188960](http://trac.webkit.org/changeset/188960) Add some new emoji with modifiers and new sequence.
+    - [188820](http://trac.webkit.org/changeset/188820) Decode data URLs in web process
 - latest (iOS 9.x.x)
     - [188484](http://trac.webkit.org/changeset/188484) Web Inspector: Add visual editors for CSS properties
     - [188068](http://trac.webkit.org/changeset/188068) Toggle GPS state based on page visibility to save battery

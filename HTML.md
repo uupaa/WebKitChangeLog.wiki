@@ -1,4 +1,7 @@
 ### HTML
+- latest (iOS 10.x.x)
+    - [189618](http://trac.webkit.org/changeset/189618) Element.tagName should be upper-case for HTML elements in HTML documents
+    - [189537](http://trac.webkit.org/changeset/189537) HTMLTableElement.tHead / tFoot / caption should be nullable
 - latest (iOS 9.x.x)
     - [183777](http://trac.webkit.org/changeset/183777) `display:none` iframes cause repeated compositing flushing
     - [181114](http://trac.webkit.org/changeset/181114) `<attachment>` should support indication of download progress.

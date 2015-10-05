@@ -1,8 +1,10 @@
 ### Shadow DOM
-- latest (iOS 9.x.x)
+- iOS 10
+    - [189841](http://trac.webkit.org/changeset/189841) Add ShadowRoot interface and Element.prototype.attachShadow
+- iOS 9
     - [180490](http://trac.webkit.org/changeset/180490) Convert the caps lock indicator to be implemented using the shadow DOM
-- WebKit 600.1.4 (iOS 8.x.x)
-- WebKit 537.51 (iOS 7.x.x)
+- iOS 8
+- iOS 7
     - [150430](http://trac.webkit.org/changeset/150430) Simplify Shadow DOM distribution code
     - [150192](http://trac.webkit.org/changeset/150192) Disable the shadow DOM
     - [149786](http://trac.webkit.org/changeset/149786) Disable SHADOW DOM feature in FeatureList.pm

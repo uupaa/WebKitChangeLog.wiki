@@ -1,21 +1,62 @@
 ### WebAssembly
-- latest (iOS 10.x.x)
-    - [189405](http://trac.webkit.org/changeset/189405) Implement the division and modulo instructions in WebAssembly
+- iOS 10
+    - [189846](http://trac.webkit.org/changeset/189846) Implement imported global variables in WebAssembly
+    - [189844](http://trac.webkit.org/changeset/189844) Fix asm.js errors in WebAssembly tests
+    - [189822](http://trac.webkit.org/changeset/189822) Implement calls to JavaScript functions in WebAssembly
+        - `loadWebAssembly`
+        - https://github.com/WebAssembly/polyfill-prototype-1/blob/master/jslib/load-wasm.js#L6
+    - [189744](http://trac.webkit.org/changeset/189744) Implement the arithmetic instructions for floats in WebAssembly
+    - [189645](http://trac.webkit.org/changeset/189645) Implement the relational instructions for floats in WebAssembly
+    - [189624](http://trac.webkit.org/changeset/189624) Add initial support for floats in WebAsssembly
+    - [189599](http://trac.webkit.org/changeset/189599) Implement switch statements in WebAssembly
+    - [189584](http://trac.webkit.org/changeset/189584) Implement global variables in WebAssembly
+    - [189582](http://trac.webkit.org/changeset/189582) Convert arguments to WebAssembly functions to the declared types
+    - [189563](http://trac.webkit.org/changeset/189563) Implement internal calls in WebAssembly
+    - [189549](http://trac.webkit.org/changeset/189549) Implement the relational instructions for doubles in WebAssembly
+    - [189532](http://trac.webkit.org/changeset/189532) Refactor the test for the arithmetic instructions in WebAssembly
+    - [189514](http://trac.webkit.org/changeset/189514) Implement control flow statements in WebAssembly
+    - [189499](http://trac.webkit.org/changeset/189499) Implement all the arithmetic and logical instructions in WebAssembly
+    - [189494](http://trac.webkit.org/changeset/189494) Add initial support for doubles in WebAssembly
+    - [189458](http://trac.webkit.org/changeset/189458) Implement the relational instructions in WebAssembly
     - [189396](http://trac.webkit.org/changeset/189396) Implement the signed division instruction in WebAssembly
     - [189382](http://trac.webkit.org/changeset/189382) Implement the GetLocal and SetLocal instructions in WebAssembly
     - [189303](http://trac.webkit.org/changeset/189303) Implement some arithmetic instructions in WebAssembly
     - [189284](http://trac.webkit.org/changeset/189284) Initial implementation of WebAssembly function compiler
     - [189079](http://trac.webkit.org/changeset/189079) Create WebAssembly functions
+    - [188808](http://trac.webkit.org/changeset/188808) Parse control flow statements in WebAssembly
+    - [188778](http://trac.webkit.org/changeset/188778) Implement WebAssembly function parser
     - [188099](http://trac.webkit.org/changeset/188099) Parse the entire WebAssembly modules
     - [187550](http://trac.webkit.org/changeset/187550) Implement WebAssembly module parser
     - [187531](http://trac.webkit.org/changeset/187531) Implement WebAssembly module parser
+    - [187254](http://trac.webkit.org/changeset/187254) Implement WebAssembly modules
+
+### INTL
+- iOS 10
+    - [189811](http://trac.webkit.org/changeset/189811) Implement supportedLocalesOf on Intl Constructors
+- iOS 9
+    - [187575](http://trac.webkit.org/changeset/187575) Implement basic types for ECMAScript Internationalization API
 
 ### ES7
-- latest (iOS 9.x.x)
+- iOS 10
+- iOS 9
     - [181871](http://trac.webkit.org/changeset/181871) Implement `Array.prototype.includes`
 
 ### ES6
-- latest (iOS 10.x.x)
+- iOS 10
+    - [189774](http://trac.webkit.org/changeset/189774) [ES6] Implement tail calls in the LLInt and Baseline JIT
+    - [189747](http://trac.webkit.org/changeset/189747) [ES6] Cache the resolution result in JSModuleRecord
+    - [189504](http://trac.webkit.org/changeset/189504) [ES6] Implement computed accessors
+        ```
+        var propName = "es6", value = "";
+            obj = {
+              get[propName]()  { return 1; }, // computed getter
+              set[propName](v) { value = v }  // computed setter
+            };
+        obj.y = "foo";                              // call obj.set("y", "foo") -> valueSet = "foo"
+
+        obj.y === 1 && valueSet === "foo"           // call obj.get("y")        -> return 1
+        ```
+
     - [189431](http://trac.webkit.org/changeset/189431) Enable ES6 Module in JSC shell by default
     - [189429](http://trac.webkit.org/changeset/189429) Implement ModuleNamespaceObject
     - [189341](http://trac.webkit.org/changeset/189341) Implement ES6 arrow function syntax. Prototype of arrow function should be undefined
@@ -45,7 +86,7 @@
     - [188498](http://trac.webkit.org/changeset/188498) ES6 `class A { ['a'+'b']() { return 211; } }; (new A).ab() === 211` syntax should allow computed name method
     - [188361](http://trac.webkit.org/changeset/188361) Implement `Reflect.defineProperty`
     - [188355](http://trac.webkit.org/changeset/188355) Add ES6 `Modules` preparsing phase to collect the dependencies
-- latest (iOS 9.x.x)
+- iOS 9
     - [188264](http://trac.webkit.org/changeset/188264) Implement `Reflect.has`
     - [188262](http://trac.webkit.org/changeset/188262) Implement `Reflect.getPrototypeOf` and `Reflect.setPrototypeOf`
     - [188253](http://trac.webkit.org/changeset/188253) Ensure that `Reflect.enumerate` does not produce the deleted keys
@@ -53,7 +94,6 @@
     - [188018](http://trac.webkit.org/changeset/188018) Class parser does not allow methods named set and get.
     - [187890](http://trac.webkit.org/changeset/187890) Support Module Syntax
     - [187680](http://trac.webkit.org/changeset/187680) ES6 `class` syntax should use block scoping
-    - [187575](http://trac.webkit.org/changeset/187575) [INTL] [i18n] Implement basic types for ECMAScript Internationalization API
     - [187529](http://trac.webkit.org/changeset/187529) Add ENABLE_ES6_MODULES compile time flag with the default value "false"
     - [187483](http://trac.webkit.org/changeset/187483) Implement `Reflect.enumerate`
     - [187479](http://trac.webkit.org/changeset/187479) Implement `Reflect.preventExtensions`
@@ -125,7 +165,7 @@
         - `String#startWith`
         - `String#endWith`
         - `String#contains`
-- WebKit 600.1.4 (iOS 8.x.x)
+- iOS 8
     - [170517](http://trac.webkit.org/changeset/170517) [iOS] iOS 8 beta 2 ES6 'Set' clear() broken.
     - [169751](http://trac.webkit.org/changeset/169751) In a certain app state, Array.prototype.filter() returns incorrect results
     - [169598](http://trac.webkit.org/changeset/169598) ArrayIterator should not be exposed in Safari 8
@@ -150,11 +190,12 @@
     - [154916](http://trac.webkit.org/changeset/154916) Implement ES6 Set class
     - [154861](http://trac.webkit.org/changeset/154861) Implement ES6 Map object
     - [154630](http://trac.webkit.org/changeset/154630) Object.defineProperty should be able to create a PropertyDescriptor where m_attributes == 0
-- WebKit 537.51 (iOS 7.x.x)
+- iOS 7
     - [149159](http://trac.webkit.org/changeset/149159) Add support for Math.imul
 
 ### JavaScript
-- latest (iOS 9.x.x)
+- iOS 10
+- iOS 9
     - [188333](http://trac.webkit.org/changeset/188333) `XHR.setRequestHeader` should remove trailing and leading whitespaces from the header value
     - [188329](http://trac.webkit.org/changeset/188329) Implementation JavaScript watchdog using WTF::WorkQueue.
     - [186959](http://trac.webkit.org/changeset/186959) Function parameters should be parsed in the same parser arena as the function body
@@ -170,7 +211,7 @@
     - [177315](http://trac.webkit.org/changeset/177315) [EFL] FTL JIT not working on ARM64
     - [173851](http://trac.webkit.org/changeset/173851) [Cocoa] Add UI delegate callback when window.close() is called
     - [172380](http://trac.webkit.org/changeset/172380) JSC Lexer is allowing octals 08 and 09 in strict mode functions
-- WebKit 600.1.4 (iOS 8.x.x)
+- iOS 8
     - [171323](http://trac.webkit.org/changeset/171323) [TypedArray] new Int32Array(new ArrayBuffer(100), 1, 1) shouldn't throw an error that says "RangeError: Byte offset and length out of range of buffer"
     - [170063](http://trac.webkit.org/changeset/170063) Avoid synchronous layout in window.scrollTo(0,0) when already at (0,0)
     - [169316](http://trac.webkit.org/changeset/169316) Object.prototype.toString() should use cached strings for null/undefined.
@@ -212,7 +253,7 @@
     - [154881](http://trac.webkit.org/changeset/154881) `setAttributeNode()` does not set the new value to an existing attribute if specified attribute is in a different case.
     - [154614](http://trac.webkit.org/changeset/154614) `document.body.scrollTop` & `document.documentElement.scrollTop` differ cross-browser.
     - [152859](http://trac.webkit.org/changeset/152859) Make `atob()` / `btoa()` argument non optional
-- WebKit 537.51 (iOS 7.x.x)
+- iOS 7
     - [152554](http://trac.webkit.org/changeset/152554) `Range.getClientRects()` not working correctly for partially contained vertically styled text nodes
     - [152380](http://trac.webkit.org/changeset/152380) Guard remaining calls to decodeURIComponent with a try/catch.
     - [152005](http://trac.webkit.org/changeset/152005) getComputedStyle().width wrong after text changed

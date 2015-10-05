@@ -1,11 +1,12 @@
-last update: 2015-09-10
+last update: 2015-10-05
 
 [Home](./Home)
 
-<!-- http://trac.webkit.org/changeset/189452 (2015-09-06) まで調査済み -->
+<!-- http://trac.webkit.org/changeset/189850 (2015-09-15) まで調査済み -->
 
 - [Version Table](VersionTable)
 - Mobile Safari Changesets
+    - [iOS 10.x](iOS10.x.x.changesets)
     - [iOS 9.x](iOS9.x.x.changesets)
     - [iOS 8.x](iOS8.x.x.changesets)
     - [iOS 7.x](iOS7.x.x.changesets)
@@ -25,8 +26,10 @@ last update: 2015-09-10
     - [Pointer Lock](PointerLock)
     - [Web Notification](WebNotification)
 - JavaScript
-    - [ES6, JavaScript](JavaScript)
-    - [WebAssembly](WebAssembly)
+    - [ES7](JavaScript#es7)
+    - [ES6](JavaScript#es6)
+    - [JavaScript](JavaScript#javascript)
+    - [WebAssembly](JavaScript#webassembly)
     - [Promises](Promises)
 - Media
     - [WebRTC](WebRTC)

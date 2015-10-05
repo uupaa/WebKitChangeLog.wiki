@@ -1,5 +1,10 @@
 ### DOM
-- latest (iOS 10.x.x)
+- iOS 10
+    - [189502](http://trac.webkit.org/changeset/189502) document.importNode(node, deep): deep's default value should be false
+    - [189682](http://trac.webkit.org/changeset/189682) Improve Node pre-insertion validation when the parent is a Document
+    - [189681](http://trac.webkit.org/changeset/189681) Document.adoptNode() should be able to explicitly adopt a DocumentType node
+    - [189680](http://trac.webkit.org/changeset/189680) Document.title does not behave according to specification
+    - [189679](http://trac.webkit.org/changeset/189679) document.lastModified should use the user's local time zone
     - [189408](http://trac.webkit.org/changeset/189408) Import a Chromium `<input type=color>` test.
     - [189354](http://trac.webkit.org/changeset/189354) Document.body should return the first body / frameset child of the html element
     - [189271](http://trac.webkit.org/changeset/189271) MutationObserver should accept attributeFilter, attributeOldValue, and characterDataOldValue on their own
@@ -8,7 +13,7 @@
     - [188917](http://trac.webkit.org/changeset/188917) compareDocumentPosition() should report PRECEDING or FOLLOWING information even if nodes are disconnected
     - [188809](http://trac.webkit.org/changeset/188809) document.getElementsByTagName should return an HTMLCollection
     - [188735](http://trac.webkit.org/changeset/188735) `getElementsByClassName`() should return an `HTMLCollection`
-- latest (iOS 9.x.x)
+- iOS 9
     - [186803](http://trac.webkit.org/changeset/186803) DOM4: prepend, append, before, after & replace
     - [184435](http://trac.webkit.org/changeset/184435) Add getElementById to DocumentFragment
     - [183967](http://trac.webkit.org/changeset/183967) Consider implementing `Document.scrollingElement`
@@ -17,7 +22,7 @@
     - [177366](http://trac.webkit.org/changeset/177366) Document.contentType implementation
     - [174336](http://trac.webkit.org/changeset/174336) Add a deprecation warning for Element.webkitMatchesSelector
     - [174324](http://trac.webkit.org/changeset/174324) Implement Element.closest() API
-- WebKit 600.1.4 (iOS 8.x.x)
+- iOS 8
     - [167818](http://trac.webkit.org/changeset/167818) Crash applying editing commands from iframe onload event
     - [162062](http://trac.webkit.org/changeset/162062) DocumentFragment should be constructable.
     - [158186](http://trac.webkit.org/changeset/158186) Text selected with http://trac.webkit.org/changeset/161591 double-click gets unselected after DOM modification
@@ -25,7 +30,7 @@
     - [154012](http://trac.webkit.org/changeset/154012) NodeList.item() does not behave according to specification
     - [153955](http://trac.webkit.org/changeset/153955) Define DOM_KEY_LOCATION_* constants on KeyboardEvent
     - [153905](http://trac.webkit.org/changeset/153905) Add support for KeyboardEvent.location attribute
-- WebKit 537.51 (iOS 7.x.x)
+- iOS 7
     - [151312](http://trac.webkit.org/changeset/151312) Frame flattening: crash when child iframe is removed during beforeload.
     - [151100](http://trac.webkit.org/changeset/151100) `<select>` element's text is clipped when a height is specified along with CSS line-height.
     - [151009](http://trac.webkit.org/changeset/151009) selectionStart/selectionEnd return "obsolete" values when requested during "input" event
