@@ -1,10 +1,76 @@
+### UI
+- iOS 9
+    - [175779](http://trac.webkit.org/changeset/175779) Implement action menu support for videos
+- iOS 8
+    - [169245](http://trac.webkit.org/changeset/169245) [iOS][WK2] Add support for minimal-ui viewports
+    - [167916](http://trac.webkit.org/changeset/167916) [iOS][WK2] Restore the scroll position and scale from the HistoryItem (mostly)
+    - [167517](http://trac.webkit.org/changeset/167517) REGRESSION ([r155700](http://trac.webkit.org/changeset/155700)): Pasting an image into content-editable regions is broken.
+    - [166432](http://trac.webkit.org/changeset/166432) [Mac] Enable async text input implementation
+    - [166333](http://trac.webkit.org/changeset/166333) Hook up -webkit-overflow-scrolling:touch for iOS WK2
+    - [165554](http://trac.webkit.org/changeset/165554) [iOS][WK2] Crash on iPad when displaying a select element with options.
+    - [165352](http://trac.webkit.org/changeset/165352) [iOS][Wk2] Can't scroll after going back to page in page cache
+    - [165116](http://trac.webkit.org/changeset/165116) [iOS][WK2] support multi-select and select with groups for iPhone.
+    - [165022](http://trac.webkit.org/changeset/165022) [iOS][WK2] Text fields don't zoom in when focused
+    - [163666](http://trac.webkit.org/changeset/163666) [iOS][WK2] View Gestures (Swipe): Support for iOS
+    - [161610](http://trac.webkit.org/changeset/161610) [iOS] Enable async scrolling for iOS
+    - [156546](http://trac.webkit.org/changeset/156546) [Mac] Implement the media controls in JavaScript.
+- iOS 7
+    - [156257](http://trac.webkit.org/changeset/156257) iframe and scrollbar with "overflow:auto" should support autoscroll with mousedrag
+    - [152335](http://trac.webkit.org/changeset/152335) Don't set z-index: 0 on lots of elements with -webkit-overflow-scrolling: touch
+    - [152198](http://trac.webkit.org/changeset/152198) An element with -webkit-user-select: all should be selected on single click
+    - [148508](http://trac.webkit.org/changeset/148508) REGRESSION(r148128): window.resizeTo doesn't work from Safari address bar.
+
+### Plugin
+- iOS 10
+    - [191211](http://trac.webkit.org/changeset/191211) Hide all plugin names except Flash, Java, and QuickTime
+- iOS 9
+- iOS 8
+    - [169724](http://trac.webkit.org/changeset/169724) Flash video controls hit-test incorrectly after changing topContentInset
+    - [169618](http://trac.webkit.org/changeset/169618) [Mac][Silverlight] Tweak plug-in sandbox profiles
+    - [168079](http://trac.webkit.org/changeset/168079) [Video] Remove ENABLE_PLUGIN_PROXY_FOR_VIDEO
+    - [167759](http://trac.webkit.org/changeset/167759) [Flash][GTK] `wmode='transparent'` for flash plugin doesn't work
+
+### Extension
+- iOS 10
+    - [191167](http://trac.webkit.org/changeset/191167) [Content Extensions] Content blocking rules are not consulted for pings
+        - `<a href="..." ping="...">`
+    - [191077](http://trac.webkit.org/changeset/191077) [Content Extensions] Make blocked async XHR call onerror
+
+### WebView
+- iOS 9
+    - [178703](http://trac.webkit.org/changeset/178703) [GTK] Add API to set the web view editable into WebKit2 GTK+ API
+    - [178700](http://trac.webkit.org/changeset/178700) [GTK] Add an option to create WebKitWebView snapshots with transparent background
+    - [178699](http://trac.webkit.org/changeset/178699) [GTK] Add API to change the WebKitWebView background color
+    - [178536](http://trac.webkit.org/changeset/178536) [WK2] Add support for fully editable WKWebView.
+- iOS 8
+    - [174029](http://trac.webkit.org/changeset/174029) Add API for loading local files
+    - [170157](http://trac.webkit.org/changeset/170157) No way to handle HTTP Authentication with WKWebView
+    - [170111](http://trac.webkit.org/changeset/170111) Give WKWebView on iOS a mobile user agent
+    - [164618](http://trac.webkit.org/changeset/164618) Add WebViewGroup
+    - [163404](http://trac.webkit.org/changeset/163404) Add back/forward related methods to WKWebView
+    - [162087](http://trac.webkit.org/changeset/162087) Crash when multiple WebView instances have different PrivateBrowsing settings
+- iOS 7
+    - [149207](http://trac.webkit.org/changeset/149207) Layer-backed WebViews don't repaint content outside the visible area
+
+### DevTools
+- iOS 9
+    - [188484](http://trac.webkit.org/changeset/188484) Web Inspector: Add visual editors for CSS properties
+    - [181626](http://trac.webkit.org/changeset/181626) [Web Inspector] Show rendering frames (and FPS) in Layout and Rendering timeline
+    - [181613](http://trac.webkit.org/changeset/181613) [Web Inspector] Object Previews in Indexed DB tables
+    - [179493](http://trac.webkit.org/changeset/179493) [Web Inspector] Support console.table
+        - `console.table(...)`
+    - [176347](http://trac.webkit.org/changeset/176347) [iOS] Make WebKit build with public iOS SDK
+    - [176340](http://trac.webkit.org/changeset/176340) Add APIs for customizing the user agent
+    - [172404](http://trac.webkit.org/changeset/172404) [Web Inspector] console.profile shouldn't stop auto-recorded profiles
+
 ### Misc
-- latest (iOs 10.x.x)
+- iOS 10
+    - [190434](http://trac.webkit.org/changeset/190434) [iOS] AirPlay should not stop when the screen locks
+    - [190237](http://trac.webkit.org/changeset/190237) Add WebKitSystemInterface for iOS 9.0
     - [189659](http://trac.webkit.org/changeset/189659) [iOS] Allow UDP networking
     - [188960](http://trac.webkit.org/changeset/188960) Add some new emoji with modifiers and new sequence.
     - [188820](http://trac.webkit.org/changeset/188820) Decode data URLs in web process
-- latest (iOS 9.x.x)
-    - [188484](http://trac.webkit.org/changeset/188484) Web Inspector: Add visual editors for CSS properties
+- iOS 9
     - [188068](http://trac.webkit.org/changeset/188068) Toggle GPS state based on page visibility to save battery
     - [187886](http://trac.webkit.org/changeset/187886) Implement NPAPI redirect handling
     - [185885](http://trac.webkit.org/changeset/185885) Support releasing media sessions
@@ -17,42 +83,26 @@
     - [179567](http://trac.webkit.org/changeset/179567) Additional emoji support.
     - [177603](http://trac.webkit.org/changeset/177603) [iOS] Add WebKitSystemInterface for iOS 8.1
     - [175595](http://trac.webkit.org/changeset/175595) [iOS] Add long press support for links in WKPDFView
-    - [175514](http://trac.webkit.org/changeset/175514) Workaround for Cortex-A53 erratum 835769
-    - [175389](http://trac.webkit.org/changeset/175389) Enable bmalloc in 32bit builds
     - [174927](http://trac.webkit.org/changeset/174927) [SOUP] Disable SSLv3
     - [174827](http://trac.webkit.org/changeset/174827) [iOS] Crash when load is canceled while waiting for the user to type HTTP authentication credentials
     - [174819](http://trac.webkit.org/changeset/174819) [EFL] window.screen.width returns wrong value if more displays are available
-    - [174808](http://trac.webkit.org/changeset/174808) Update target platform to remove Leopard, Snow Leopard, Lion. Add Yosemite.
     - [174633](http://trac.webkit.org/changeset/174633) [EFL] Enable WebP support.
-    - [173949](http://trac.webkit.org/changeset/173949) Remove WinCE port from trunk
-- WebKit 600.1.4 (iOS 8.x.x)
+- iOS 8
     - [173651](http://trac.webkit.org/changeset/173651) Add [Wayland](http://ja.wikipedia.org/wiki/Wayland)Display.
-    - [172758](http://trac.webkit.org/changeset/172758) Remove ENABLE(SUBPIXEL_LAYOUT).
-    - [172548](http://trac.webkit.org/changeset/172548) Enable CSS_SCROLL_SNAP for iOS
-    - [172316](http://trac.webkit.org/changeset/172316) Get rid of SCRIPTED_SPEECH
-    - [172259](http://trac.webkit.org/changeset/172259) Get rid of INPUT_SPEECH
-    - [172194](http://trac.webkit.org/changeset/172194) ENABLE_CSS_TRANSFORMS_ANIMATIONS_UNPREFIXED is not used anywhere. Remove it.
     - [171651](http://trac.webkit.org/changeset/171651) [iOS][WK2] Add support for caret movement for the 3rd party keyboard protocol.
     - [171336](http://trac.webkit.org/changeset/171336) [iOS][WK2] Improve event throttling for Scroll Events.
     - [170978](http://trac.webkit.org/changeset/170978) [Memory][iOS][WK2] Don't uninstall the memory pressure listener after first signal.
     - [170933](http://trac.webkit.org/changeset/170933) [CSS][Canvas][Color] color parsing accepts invalid color identifiers
     - [170670](http://trac.webkit.org/changeset/170670) [Speak][iOS][WK2] Support for Speak selection.
     - [170501](http://trac.webkit.org/changeset/170501) [iOS][Fast Malloc] Bump FastMalloc thread cache max size to 1MB on iOS.
-    - [170425](http://trac.webkit.org/changeset/170425) Remove build guard for progress element. PROGRESS_ELEMENT
     - [170420](http://trac.webkit.org/changeset/170420) [Fast Malloc][iOS] Run the FastMalloc scavenger thread on iOS as well.
-    - [170353](http://trac.webkit.org/changeset/170353) Enable concurrent JIT on EFL.
-    - [170235](http://trac.webkit.org/changeset/170235) Removing PAGE_VISIBILITY_API compile guard.
     - [170009](http://trac.webkit.org/changeset/170009) [Stable][UserAgent] Fix the "Safari" part of the UA
     - [169607](http://trac.webkit.org/changeset/169607) [MathML] operators not stretched horizontally
     - [169445](http://trac.webkit.org/changeset/169445) [GTK] Add HighDPI support for non-accelerated compositing contents
-    - [169380](http://trac.webkit.org/changeset/169380) Remove BLOB guards
-    - [168839](http://trac.webkit.org/changeset/168839) Remove CSS_STICKY_POSITION guards
-    - [167872](http://trac.webkit.org/changeset/167872) [EFL] Remove indexedDB's dependency on leveldb and disable indexedDB
     - [167786](http://trac.webkit.org/changeset/167786) Rename "IMAGE_CONTROLS" feature to "SERVICE_CONTROLS"
     - [167632](http://trac.webkit.org/changeset/167632) [DataCue][Mac] implement WebKitDataCue `window.webkitDataCue`
     - [167503](http://trac.webkit.org/changeset/167503) [iOS][WK2] Make window.scroll() and window.scrollBy() work
     - [167502](http://trac.webkit.org/changeset/167502) [bmalloc] Added an XSmall line size
-    - [167488](http://trac.webkit.org/changeset/167488) Remove NETWORK_INFO support
     - [167480](http://trac.webkit.org/changeset/167480) origin spoofing possible (HTTP Origin, postMessage event.origin) due to inappropriate URL escape sequence decoding
     - [166950](http://trac.webkit.org/changeset/166950) [bmalloc] Added bmalloc to the WebKit workspace.
     - [166947](http://trac.webkit.org/changeset/166947) [bmalloc] Build bmalloc on iOS too
@@ -63,37 +113,30 @@
     - [165998](http://trac.webkit.org/changeset/165998) [iOS] asynchronous media callbacks should happen on the web thread
     - [165014](http://trac.webkit.org/changeset/165014) [iOS][WK2] Support IOS Accessibility in WK2
     - [164807](http://trac.webkit.org/changeset/164807) speechSynthesis.speak of a zero length utterance kills future speech
-    - [163701](http://trac.webkit.org/changeset/163701) Remove unused ENABLE(REPAINT_THROTTLING) flag.
     - [163602](http://trac.webkit.org/changeset/163602) [iOS][WK2] should use accelerated drawing by default, except in the simulator
         - Turn full-page accelerated drawing on for iOS, except the simulator which doesn't support it.
         - Turn canvas accelerated drawing on for all platforms except the iOS simulator, for the same reason.
         - The defaults remain the same for non-iOS platforms.
     - [163588](http://trac.webkit.org/changeset/163588) [iOS][WK2] can't access the GPU
-    - [163483](http://trac.webkit.org/changeset/163483) Remove ENABLE(DIRECTORY_UPLOAD).
-    - [163440](http://trac.webkit.org/changeset/163440) Remove ENABLE(SVG) guards
-    - [163079](http://trac.webkit.org/changeset/163079) Remove the ACCELERATED_COMPOSITING flag
     - [162839](http://trac.webkit.org/changeset/162839) Remove repaint throttling. Nowadays we throttle layer flushes. This code is unnecessary.
     - [162837](http://trac.webkit.org/changeset/162837) Remove repaint throttling. Nowadays we throttle layer flushes. This code is unnecessary.
-    - [161597](http://trac.webkit.org/changeset/161597) Remove blackberry from WebCore/platform
-    - [161591](http://trac.webkit.org/changeset/161591) Remove the WebKit layer of the Blackberry port
     - [153928](http://trac.webkit.org/changeset/153928) Bootstrap canvas profiler
     - [152911](http://trac.webkit.org/changeset/152911) OSX: ePub: Unable to select text in vertical Japanese book
-- WebKit 537.51 (iOS 7.x.x)
-    - [152529](http://trac.webkit.org/changeset/152529) Workaround for x86 optimizer bug in MSVC 2012.
-    - [152207](http://trac.webkit.org/changeset/152207) REGRESSION(151586): multipart/x-mixed-replace images are broken
-    - [151858](http://trac.webkit.org/changeset/151858) GraphicsContext3DNEON.h cannot be found on Windows and does not need to be found.
-    - [150840](http://trac.webkit.org/changeset/150840) Disable some feature flags.
-        + Disabled flags:
-            * ENABLE_CSS_COMPOSITING
-            * ENABLE_CSS_EXCLUSIONS
-            * ENABLE_CSS_SHADERS
-            * ENABLE_IFRAME_SEAMLESS
-            * ENABLE_CSS_TRANSFORMS_ANIMATIONS_UNPREFIXED
-            * ENABLE_SHARED_WORKERS
+- iOS 7
     - [148782](http://trac.webkit.org/changeset/148782) WWDC session videos don’t play at developer.apple.com
     - [148757](http://trac.webkit.org/changeset/148757) Remove the OpenVG backend
     - [148439](http://trac.webkit.org/changeset/148439) Schedule rendering at regular interval (60fps)
     - [147470](http://trac.webkit.org/changeset/147470) [Skia] Enable GPU-accelerated Skia path for FEComposite filter.
-    - [144043](http://trac.webkit.org/changeset/144043) Implement JIT on Windows 64 bits
 
+### Blink
+- iOS 9
+    - [172883](http://trac.webkit.org/changeset/172883) Remove LevelDB.
+- iOS 8
+- iOS 7
+    - [167760](http://trac.webkit.org/changeset/167760) [Blink][Chromiun] Remove screenColorProfile(). Only chromium used screenColorProfile() since [r120789](http://trac.webkit.org/changeset/120789).
+    - [149270](http://trac.webkit.org/changeset/149270) [Blink][Chromium] Remove Chromium code from Tools/BuildSlaveSupport
+    - [147893](http://trac.webkit.org/changeset/147893) [Blink][Android] Remove the android code from WebCore
+    - [146724](http://trac.webkit.org/changeset/146724) [Blink][Chromium] Implement Web Speech Synthesis for Chromium
+    - [146639](http://trac.webkit.org/changeset/146639) [Blink][Chromium] Remove Android platform expectations from Chromium TestExpectations.
+    - [143735](http://trac.webkit.org/changeset/143735) [Blink][Android] Add support for emulating legacy Android WebView 'setInitialScale' method
 

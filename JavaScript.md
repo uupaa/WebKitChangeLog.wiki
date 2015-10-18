@@ -1,41 +1,3 @@
-### WebAssembly
-- iOS 10
-    - [189846](http://trac.webkit.org/changeset/189846) Implement imported global variables in WebAssembly
-    - [189844](http://trac.webkit.org/changeset/189844) Fix asm.js errors in WebAssembly tests
-    - [189822](http://trac.webkit.org/changeset/189822) Implement calls to JavaScript functions in WebAssembly
-        - `loadWebAssembly`
-        - https://github.com/WebAssembly/polyfill-prototype-1/blob/master/jslib/load-wasm.js#L6
-    - [189744](http://trac.webkit.org/changeset/189744) Implement the arithmetic instructions for floats in WebAssembly
-    - [189645](http://trac.webkit.org/changeset/189645) Implement the relational instructions for floats in WebAssembly
-    - [189624](http://trac.webkit.org/changeset/189624) Add initial support for floats in WebAsssembly
-    - [189599](http://trac.webkit.org/changeset/189599) Implement switch statements in WebAssembly
-    - [189584](http://trac.webkit.org/changeset/189584) Implement global variables in WebAssembly
-    - [189582](http://trac.webkit.org/changeset/189582) Convert arguments to WebAssembly functions to the declared types
-    - [189563](http://trac.webkit.org/changeset/189563) Implement internal calls in WebAssembly
-    - [189549](http://trac.webkit.org/changeset/189549) Implement the relational instructions for doubles in WebAssembly
-    - [189532](http://trac.webkit.org/changeset/189532) Refactor the test for the arithmetic instructions in WebAssembly
-    - [189514](http://trac.webkit.org/changeset/189514) Implement control flow statements in WebAssembly
-    - [189499](http://trac.webkit.org/changeset/189499) Implement all the arithmetic and logical instructions in WebAssembly
-    - [189494](http://trac.webkit.org/changeset/189494) Add initial support for doubles in WebAssembly
-    - [189458](http://trac.webkit.org/changeset/189458) Implement the relational instructions in WebAssembly
-    - [189396](http://trac.webkit.org/changeset/189396) Implement the signed division instruction in WebAssembly
-    - [189382](http://trac.webkit.org/changeset/189382) Implement the GetLocal and SetLocal instructions in WebAssembly
-    - [189303](http://trac.webkit.org/changeset/189303) Implement some arithmetic instructions in WebAssembly
-    - [189284](http://trac.webkit.org/changeset/189284) Initial implementation of WebAssembly function compiler
-    - [189079](http://trac.webkit.org/changeset/189079) Create WebAssembly functions
-    - [188808](http://trac.webkit.org/changeset/188808) Parse control flow statements in WebAssembly
-    - [188778](http://trac.webkit.org/changeset/188778) Implement WebAssembly function parser
-    - [188099](http://trac.webkit.org/changeset/188099) Parse the entire WebAssembly modules
-    - [187550](http://trac.webkit.org/changeset/187550) Implement WebAssembly module parser
-    - [187531](http://trac.webkit.org/changeset/187531) Implement WebAssembly module parser
-    - [187254](http://trac.webkit.org/changeset/187254) Implement WebAssembly modules
-
-### INTL
-- iOS 10
-    - [189811](http://trac.webkit.org/changeset/189811) Implement supportedLocalesOf on Intl Constructors
-- iOS 9
-    - [187575](http://trac.webkit.org/changeset/187575) Implement basic types for ECMAScript Internationalization API
-
 ### ES7
 - iOS 10
 - iOS 9
@@ -43,6 +5,20 @@
 
 ### ES6
 - iOS 10
+    - [191235](http://trac.webkit.org/changeset/191235) [ES6] Implement `String.prototype.normalize`
+    - [191110](http://trac.webkit.org/changeset/191110) [ES6] Class expression should have lexical environment that has itself as an imutable binding
+    - [191086](http://trac.webkit.org/changeset/191086) [ES6] Class method should not declare any variables to upper scope.
+    - [191059](http://trac.webkit.org/changeset/191059) [ES6] Fix TypedArray constructors.
+    - [191030](http://trac.webkit.org/changeset/191030) [ES6] Class expression should have lexical environment that has itself as an imutable binding
+    - [190916](http://trac.webkit.org/changeset/190916) [ES6] Introduce Symbol type for property type inference
+    - [190847](http://trac.webkit.org/changeset/190847) [ES6] classes: When a class extends B, super() invokes B.prototype.constructor() instead of B()
+    - [190429](http://trac.webkit.org/changeset/190429) [ES6] Add TypedArray.prototype functionality.
+    - [190367](http://trac.webkit.org/changeset/190367) [ES6] Add TypedArray.prototype functionality.
+    - [190272](http://trac.webkit.org/changeset/190272) [ES6] Implement ES6 Module loader hook stubs in WebCore
+    - [189999](http://trac.webkit.org/changeset/189999) [ES6] Tail call fast path should efficiently reuse the frame's stack space
+    - [189941](http://trac.webkit.org/changeset/189941) [ES6] Add more fine-grained APIs and additional hooks to control module loader from WebCore
+        - `<script type="module>`
+    - [189884](http://trac.webkit.org/changeset/189884) [ES6] Implement tail calls in the LLInt and Baseline JIT
     - [189774](http://trac.webkit.org/changeset/189774) [ES6] Implement tail calls in the LLInt and Baseline JIT
     - [189747](http://trac.webkit.org/changeset/189747) [ES6] Cache the resolution result in JSModuleRecord
     - [189504](http://trac.webkit.org/changeset/189504) [ES6] Implement computed accessors
@@ -193,8 +169,10 @@
 - iOS 7
     - [149159](http://trac.webkit.org/changeset/149159) Add support for Math.imul
 
-### JavaScript
+### ES5
 - iOS 10
+    - [190280](http://trac.webkit.org/changeset/190280) Object.getOwnPropertyNames() does not return named properties
+    - [190076](http://trac.webkit.org/changeset/190076) JSC should infer property types
 - iOS 9
     - [188333](http://trac.webkit.org/changeset/188333) `XHR.setRequestHeader` should remove trailing and leading whitespaces from the header value
     - [188329](http://trac.webkit.org/changeset/188329) Implementation JavaScript watchdog using WTF::WorkQueue.
@@ -266,4 +244,111 @@
     - [145628](http://trac.webkit.org/changeset/145628) [Array#sort] `Array.prototype.sort` should at least try to be PTIME even when the array is in some bizarre mode
     - [144647](http://trac.webkit.org/changeset/144647) `getComputedStyle` not implemented for `-webkit-columns` shorthand
     - [144485](http://trac.webkit.org/changeset/144485) `getComputedStyle` not implemented for `-webkit-column-rule` shorthand
+
+### Timer
+- iOS 9
+    - [183985](http://trac.webkit.org/changeset/183985) [JS] Throttle `requestAnimationFrame` in subframes that are outside the viewport
+    - [176297](http://trac.webkit.org/changeset/176297) [JS] Add a setting to toggle DOMTimer throttling support
+- iOS 8
+    - [169299](http://trac.webkit.org/changeset/169299) [JS] [iOS][WK2] REGRESSION (iOS WebKit2): requestAnimationFrame fires more than once between layer tree commits
+- iOS 7
+    - [150015](http://trac.webkit.org/changeset/150015) [JS] `requestAnimationFrame` performance issues
+
+### Promises
+- iOS 9
+    - [173681](http://trac.webkit.org/changeset/173681) Drop Promise.cast.
+- iOS 8
+    - [164722](http://trac.webkit.org/changeset/164722) ENABLE_PROMISES is improperly specified as ENABLE_PROMISE in Features.pm
+    - [164396](http://trac.webkit.org/changeset/164396) Convert Promise.prototype.catch to be a built-in
+    - [161365](http://trac.webkit.org/changeset/161365) Implement Promise.all()
+    - [161330](http://trac.webkit.org/changeset/161330) Implement Promise.race()
+    - [161241](http://trac.webkit.org/changeset/161241) Update Promises to the → https://github.com/domenic/promises-unwrapping spec
+    - [158317](http://trac.webkit.org/changeset/158317) Add a way to fulfill promises from DOM code
+    - [154847](http://trac.webkit.org/changeset/154847) Add ENABLE guards for Promises
+    - [154670](http://trac.webkit.org/changeset/154670) Revert "Add support for Promises"
+    - [154629](http://trac.webkit.org/changeset/154629) Add support for Promises
+
+### WebAssembly
+- iOS 10
+    - [190690](http://trac.webkit.org/changeset/190690) Add an LLVM IR generator for WebAssembly
+    - [190130](http://trac.webkit.org/changeset/190130) Implement min and max instructions in WebAssembly
+    - [190125](http://trac.webkit.org/changeset/190125) Implement the conditional instruction in WebAssembly
+    - [190105](http://trac.webkit.org/changeset/190105) Implement the comma instruction in WebAssembly
+    - [190080](http://trac.webkit.org/changeset/190080) Implement call statements and call expressions of type void in WebAssembly
+    - [190062](http://trac.webkit.org/changeset/190062) Implement Store expressions in WebAssembly
+    - [190043](http://trac.webkit.org/changeset/190043) Implement SetLocal and SetGlobal expressions in WebAssembly
+    - [190002](http://trac.webkit.org/changeset/190002) Implement the arithmetic instructions for doubles in WebAssembly
+    - [189993](http://trac.webkit.org/changeset/189993) Implement linear memory instructions in WebAssembly
+        ```js
+        function asmModule(global, imports, buffer) {
+            "use asm";
+            var u8a = new Uint8Array(buffer);
+
+            return {};
+        }
+        var imports = {};
+        var buffer = new ArrayBuffer(16);
+        var module = loadWebAssembly("a.wasm", imports, buffer);
+        ```
+
+    - [189984](http://trac.webkit.org/changeset/189984) Implement type conversion instructions in WebAssembly
+    - [189946](http://trac.webkit.org/changeset/189946) Convert return values from JavaScript functions to the expected types in WebAssembly
+
+        ```js
+        function asmModule(global, imports, buffer) {
+            "use asm";
+            var fn1 = imports.fn1;
+            function returnFn1() {
+                return fn1() | 0;
+            }
+            return {
+                returnFn1: returnFn1,
+            };
+        }
+        var imports = {
+            fn1: () => 1,
+        };
+        var module = loadWebAssembly("a.wasm", imports);
+        module.returnFn1(); // -> 1
+        ```
+
+    - [189918](http://trac.webkit.org/changeset/189918) Calling a float function on x86 in WebAssembly incorrectly returns a double
+    - [189917](http://trac.webkit.org/changeset/189917) Save and restore callee save registers in WebAssembly
+    - [189892](http://trac.webkit.org/changeset/189892) Implement indirect calls in WebAssembly
+    - [189846](http://trac.webkit.org/changeset/189846) Implement imported global variables in WebAssembly
+    - [189844](http://trac.webkit.org/changeset/189844) Fix asm.js errors in WebAssembly tests
+    - [189822](http://trac.webkit.org/changeset/189822) Implement calls to JavaScript functions in WebAssembly
+        - `loadWebAssembly`
+        - https://github.com/WebAssembly/polyfill-prototype-1/blob/master/jslib/load-wasm.js#L6
+    - [189744](http://trac.webkit.org/changeset/189744) Implement the arithmetic instructions for floats in WebAssembly
+    - [189645](http://trac.webkit.org/changeset/189645) Implement the relational instructions for floats in WebAssembly
+    - [189624](http://trac.webkit.org/changeset/189624) Add initial support for floats in WebAsssembly
+    - [189599](http://trac.webkit.org/changeset/189599) Implement switch statements in WebAssembly
+    - [189584](http://trac.webkit.org/changeset/189584) Implement global variables in WebAssembly
+    - [189582](http://trac.webkit.org/changeset/189582) Convert arguments to WebAssembly functions to the declared types
+    - [189563](http://trac.webkit.org/changeset/189563) Implement internal calls in WebAssembly
+    - [189549](http://trac.webkit.org/changeset/189549) Implement the relational instructions for doubles in WebAssembly
+    - [189532](http://trac.webkit.org/changeset/189532) Refactor the test for the arithmetic instructions in WebAssembly
+    - [189514](http://trac.webkit.org/changeset/189514) Implement control flow statements in WebAssembly
+    - [189499](http://trac.webkit.org/changeset/189499) Implement all the arithmetic and logical instructions in WebAssembly
+    - [189494](http://trac.webkit.org/changeset/189494) Add initial support for doubles in WebAssembly
+    - [189458](http://trac.webkit.org/changeset/189458) Implement the relational instructions in WebAssembly
+    - [189396](http://trac.webkit.org/changeset/189396) Implement the signed division instruction in WebAssembly
+    - [189382](http://trac.webkit.org/changeset/189382) Implement the GetLocal and SetLocal instructions in WebAssembly
+    - [189303](http://trac.webkit.org/changeset/189303) Implement some arithmetic instructions in WebAssembly
+    - [189284](http://trac.webkit.org/changeset/189284) Initial implementation of WebAssembly function compiler
+    - [189079](http://trac.webkit.org/changeset/189079) Create WebAssembly functions
+    - [188808](http://trac.webkit.org/changeset/188808) Parse control flow statements in WebAssembly
+    - [188778](http://trac.webkit.org/changeset/188778) Implement WebAssembly function parser
+    - [188099](http://trac.webkit.org/changeset/188099) Parse the entire WebAssembly modules
+    - [187550](http://trac.webkit.org/changeset/187550) Implement WebAssembly module parser
+    - [187531](http://trac.webkit.org/changeset/187531) Implement WebAssembly module parser
+    - [187254](http://trac.webkit.org/changeset/187254) Implement WebAssembly modules
+
+### INTL
+- iOS 10
+    - [189811](http://trac.webkit.org/changeset/189811) Implement supportedLocalesOf on Intl Constructors
+- iOS 9
+    - [187575](http://trac.webkit.org/changeset/187575) Implement basic types for ECMAScript Internationalization API
+
 

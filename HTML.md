@@ -1,8 +1,11 @@
 ### HTML
-- latest (iOS 10.x.x)
+- iOS 10
+    - [190840](http://trac.webkit.org/changeset/190840) Rewrite HTMLDetailsElement using HTMLSlotElement
+    - [189950](http://trac.webkit.org/changeset/189950) Add HTMLSlotElement, Element.slot, and NonDocumentTypeChildNode.assignedSlot
+        - `document.createElement("slot")`
     - [189618](http://trac.webkit.org/changeset/189618) Element.tagName should be upper-case for HTML elements in HTML documents
     - [189537](http://trac.webkit.org/changeset/189537) HTMLTableElement.tHead / tFoot / caption should be nullable
-- latest (iOS 9.x.x)
+- iOS 9
     - [183777](http://trac.webkit.org/changeset/183777) `display:none` iframes cause repeated compositing flushing
     - [181114](http://trac.webkit.org/changeset/181114) `<attachment>` should support indication of download progress.
     - [180785](http://trac.webkit.org/changeset/180785) Adding support for serializing `HTMLAttachment` elements.
@@ -16,7 +19,7 @@
     - [172796](http://trac.webkit.org/changeset/172796) Ignore usemap attributes without '#' in img element
     - [172600](http://trac.webkit.org/changeset/172600) srcset with w descriptor doesn't behave as expected when sizes is not supported.
     - [172317](http://trac.webkit.org/changeset/172317) HTML `<sub>` and `<sup>` elements do not work in some 64-bit builds
-- WebKit 600.1.4 (iOS 8.x.x)
+- iOS 8
     - [170576](http://trac.webkit.org/changeset/170576) Add support for HTMLImageElement's sizes attribute. `<img sizes=...>`
     - [169660](http://trac.webkit.org/changeset/169660) [iOS] Support pasting HTML
     - [169637](http://trac.webkit.org/changeset/169637) Align srcset parser with recent spec changes
@@ -44,7 +47,8 @@
     - [156381](http://trac.webkit.org/changeset/156381) Remove `<content>`
     - [154308](http://trac.webkit.org/changeset/154308) `input[type=range]`: Fix a crash by changing input type in 'input' event handler
     - [153647](http://trac.webkit.org/changeset/153647) `<input type="search">` doesn't correctly handle the "size" attribute
-- WebKit 537.51 (iOS 7.x.x)
+- iOS 7
     - [150102](http://trac.webkit.org/changeset/150102) REGRESSION(r147548): Broken comboboxes
     - [149151](http://trac.webkit.org/changeset/149151) Ignore invalid regular expressions for `input[pattern]`.
     - [145772](http://trac.webkit.org/changeset/145772) `<template>` EOF should unwind the stack of template insertion modes iteratively
+

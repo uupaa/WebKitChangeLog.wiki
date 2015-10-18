@@ -1,12 +1,31 @@
 ### CSS
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
-- latest (iOS 10.x.x)
+- iOS 10
+    - [191252](http://trac.webkit.org/changeset/191252) Implement the CSS4 `revert` keyword.
+    - [191178](http://trac.webkit.org/changeset/191178) Implement the `all` CSS property.
+    - [191151](http://trac.webkit.org/changeset/191151) Add support for the CSS `unset` keyword.
+    - [191128](http://trac.webkit.org/changeset/191128) Implement CSS Variables.
+    - [190893](http://trac.webkit.org/changeset/190893) display: table-cell; bug when resizing window
+    - [190680](http://trac.webkit.org/changeset/190680) Implement `:host` pseudo class
+    - [190564](http://trac.webkit.org/changeset/190564) Unprefix `-webkit-font-feature-settings`
+    - [190209](http://trac.webkit.org/changeset/190209) Add support for CSS Custom Properties (in preparation for implementing CSS Variables).
+
+        ```html
+        <style>
+        :root { --one: 10px; --another: 20px; }
+        </style>
+        <script>
+        getComputedStyle(document.documentElement).getPropertyValue("--one");
+        </script>
+        ```
+
+    - [190192](http://trac.webkit.org/changeset/190192) [Cocoa][Font Features] Implement `font-variant-*`
     - [189567](http://trac.webkit.org/changeset/189567) min-width/height should default to auto for flexbox items.
     - [188647](http://trac.webkit.org/changeset/188647) Support CSS filters without webkit prefix
     - [188530](http://trac.webkit.org/changeset/188530) `will-change` should sometimes trigger compositing
     - [188512](http://trac.webkit.org/changeset/188512) Implement parsing for CSS `will-change`
-- latest (iOS 9.x.x)
+- iOS 9
     - [188202](http://trac.webkit.org/changeset/188202) Remove -webkit-color-correction CSS property
     - [186911](http://trac.webkit.org/changeset/186911) Fix disappearing position:fixed elements in fixed layout mode
     - [185846](http://trac.webkit.org/changeset/185846) Element with blur backdrop-filter shows edge duplication and dark edges
@@ -52,7 +71,7 @@
     - [173572](http://trac.webkit.org/changeset/173572) Unprefix the flexbox CSS properties.
     - [173295](http://trac.webkit.org/changeset/173295) border-radius should not force layer backing store.
     - [173294](http://trac.webkit.org/changeset/173294) CSS filter on a compositing layer should not cause unncessary backing store allocation.
-- WebKit 600.1.4 (iOS 8.x.x)
+- iOS 8
     - [172524](http://trac.webkit.org/changeset/172524) [Text] Add rendering support for the none value of text-justify property.
     - [172220](http://trac.webkit.org/changeset/172220) Compile scrollbar pseudoclass css selectors.
     - [171886](http://trac.webkit.org/changeset/171886) [Font Loading] Rename document.fontloader to document.fonts
@@ -121,7 +140,7 @@
     - [154133](http://trac.webkit.org/changeset/154133) [Filter] `-webkit-filter()` Implement CSS Image filter() function
     - [154081](http://trac.webkit.org/changeset/154081) [Exclusions] Minimal support for using an image to define a shape
     - [153624](http://trac.webkit.org/changeset/153624) [HIDPI] Implement img element's srcset attribute
-- WebKit 537.51 (iOS 7.x.x)
+- iOS 7
     - [152653](http://trac.webkit.org/changeset/152653) [SVG] Text with `text-overflow:ellipsis` and an SVG font do not render correctly
     - [152185](http://trac.webkit.org/changeset/152185) `-webkit-line-break: after-white-space` sometimes truncates DOM on copy and paste
     - [151622](http://trac.webkit.org/changeset/151622) `-webkit-backface-visibility` on a parent element stops `background-position` from updating
@@ -159,4 +178,161 @@
     - [143419](http://trac.webkit.org/changeset/143419) 'round' not implemented in `border-image-repeat`
     - [142904](http://trac.webkit.org/changeset/142904) Support the `ch` unit from css3-values
     - [142739](http://trac.webkit.org/changeset/142739) Implement css-conditional's CSS.supports(), `@supports`
+
+### CSS JIT
+- iOS 9
+- iOS 8
+    - [172619](http://trac.webkit.org/changeset/172619) compile the :empty pseudo class
+    - [172408](http://trac.webkit.org/changeset/172408) support :scope
+    - [171588](http://trac.webkit.org/changeset/171588) Implement Pseudo Element.
+    - [170061](http://trac.webkit.org/changeset/170061) Enable css jit for armv7 on iOS.
+    - [170001](http://trac.webkit.org/changeset/170001) add support for the :lang() pseudo class
+    - [169958](http://trac.webkit.org/changeset/169958) Enable css jit for armv7 on iOS.
+    - [169571](http://trac.webkit.org/changeset/169571) Corrected arm64 assertion in css jit.
+    - [169569](http://trac.webkit.org/changeset/169569) add support for the "any" pseudo class
+    - [169525](http://trac.webkit.org/changeset/169525) add support for the "not" pseudo class
+    - [169506](http://trac.webkit.org/changeset/169506) move two utility functions out of the properties-matcher section
+    - [169480](http://trac.webkit.org/changeset/169480) Enable css jit by default on arm64.
+    - [169479](http://trac.webkit.org/changeset/169479) Prepare css jit for arm64 and other architectures.
+    - [169298](http://trac.webkit.org/changeset/169298) Apply backtracking optimization to adjacent backtracking
+    - [169297](http://trac.webkit.org/changeset/169297) Make CSS JIT run on ARM64.
+    - [168606](http://trac.webkit.org/changeset/168606) reduce cost of computing backtracking height
+    - [168236](http://trac.webkit.org/changeset/168236) optimize direct / indirect adjacent's traversal backtracking
+    - [167920](http://trac.webkit.org/changeset/167920) backtracking with current / parent element for child
+    - [167557](http://trac.webkit.org/changeset/167557) Make the CSS JIT compile for ARM64
+    - [167218](http://trac.webkit.org/changeset/167218) compile the `:nth-child()` pseudo class
+    - [166862](http://trac.webkit.org/changeset/166862) add support for `:last-child` and `:only-child`
+    - [166537](http://trac.webkit.org/changeset/166537) compile the `:first-child` pseudo class
+
+### CSS Shapes
+- iOS 9
+    - [178045](http://trac.webkit.org/changeset/178045) Content does not wrap with overflow: hidden and reference box different from margin-box
+    - [178015](http://trac.webkit.org/changeset/178015) [CSS Masking] Large corner radius with inset() clip-path are not properly constrained
+- iOS 8
+    - [169606](http://trac.webkit.org/changeset/169606) Image lifetime is not properly handled for gradient shapes
+    - [169604](http://trac.webkit.org/changeset/169604) Fix off by one in creating a RasterShape
+    - [167518](http://trac.webkit.org/changeset/167518) Add parsing support for gradients
+    - [167132](http://trac.webkit.org/changeset/167132) inset args and radial args should serialize to the simplest form
+    - [166790](http://trac.webkit.org/changeset/166790) Simplify Polygon implementation
+    - [161980](http://trac.webkit.org/changeset/161980) Shape images are now `<image>` types, not just URIs
+    - [158044](http://trac.webkit.org/changeset/158044) CORS-enabled fetch for shape image values
+    - [154152](http://trac.webkit.org/changeset/154152) Add support for `-webkit-shape-outside:` image values
+- iOS 7
+    - [152122](http://trac.webkit.org/changeset/152122) New positioning model: basic support for rectangle shape-outside
+    - [151517](http://trac.webkit.org/changeset/151517) rectangle and inset-rectangle do not properly handle rx and ry
+    - [150904](http://trac.webkit.org/changeset/150904) Support parsing inset-rectangle shapes
+
+### CSS Shaders
+- iOS 7
+    - [151784](http://trac.webkit.org/changeset/151784) Add WebCore files for CSS Shaders to CMakeLists.txt
+    - [151513](http://trac.webkit.org/changeset/151513) Animations and transitions should use validated custom programs
+    - [149153](http://trac.webkit.org/changeset/149153) Remove the meshType from the CustomFilterOperation
+    - [148581](http://trac.webkit.org/changeset/148581) Add a test with a vertex, fragment shader pair that compiles but don't link
+
+### CSS Regions
+- iOS 8
+    - [169639](http://trac.webkit.org/changeset/169639) Region box incorrectly overlaps floating box
+    - [168288](http://trac.webkit.org/changeset/168288) Elements with overflow:auto are not painted inside regions when following a float
+    - [167215](http://trac.webkit.org/changeset/167215) Hit testing doesn't work in video
+    - [159337](http://trac.webkit.org/changeset/159337) Implement visual overflow for first & last regions
+- iOS 7
+    - [151777](http://trac.webkit.org/changeset/151777) Add new regionOversetChange event
+    - [151647](http://trac.webkit.org/changeset/151647) `::before` and `::after` pseudo-elements are not displayed for regions
+    - [151570](http://trac.webkit.org/changeset/151570) [CSS Shapes] Respect bottom positioned shapes and content adjustment inside shapes
+    - [151555](http://trac.webkit.org/changeset/151555) `-webkit-background-clip: text` does not clip the background in regions
+    - [151554](http://trac.webkit.org/changeset/151554) Regions auto-height and absolute positioning bug
+    - [151309](http://trac.webkit.org/changeset/151309) `getBoundingClientRect` wrong for inline content nodes
+    - [150881](http://trac.webkit.org/changeset/150881) Content that has overflow: scroll cannot be scrolled by dragging the scroll thumbs with the mouse
+    - [150868](http://trac.webkit.org/changeset/150868) Mouse over an element does not trigger :hover state for parent when the element is flowed in a region
+    - [150383](http://trac.webkit.org/changeset/150383) Fix offsetLeft / offsetTop for elements inside named flow
+    - [150375](http://trac.webkit.org/changeset/150375) [CSS Exclusions] `shape-inside` on regions should respect positioned shapes and overflow
+    - [149168](http://trac.webkit.org/changeset/149168) Hit testing is broken for absolutely positioned regions that have overflow: hidden
+
+### CSS Blending
+- iOS 9
+    - [181191](http://trac.webkit.org/changeset/181191) Support `plus-lighter` in mix-blend mode. `<img style="mix-blend-mode: plus-lighter" src="resources/ducky.png">`
+    - [178710](http://trac.webkit.org/changeset/178710) Support `plus-darker` in mix-blend mode. (aka `Addition`)
+        - http://trac.webkit.org/browser/trunk/Source/WebCore/platform/graphics/cg/GraphicsContextCG.cpp?rev=178710#L1537
+        - http://trac.webkit.org/browser/trunk/LayoutTests/css3/blending/blend-mode-simple-composited.html?rev=178710
+        - http://trac.webkit.org/browser/trunk/LayoutTests/platform/mac/css3/blending/blend-mode-simple-expected.png?rev=178710
+        - http://trac.webkit.org/browser/trunk/LayoutTests/css3/blending/resources/ducky.png?rev=178710
+- iOS 8
+    - [168314](http://trac.webkit.org/changeset/168314) Webkit-blend-mode fails for accelerated parent with overflow:hidden
+    - [168167](http://trac.webkit.org/changeset/168167) Remove support for non-separable blend modes from background-blend-mode
+    - [167796](http://trac.webkit.org/changeset/167796) Incomplete body painting when using blend modes.
+    - [167448](http://trac.webkit.org/changeset/167448) Remove the -webkit- prefix for `mix-blend-mode` and isolation CSS properties
+    - [164795](http://trac.webkit.org/changeset/164795) Parse and implement the `-webkit-isolation` CSS property.
+    - [164480](http://trac.webkit.org/changeset/164480) Refactor `-webkit-blend-mode` to `-webkit-mix-blend-mode`
+    - [163955](http://trac.webkit.org/changeset/163955) Implement the software path of `-webkit-blend-mode` with Core Graphics.
+    - [163633](http://trac.webkit.org/changeset/163633) Unprefix the `-webkit-background-blend-mode` property
+    - [161965](http://trac.webkit.org/changeset/161965) Background layer with `-webkit-cross-fade` doesn't blend when having `-webkit-background-blending` applied.
+    - [153702](http://trac.webkit.org/changeset/153702) Specifying background-image and `background-color` with opaque image doesn't trigger blending. The fix consists of adding a check whether blend mode is set in hasOpaqueImage.
+- iOS 7
+    - [151566](http://trac.webkit.org/changeset/151566) [SVG] Enable CSS Background blending for layers with SVGs.
+    - [151547](http://trac.webkit.org/changeset/151547) Gradients don't blend with any of the layers behind.
+
+### CSS Selector
+- iOS 9
+    - [181900](http://trac.webkit.org/changeset/181900) enable case-insensitive attribute matching by default
+    - [179819](http://trac.webkit.org/changeset/179819) Add parsing support for CSS Selector L4's case-insensitive attribute
+    - [176241](http://trac.webkit.org/changeset/176241) Add parsing for :role()
+    - [175889](http://trac.webkit.org/changeset/175889) Add multiple pseudo elements support to :matches
+    - [175848](http://trac.webkit.org/changeset/175848) Add parsing support for the extended :nth-last-child(An+B of selector-list) defined
+    - [175301](http://trac.webkit.org/changeset/175301) Add the pseudo class :any-link
+    - [173698](http://trac.webkit.org/changeset/173698) Add parsing for :nth-child(An+B of selector).
+    - [173328](http://trac.webkit.org/changeset/173328) Update the current matching of :read-only and :read-write to the latest spec.
+    - [172833](http://trac.webkit.org/changeset/172833) REGRESSION: CSS not() selector does not work when it appears after or within @supports.
+    - [172826](http://trac.webkit.org/changeset/172826) Implement the :placeholder-shown pseudo-class from Selectors Level 4.
+- iOS 8
+    - [172023](http://trac.webkit.org/changeset/172023) Add a flag for the CSS Selectors level 4 implementation
+
+### CSS Animation
+- iOS 9
+    - [185097](http://trac.webkit.org/changeset/185097) CSS animations in filling-forwards state shouldn't force compositing.
+    - [184908](http://trac.webkit.org/changeset/184908) Backdrop filters don't animate
+    - [181655](http://trac.webkit.org/changeset/181655) Implement Scroll Container Animation Triggers
+    - [181572](http://trac.webkit.org/changeset/181572) Parsing and Style Resolution of Container-based Animation Triggers. `-webkit-animation-trigger`
+
+### CSS Multicolumn
+- iOS 8
+    - [168380](http://trac.webkit.org/changeset/168380) Begin Removal of Old Multi-Column Code.
+    - [168046](http://trac.webkit.org/changeset/168046) Enable new multi-column mode
+    - [168024](http://trac.webkit.org/changeset/168024) Region offset not factored in when mapping to local coords
+    - [167965](http://trac.webkit.org/changeset/167965) Implement support for compositing
+    - [167910](http://trac.webkit.org/changeset/167910) event.offsetX/offsetY don't work correctly
+    - [167808](http://trac.webkit.org/changeset/167808) Add support for offsetLeft and offsetTop.
+    - [167335](http://trac.webkit.org/changeset/167335) Add support for `column-span:all`
+    - [164649](http://trac.webkit.org/changeset/164649) `-webkit-column-break-inside:avoid` doesn't work
+
+### CSS Grid Layout
+- iOS 10
+    - [190721](http://trac.webkit.org/changeset/190721) [CSS Grid Layout] Percentages of indefinite sizes to be resolved as auto
+    - [190665](http://trac.webkit.org/changeset/190665) [CSS Grid Layout] Modify grid item height doesn't work
+    - [190663](http://trac.webkit.org/changeset/190663) [CSS Grid Layout] Implement grid gutters
+    - [190633](http://trac.webkit.org/changeset/190633) [CSS Grid Layout] Don't need to reset auto-margins during grid items layout
+    - [190484](http://trac.webkit.org/changeset/190484) [CSS Grid Layout] Support for Content Alignment in grid layout
+- iOS 9
+    - [185874](http://trac.webkit.org/changeset/185874) Performance optimization: avoid computing overflow alignment if not needed
+    - [183399](http://trac.webkit.org/changeset/183399) Support for the `justify-self` and `justify-items` in grid layout
+    - [182613](http://trac.webkit.org/changeset/182613) Implement `justify-self` and `justify-item` css properties.
+- iOS 8
+    - [171010](http://trac.webkit.org/changeset/171010) Implement justify-self css property
+    - [170996](http://trac.webkit.org/changeset/170996) Update grid-auto-flow to the new syntax
+    - [170474](http://trac.webkit.org/changeset/170474) Properly support for z-index on grid items
+    - [169349](http://trac.webkit.org/changeset/169349) Implementation of the "grid" shorthand.
+    - [168108](http://trac.webkit.org/changeset/168108) Clamping the number of repetitions in repeat()
+    - [167993](http://trac.webkit.org/changeset/167993) Enable runtime feature by default
+    - [167799](http://trac.webkit.org/changeset/167799) Implementation of the grid-template shorthand.
+    - [163888](http://trac.webkit.org/changeset/163888) [calc] Support calc() breadth size type
+    - [163547](http://trac.webkit.org/changeset/163547) getComputedStyle() is wrong for `grid-definition-{columns|rows}`
+    - [159808](http://trac.webkit.org/changeset/159808) Support `grid-definition-{rows|columns}` repeat() syntax
+    - [158744](http://trac.webkit.org/changeset/158744) Add support for named grid areas
+    - [157393](http://trac.webkit.org/changeset/157393) Implement support for `<flex>`
+- iOS 7
+    - [152479](http://trac.webkit.org/changeset/152479) Rename `grid-{rows|columns}` to `grid-definition-{rows|columns}`
+    - [146274](http://trac.webkit.org/changeset/146274) Add parsing for `grid-auto-{row|column}`
+
+### CSS Custom filter
+- iOS 7
+    - [148802](http://trac.webkit.org/changeset/148802) [CSS Custom filter] Parse color value for custom() function parameters
 

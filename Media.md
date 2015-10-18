@@ -1,44 +1,7 @@
-### MesiaSession
-- latest (iOS 9.x.x)
-    - [187006](http://trac.webkit.org/changeset/187006) Media Session: Add support for `Content` interruption types
-        - https://mediasession.spec.whatwg.org/#content-attribute-value
-    - [186123](http://trac.webkit.org/changeset/186123) Media Session: implement algorithm for updating a media element's session (6.1)
-    - [186064](http://trac.webkit.org/changeset/186064) Add support for 'Default' media session types
-    - [185389](http://trac.webkit.org/changeset/185389) Implement MediaSessionManager to keep track of all MediaSessions.
-    - [185179](http://trac.webkit.org/changeset/185179) Add basic Media Session support to HTMLMediaElement.
-        - HTMLMediaElement#kind
-        - HTMLMediaElement#session
+## Media
 
-### MediaSourceExtensions
-- latest (iOS 9.x.x)
-    - [187377](http://trac.webkit.org/changeset/187377) [MSE] Incorrect sample timestamps when using "sequence" mode
-    - [177225](http://trac.webkit.org/changeset/177225) [MSE] Add support for SourceBuffer.mode
-
-### FullScreen
-- latest (iOS 9.x.x)
-    - [185446](http://trac.webkit.org/changeset/185446) [iOS] Update presentation mode JS API to using 'picture-in-picture'
-        - rename `optimized` to `picture-in-picture`
-        - `video.webkitSupportsPresentationMode`
-        - `video.webkitSetPresentationMode`
-        - `video.webkitPresentationMode`
-        - `enum VideoPresentationMode { "fullscreen", "picture-in-picture", "inline" }; `
-    - [181120](http://trac.webkit.org/changeset/181120) Implement new fullscreen media controls on Mac.
-    - [177622](http://trac.webkit.org/changeset/177622) [iOS] add optimized fullscreen API
-    - [176714](http://trac.webkit.org/changeset/176714) [Media] Audio content shouldn't have fullscreen buttons, even if in a video element
-    - [176283](http://trac.webkit.org/changeset/176283) [iOS] allow host application to opt-out of alternate fullscreen
-    - [171973](http://trac.webkit.org/changeset/171973) Support both window and view based video fullscreen.
-- WebKit 600.1.4 (iOS 8.x.x)
-    - [168169](http://trac.webkit.org/changeset/168169) [Video] Pause playback on exit fullscreen when inline playback not allowed.
-    - [167153](http://trac.webkit.org/changeset/167153) [Video][iOS][WK2] Videos should animate into and out of fullscreen.
-    - [167044](http://trac.webkit.org/changeset/167044) [Video] Enable fullscreen captions selection
-    - [166939](http://trac.webkit.org/changeset/166939) [Video][iOS] Consecutive videos in full screen display only black
-    - [166268](http://trac.webkit.org/changeset/166268) [iOS] Enable caption support in full screen.
-- WebKit 537.51 (iOS 7.x.x)
-    - [151512](http://trac.webkit.org/changeset/151512) [Video] Allow for toggling fullscreen on `<video>` elements
-    - [151003](http://trac.webkit.org/changeset/151003) [Video] WebKit's Enter Full Screen for `<video>` elements isn't working
-
-### Media/Video/Audio
-- latest (iOS 9.x.x)
+### Audio/Video
+- iOS 9
     - [186074](http://trac.webkit.org/changeset/186074) [iOS] Pausing a media element should discard buffered data immediately if under memory pressure.
     - [186054](http://trac.webkit.org/changeset/186054) Drop buffered data in paused media elements on memory pressure.
     - [185402](http://trac.webkit.org/changeset/185402) 3D-transformed video does not display on platforms without accelerated video rendering
@@ -50,7 +13,7 @@
     - [175794](http://trac.webkit.org/changeset/175794) Implement round-rect clipping on video elements
     - [175777](http://trac.webkit.org/changeset/175777) [iOS] video is sometimes allowed to play from the background
     - [172828](http://trac.webkit.org/changeset/172828) WebkitWebProcess crashing navigating away from ogg video element.
-- WebKit 600.1.4 (iOS 8.x.x)
+- iOS 8
     - [172657](http://trac.webkit.org/changeset/172657) Implement a maximum buffer size for SourceBuffer.
     - [171081](http://trac.webkit.org/changeset/171081) [iOS] Some videos play as inline audio-only content.
     - [170815](http://trac.webkit.org/changeset/170815) [iOS] Prevent page zoom if it started in the video element
@@ -87,7 +50,7 @@
     - [154944](http://trac.webkit.org/changeset/154944) [Audio] Volume slider value should be 0 when audio is muted
     - [154921](http://trac.webkit.org/changeset/154921) [Video] with object-fit: cover can spill outside the box
     - [153431](http://trac.webkit.org/changeset/153431) REGRESSION(148300) GIFs not reanimated after resumeActiveDOMObjectAndAnimations
-- WebKit 537.51 (iOS 7.x.x)
+- iOS 7
     - [151684](http://trac.webkit.org/changeset/151684) [Video] element delays document load event for ~ 3 seconds
     - [150971](http://trac.webkit.org/changeset/150971) HTMLMediaElement will not unthrottle page when playback stops for nreasons other than user-initiated pause.
     - [150651](http://trac.webkit.org/changeset/150651) [Video][Mac] Set the default audio buffer size to a large value for &lt;video&gt; elements.
@@ -96,4 +59,104 @@
     - [149232](http://trac.webkit.org/changeset/149232) [Video] playback has corruption on the edges of the video
     - [149111](http://trac.webkit.org/changeset/149111) [Audio] Add audio/speex MIME type as supported
     - [148099](http://trac.webkit.org/changeset/148099) [Video][Audio] Update all float attributes in HTMLMediaElement to double
+
+### MediaStream
+- iOS 10
+    - [190262](http://trac.webkit.org/changeset/190262) [MediaStream] Clean up user media request internal API
+    - [190115](http://trac.webkit.org/changeset/190115) [MediaStream][Mac] implement WebAudioSourceProvider
+    - [189982](http://trac.webkit.org/changeset/189982) [MediaStream] Finish implementing MediaDevices.enumerateDevices
+
+        ```IDL
+        interface MediaDevices {
+            [RaisesException] Promise getUserMedia(Dictionary options);
+            [RaisesException] Promise enumerateDevices();
+        }
+        ```
+
+        ```js
+        var captureDevices = null;
+        var captureDevice = null;
+
+        navigator.mediaDevices.enumerateDevices().then(devices => {
+            captureDevices = devices;
+            devices.forEach(device => {
+                captureDevice = device;
+                console.dir(device); // { kind, deviceId, label, groupId }
+                // kind is "videoinput" or "audiooutput" or "audioinput"
+            });
+        });
+        navigator.mediaDevices.getUserMedia({ audio: true, video: true }).then(mediaStream => {
+            var video = document.querySelector("video");
+            video.src = window.URL.createObjectURL(mediaStream);
+        }).catch(error => console.error(error.message));
+        ```
+
+    - [189686](http://trac.webkit.org/changeset/189686) Add general writable streams tests
+- iOS 9
+    - [186769](http://trac.webkit.org/changeset/186769) Change MediaPlayer Media Stream method signatures to use references
+
+### MesiaSession
+- iOS 9
+    - [187006](http://trac.webkit.org/changeset/187006) Media Session: Add support for `Content` interruption types
+        - https://mediasession.spec.whatwg.org/#content-attribute-value
+    - [186123](http://trac.webkit.org/changeset/186123) Media Session: implement algorithm for updating a media element's session (6.1)
+    - [186064](http://trac.webkit.org/changeset/186064) Add support for 'Default' media session types
+    - [185389](http://trac.webkit.org/changeset/185389) Implement MediaSessionManager to keep track of all MediaSessions.
+    - [185179](http://trac.webkit.org/changeset/185179) Add basic Media Session support to HTMLMediaElement.
+        - HTMLMediaElement#kind
+        - HTMLMediaElement#session
+
+### MediaSourceExtensions
+- iOS 9
+    - [187377](http://trac.webkit.org/changeset/187377) [MSE] Incorrect sample timestamps when using "sequence" mode
+    - [177225](http://trac.webkit.org/changeset/177225) [MSE] Add support for SourceBuffer.mode
+
+### WebAudio
+- iOS 9
+    - [184641](http://trac.webkit.org/changeset/184641) AudioContext suspend/resume/close should resolve promises immediately when state is already suspended/active/closed
+    - [183424](http://trac.webkit.org/changeset/183424) AudioContext does not remove user-gesture restriction during resume()
+    - [182141](http://trac.webkit.org/changeset/182141) [iOS] When Web Audio is interrupted by a phone call, it cannot be restarted.
+    - [180934](http://trac.webkit.org/changeset/180934) Make AudioContext suspendable when it is not rendering
+    - [179843](http://trac.webkit.org/changeset/179843) [Mac] Disable the currentTime estimation code in HTMLMediaElement for Yosemite+
+    - [179838](http://trac.webkit.org/changeset/179838) AudioBufferSourceNodes should accurately play backwards if given a negative playbackRate.
+    - [179618](http://trac.webkit.org/changeset/179618) AudioBufferSourceNodes should accurately play backwards if given a negative playbackRate.
+    - [176403](http://trac.webkit.org/changeset/176403) Add a way to mute an AudioContext.
+    - [176311](http://trac.webkit.org/changeset/176311) start/stop method for AudioBufferSourceNodes and OscillatorNodes can take no args
+    - [172816](http://trac.webkit.org/changeset/172816) WebAudio FFT analysis uses incorrect scaling.
+    - [172657](http://trac.webkit.org/changeset/172657) [MSE] Implement a maximum buffer size for SourceBuffer
+- iOS 8
+    - [167309](http://trac.webkit.org/changeset/167309) ScriptProcessorNode is garbage collected while still active if unreachable (breaks multiple webaudio test)
+    - [167131](http://trac.webkit.org/changeset/167131) "playbackTime" parameter is not present in AudioProcessingEvent Interface as per W3C spec
+    - [159931](http://trac.webkit.org/changeset/159931) Fix a crash in the webaudio source provider when the audio track is going away.
+    - [155112](http://trac.webkit.org/changeset/155112) Precision updates in WebAudio.
+    - [152846](http://trac.webkit.org/changeset/152846) Only the first call to 'stop' method of AudioBufferSourceNode must be entertained.
+    - [152702](http://trac.webkit.org/changeset/152702) Add support for WaveShaperNode.oversample
+- iOS 7
+    - [152489](http://trac.webkit.org/changeset/152489) Update Exception handling in WebAudio.
+    - [151914](http://trac.webkit.org/changeset/151914) WaveTable name has changed to PeriodicWave
+    - [151606](http://trac.webkit.org/changeset/151606) REGRESSION (r150651): Web Audio doesn't work at all (silence or squawks) on Mountain Lion
+    - [151558](http://trac.webkit.org/changeset/151558) Avoid unwanted thread hops in ScriptProcessorNode when 'onaudioprocess' listener is not set.
+    - [151302](http://trac.webkit.org/changeset/151302) Restrict WebAudio from playing when disallowed by page.
+    - [151301](http://trac.webkit.org/changeset/151301) [iOS] Upstream iOS WebAudio behavior restrictions.
+    - [151101](http://trac.webkit.org/changeset/151101) 'onended' event is not received in AudioBufferSourceNode and OscillatorNode.
+    - [150905](http://trac.webkit.org/changeset/150905) Support the 'onended' EventListener property for AudioBufferSourceNode and OscillatorNode.
+    - [150810](http://trac.webkit.org/changeset/150810) Made AudioNode an EventTarget
+    - [150663](http://trac.webkit.org/changeset/150663) Remove custom code for webkitAudioContext global constructor getter
+    - [149175](http://trac.webkit.org/changeset/149175) Remove reduplicative addInput() in AnalyserNode.
+    - [148566](http://trac.webkit.org/changeset/148566) Repeated use of decodeAudioData() causes leak
+    - [148170](http://trac.webkit.org/changeset/148170) Replace ENABLE_LEGACY_WEB_AUDIO preprocessor statements in IDL files with Conditional attribute
+    - [147491](http://trac.webkit.org/changeset/147491) Add support for using ARM FFT in WebAudio
+    - [144720](http://trac.webkit.org/changeset/144720) Add audio hardware support for multi-channel by implementing AudioDestinationNode.maxChannelCount
+    - [144402](http://trac.webkit.org/changeset/144402) Implement the memory report on IPP FFTFrame on Web Audio
+    - [144235](http://trac.webkit.org/changeset/144235) Implement channel up-mixing and down-mixing rules
+
+### WebRTC
+- iOS 10
+    - [190713](http://trac.webkit.org/changeset/190713) WebRTC: Add event names needed by updated RTCPeerConnection
+    - [188493](http://trac.webkit.org/changeset/188493) Implementing enumerateDevices
+- iOS 9
+    - [186081](http://trac.webkit.org/changeset/186081) Update the MediaStream API
+    - [185873](http://trac.webkit.org/changeset/185873) MediaDevices.getUserMedia should migrate from callbacks to DOMPromise
+    - [185820](http://trac.webkit.org/changeset/185820) Navigator.webkitGetUserMedia() requires three arguments
+    - [182275](http://trac.webkit.org/changeset/182275) Add support for Promise-based MediaDevices.getUserMedia()
 
