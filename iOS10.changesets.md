@@ -26,7 +26,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
 - Media
     - navigator.mediaDevices.enumerateDevices() が実装されました
 - IndexedDB
-    - iOS 9 までの実装は Legacy IDB と呼称される事になりました。仕切り直しです
+    - iOS 9 までの実装は Legacy IDB と呼ばれる事になりました。新しい方式で再実装が進んでいます
 - WebAssembly
     - WebAssembly の実装が活発に行われています
 
