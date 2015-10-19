@@ -22,7 +22,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
         - `TypedArray.prototype functionality` が実装されました。TypedArray で forEach などが利用可能になりました
 
 - Canvas
-    - CanvasRenderingContext2D::commit が NOPで実装されました。これはCanvasProxyに関係するAPIの最初の実装です
+    - CanvasRenderingContext2D::commit が NOPで実装されました。ここから CanvasProxy 関連の実装が行われるかもしれません
 - Media
     - navigator.mediaDevices.enumerateDevices() が実装されました
 - IndexedDB
