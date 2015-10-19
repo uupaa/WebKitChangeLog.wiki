@@ -4,6 +4,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
 - HTML/DOM
     - HTMLSlotElement が追加されました
     - Shdow DOM の実装が再開されました
+
         ```js
         var shadowHost = document.querySelector("tagName");
         shadowHost.attachShadow({ mode: "open" });
