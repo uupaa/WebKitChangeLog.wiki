@@ -3,7 +3,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
 
 - HTML/DOM
     - HTMLSlotElement が追加されました
-    - Shdow DOM の再実装が開始されました
+    - Shadow DOM の再実装が開始されました
 
         ```js
         var shadowHost = document.querySelector("tagName");
