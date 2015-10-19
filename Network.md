@@ -1,6 +1,6 @@
 ### HTTP
 - iOS 10
-    - [191167](http://trac.webkit.org/changeset/191167) 
+    - [191167](http://trac.webkit.org/changeset/191167) [Content Extensions] Content blocking rules are not consulted for pings
 - iOS 9
     - [182145](http://trac.webkit.org/changeset/182145) [WK2] [NetworkCache] Add support for `Cache-Control: max-stale` request header
 
