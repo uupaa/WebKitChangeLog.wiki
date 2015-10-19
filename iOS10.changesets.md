@@ -8,7 +8,6 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
         var shadowHost = document.querySelector("tagName");
         shadowHost.attachShadow({ mode: "open" });
         ```
-
 - CSS
     - ShadowRoot 関連の `:host` pseudo class が実装されました
     - CSS Variables が再実装されました
@@ -17,7 +16,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - `revert` が実装されました
 
 - JavaScript
-    - ES6 Modules の実装が活発に行われてます
+    - ES6 Modules の追加実装が活発に行われています。iOS 9 のリリースに間に合わなかった実装もだいたい出揃ってきました(Proxy, TailCall, Modulesはこれからです)
         - `String.prototype.normalize` が実装されました
         - `TypedArray.prototype functionality` が実装されました。TypedArray で forEach などが利用可能になりました
 
