@@ -3,7 +3,7 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
 
 - HTML/DOM
     - HTMLSlotElement が追加されました
-    - Shdow DOM の実装が再開されました
+    - Shdow DOM の再実装が開始されました
 
         ```js
         var shadowHost = document.querySelector("tagName");
@@ -27,8 +27,6 @@ WebKit の Changeset から読み取れる情報を元に構成されており�
     - navigator.mediaDevices.enumerateDevices() が実装されました
 - IndexedDB
     - iOS 9 までの実装は Legacy IDB と呼称される事になりました。仕切り直しです
-- ShadowDOM
-    - 再実装が始まりました
 - WebAssembly
     - WebAssembly の実装が活発に行われています
 
