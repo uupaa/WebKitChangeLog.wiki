@@ -45,8 +45,7 @@ iOS 9 に搭載される WebKit は b5 時点の 600.1.46 が搭載されまし�
                  ^       ^       ^       ^                    ^
                  b2      b3      b4      b5                   GM
          ^                                 ^                      ^
-        WWDC                              WebKit               iOS 9.0
-                                          branch               release
+        WWDC                              branch               iOS 9.0 release
 ```
 
 
@@ -61,7 +60,6 @@ iOS 8 に搭載された WebKit は b4 時点の 600.1.4 です。
     ^       ^           ^       ^       ^       ^           ^
     b1      b2          b3      b4      b5      b6          GM
      ^                                ^                           ^
-    WWDC                            WebKit                     iOS 8.0
-                                    branch                     release
+    WWDC                            branch                     iOS 8.0 release
 ```
 
