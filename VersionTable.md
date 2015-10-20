@@ -10,7 +10,7 @@
 | iOS 9 beta 4   | 2015-07-22 | 601.1.39  | [2015-06-30](http://trac.webkit.org/changeset/186171) |
 | iOS 9 beta 3   | 2015-07-09 | 601.1.37  |  |
 | iOS 9 beta 2   | 2015-06-23 | 601.1.?   |  |
-| iOS 8.4        | 2015-07-01 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
+| iOS 8.4        | 2015-07-01 | [600.1.4](https://trac.webkit.org/export/191341/branches/safari-600.1.4-branch/Source/WebCore/ChangeLog)   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.3        | 2015-04-08 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.2        | 2015-03-10 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
 | iOS 8.1        | 2014-10-20 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
