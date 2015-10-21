@@ -4,6 +4,7 @@
 
 | iOS Version    | iOS beta<br />Release date | WebKit<br />Version | WebKit<br />[Changeset](http://trac.webkit.org/search?q=Versioning) |
 |----------------|------------|-----------|-----------------------------------------|
+| iOs 9.1        | 2015-10-21 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
 | iOS 9.1 beta 5 | 2015-10-12 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
 | iOS 9 GM Seed  | 2015-09-09 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
 | iOS 9 beta 5   | 2015-08-06 | 601.1.46  | [2015-08-01](http://trac.webkit.org/changeset/187716) |
