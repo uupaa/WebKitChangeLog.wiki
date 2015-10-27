@@ -3,10 +3,10 @@
 以下のリンクも参照してください。
 
 - [Version table](./VersionTable)
-- [iOS 10](./iOS10.x.x.changesets)
-- [iOS 9](./iOS9.x.x.changesets)
-- [iOS 8](./iOS8.x.x.changesets)
-- [iOS 7](./iOS7.x.x.changesets)
+- [iOS 10](./iOS10.changesets)
+- [iOS 9](./iOS9.changesets)
+- [iOS 8](./iOS8.changesets)
+- [iOS 7](./iOS7.changesets)
 
 GitHub wiki を横断的に検索するには、[拡張機能](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc)のインストールがお勧めです。(in Chrome)
 
