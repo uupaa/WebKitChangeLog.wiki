@@ -4,6 +4,7 @@
 
 | iOS Version    | iOS beta<br />Release date | WebKit<br />Version | WebKit<br />[Changeset](http://trac.webkit.org/search?q=Versioning) |
 |----------------|------------|-----------|-----------------------------------------|
+| iOS 9.2 beta 4 | 2015-11-18 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
 | iOS 9.2 beta 3 | 2015-11-10 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
 | iOS 9.2 beta 1 | 2015-10-30 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
 | iOs 9.1        | 2015-10-21 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
@@ -65,5 +66,6 @@ iOS 8 に搭載された WebKit は b4 時点の 600.1.4 です。
      ^                                ^                           ^
     WWDC                            branch                     iOS 8.0 release
 ```
+
 
 
