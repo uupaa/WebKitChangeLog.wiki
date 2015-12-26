@@ -2,33 +2,37 @@
 
 以下の表は iOS Version, WebKit Version に該当するタグと Changeset の略歴です。
 
-| iOS Version    | iOS beta<br />Release date | WebKit<br />Version | WebKit<br />[Changeset](http://trac.webkit.org/search?q=Versioning) |
-|----------------|------------|-----------|-----------------------------------------|
-| iOS 9.2 beta 4 | 2015-11-18 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
-| iOS 9.2 beta 3 | 2015-11-10 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
-| iOS 9.2 beta 1 | 2015-10-30 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
-| iOs 9.1        | 2015-10-21 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
-| iOS 9.1 beta 5 | 2015-10-12 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
-| iOS 9 GM Seed  | 2015-09-09 | [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog) | |
-| iOS 9 beta 5   | 2015-08-06 | 601.1.46  | [2015-08-01](http://trac.webkit.org/changeset/187716) |
-| iOS 9 beta 4   | 2015-07-22 | 601.1.39  | [2015-06-30](http://trac.webkit.org/changeset/186171) |
-| iOS 9 beta 3   | 2015-07-09 | 601.1.37  |  |
-| iOS 9 beta 2   | 2015-06-23 | 601.1.?   |  |
-| iOS 8.4        | 2015-07-01 | [600.1.4](https://trac.webkit.org/export/191341/branches/safari-600.1.4-branch/Source/WebCore/ChangeLog)   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 8.3        | 2015-04-08 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 8.2        | 2015-03-10 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 8.1        | 2014-10-20 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 8.0        | 2014-09-17 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 8 GM Seed  | 2014-09-09 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 8 beta 6   | 2014-08-20 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 8 beta 5   | 2014-08-05 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 8 beta 4   | 2014-07-22 | 600.1.4   | [2014-08-01](http://trac.webkit.org/changeset/171922) |
-| iOS 8 beta 3   | 2014-07-07 | 538.43.0  | [2014-06-26](http://trac.webkit.org/changeset/170473) |
-| iOS 8 beta 2   | 2014-06-18 | 538.39.2  | [2014-06-09](http://trac.webkit.org/changeset/169722) |
-| iOS 8 beta 1   | 2014-06-04 | 538.34.9  | [2014-05-19](http://trac.webkit.org/changeset/169083) |
-| iOS 7.1.1      | 2014-04-23 | 537.51.2  | [2013-07-18](http://trac.webkit.org/changeset/152851) |
-| iOS 7 beta 6   | 2013-08-15 | 537.51.1  | [2013-07-15](http://trac.webkit.org/changeset/152697) |
-| iOS 6.1.3      | 2013-03-20 | 536.26.0  | [2012-07-01](http://trac.webkit.org/changeset/121654) |
+| iOS Version    | iOS beta<br />Release date | WebKit<br />Version |
+|----------------|----------------------------|---------------------|
+| iOS 9.2.1 beta | 2015-12-16                 | 601.1.46            |
+| iOS 9.2 beta 4 | 2015-11-18                 | 601.1.46            |
+| iOS 9.2 beta 3 | 2015-11-10                 | 601.1.46            |
+| iOS 9.2 beta 1 | 2015-10-30                 | 601.1.46            |
+| iOs 9.1        | 2015-10-21                 | 601.1.46            |
+| iOS 9.1 beta 5 | 2015-10-12                 | 601.1.46            |
+| iOS 9 GM Seed  | 2015-09-09                 | 601.1.46            |
+| iOS 9 beta 5   | 2015-08-06                 | 601.1.46            |
+| iOS 9 beta 4   | 2015-07-22                 | 601.1.39            |
+| iOS 9 beta 3   | 2015-07-09                 | 601.1.37            |
+| iOS 9 beta 2   | 2015-06-23                 | 601.1.?             |
+| iOS 8.4        | 2015-07-01                 | 600.1.4             |
+| iOS 8.3        | 2015-04-08                 | 600.1.4             |
+| iOS 8.2        | 2015-03-10                 | 600.1.4             |
+| iOS 8.1        | 2014-10-20                 | 600.1.4             |
+| iOS 8.0        | 2014-09-17                 | 600.1.4             |
+| iOS 8 GM Seed  | 2014-09-09                 | 600.1.4             |
+| iOS 8 beta 6   | 2014-08-20                 | 600.1.4             |
+| iOS 8 beta 5   | 2014-08-05                 | 600.1.4             |
+| iOS 8 beta 4   | 2014-07-22                 | 600.1.4             |
+| iOS 8 beta 3   | 2014-07-07                 | 538.43.0            |
+| iOS 8 beta 2   | 2014-06-18                 | 538.39.2            |
+| iOS 8 beta 1   | 2014-06-04                 | 538.34.9            |
+| iOS 7.1.1      | 2014-04-23                 | 537.51.2            |
+| iOS 7 beta 6   | 2013-08-15                 | 537.51.1            |
+| iOS 6.1.3      | 2013-03-20                 | 536.26.0            |
+
+- [601.1.46](https://trac.webkit.org/browser/branches/safari-601.1.46-branch/Source/WebCore/ChangeLog)
+- [600.1.4](https://trac.webkit.org/export/191341/branches/safari-600.1.4-branch/Source/WebCore/ChangeLog)
 
 
 Mobile Safari は iOS のメジャーバージョンアップ(iOS 6 → iOS 7)のタイミングで機能追加が行われます。
@@ -66,6 +70,7 @@ iOS 8 に搭載された WebKit は b4 時点の 600.1.4 です。
      ^                                ^                           ^
     WWDC                            branch                     iOS 8.0 release
 ```
+
 
 
 
