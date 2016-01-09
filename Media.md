@@ -1,6 +1,11 @@
 ## Media
 
 ### Audio/Video
+- iOS 10
+    - [193762](http://trac.webkit.org/changeset/193762) [iOS] Do not exit fullscreen mode during auto-PiP.
+    - [193340](http://trac.webkit.org/changeset/193340) [iOS] Fullscreen -> PiP should resume to Fullscreen, not inline
+    - [192966](http://trac.webkit.org/changeset/192966) Add a setting and restriction which will pause invisible autoplaying video
+    - [192027](http://trac.webkit.org/changeset/192027) [iOS] `<video>` elements without audio tracks should not interrupt music
 - iOS 9
     - [186074](http://trac.webkit.org/changeset/186074) [iOS] Pausing a media element should discard buffered data immediately if under memory pressure.
     - [186054](http://trac.webkit.org/changeset/186054) Drop buffered data in paused media elements on memory pressure.
@@ -62,9 +67,16 @@
 
 ### MediaStream
 - iOS 10
+    - [194000](http://trac.webkit.org/changeset/194000) [MediaStream] Add a setting to allow the mock media capture devices to be enabled and disabled
+    - [193764](http://trac.webkit.org/changeset/193764) [MediaStream] Rename `UserMediaClient` and `UserMediaController` methods
+    - [193389](http://trac.webkit.org/changeset/193389) [MediaStream] Update `MediaStreamTrack.getCapabilities`
+    - [192954](http://trac.webkit.org/changeset/192954) [MediaStream] Implement `MediaStreamTrack.getSettings()`
+    - [192602](http://trac.webkit.org/changeset/192602) [MediaStream] Implement `MediaDevices.getSupportedConstraints`
+    - [192174](http://trac.webkit.org/changeset/192174) [MediaStream] Add mock audio and video sources
+    - [191721](http://trac.webkit.org/changeset/191721) [MediaStream] Play MediaStream through media element and rendered to canvas
     - [190262](http://trac.webkit.org/changeset/190262) [MediaStream] Clean up user media request internal API
-    - [190115](http://trac.webkit.org/changeset/190115) [MediaStream][Mac] implement WebAudioSourceProvider
-    - [189982](http://trac.webkit.org/changeset/189982) [MediaStream] Finish implementing MediaDevices.enumerateDevices
+    - [190115](http://trac.webkit.org/changeset/190115) [MediaStream][Mac] implement `WebAudioSourceProvider`
+    - [189982](http://trac.webkit.org/changeset/189982) [MediaStream] Finish implementing `MediaDevices.enumerateDevices`
 
         ```IDL
         interface MediaDevices {
@@ -152,6 +164,8 @@
 
 ### WebRTC
 - iOS 10
+    - [192575](http://trac.webkit.org/changeset/192575) WebRTC: Initial testing of updated RTCPeerConnection API
+    - [192470](http://trac.webkit.org/changeset/192470) WebRTC: Expose RTCPeerConnectionInternals functions to JS builtins.
     - [190713](http://trac.webkit.org/changeset/190713) WebRTC: Add event names needed by updated RTCPeerConnection
     - [188493](http://trac.webkit.org/changeset/188493) Implementing enumerateDevices
 - iOS 9

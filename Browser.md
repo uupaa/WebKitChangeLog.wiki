@@ -65,6 +65,7 @@
 
 ### Misc
 - iOS 10
+    - [191644](http://trac.webkit.org/changeset/191644) Implement viewport-width-based `fast-click` heuristic
     - [190434](http://trac.webkit.org/changeset/190434) [iOS] AirPlay should not stop when the screen locks
     - [190237](http://trac.webkit.org/changeset/190237) Add WebKitSystemInterface for iOS 9.0
     - [189659](http://trac.webkit.org/changeset/189659) [iOS] Allow UDP networking

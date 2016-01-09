@@ -2,6 +2,11 @@
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
 - iOS 10
+    - [192023](http://trac.webkit.org/changeset/192023) Accept 8 and 4 value hex colors (#RRGGBBAA)
+    - [191590](http://trac.webkit.org/changeset/191590) Implement `round` and `space` values for border-image.
+        - `border-image-repeat: round`
+        - `border-image-repeat: space`
+    - [191452](http://trac.webkit.org/changeset/191452) Implement `touch-action: manipulation`; for iOS
     - [191252](http://trac.webkit.org/changeset/191252) Implement the CSS4 `revert` keyword.
     - [191178](http://trac.webkit.org/changeset/191178) Implement the `all` CSS property.
     - [191151](http://trac.webkit.org/changeset/191151) Add support for the CSS `unset` keyword.

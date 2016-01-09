@@ -1,5 +1,7 @@
 ### Render
 - iOS 10
+    - [193885](http://trac.webkit.org/changeset/193885) [iOS] Suspend and resume device motion and device orientation updates when page is hidden and visible, respectively
+    - [192023](http://trac.webkit.org/changeset/192023) Accept 8 and 4 value hex colors (#RRGGBBAA)
     - [190605](http://trac.webkit.org/changeset/190605) data: URLs should not be preloaded
 - iOS 9
     - [186155](http://trac.webkit.org/changeset/186155) [iOS] Missing tiles inside position:fixed on scrolling
@@ -36,6 +38,10 @@
 
 ### SVG
 - iOS 10
+    - [192788](http://trac.webkit.org/changeset/192788) Browser does not fall back to SVG attribute value when CSS style value is invalid or not supported
+    - [192023](http://trac.webkit.org/changeset/192023) Accept 8 and 4 value hex colors (#RRGGBBAA)
+    - [191494](http://trac.webkit.org/changeset/191494) [SVG] Support for SVG beginEvent event and onbegin attribute
+    - [191392](http://trac.webkit.org/changeset/191392) [SVG] Support for the SVG onend attribute
     - [190890](http://trac.webkit.org/changeset/190890) [SVG] Handle endEvent for svg animations
     - [190816](http://trac.webkit.org/changeset/190816) Dynamic background color changes do not update until a layout is forced
 - iOS 9
@@ -121,6 +127,7 @@
 
 ### WebGL
 - iOS 10
+    - [192607](http://trac.webkit.org/changeset/192607) WebGL slow video to texture. Support a direct GPU-to-GPU copy of video textures.
     - [190446](http://trac.webkit.org/changeset/190446) Expose `WEBGL_debug_renderer_info`
     - [189216](http://trac.webkit.org/changeset/189216) [Cairo][WebGL] Upload the accelerated canvas as a texture by copying via GPU directly
 - iOS 9
@@ -186,6 +193,8 @@
     - [144535](http://trac.webkit.org/changeset/144535) Support for texImage2D of type HALF_FLOAT_OES with ArrayBufferView.
 
 ### Image
+- iOS 10
+    - [194503](http://trac.webkit.org/changeset/194503) APNG decoder: only decode the frames up to haltAtFrame
 - iOS 9
     - [181553](http://trac.webkit.org/changeset/181553) Add APNG support
 - iOS 8
@@ -198,6 +207,7 @@
 ### Canvas
 
 - iOS 10
+    - [192023](http://trac.webkit.org/changeset/192023) Accept 8 and 4 value hex colors (#RRGGBBAA)
     - [191064](http://trac.webkit.org/changeset/191064) Implement CanvasRenderingContext2D::commit
     - [190912](http://trac.webkit.org/changeset/190912) Add basic canvas tests
         - [190913](http://trac.webkit.org/changeset/190913) Add canvas path tests

@@ -1,5 +1,10 @@
 ## HTML5 API
 
+### WebAnimations
+- iOS10
+    - [192093](http://trac.webkit.org/changeset/192093) Add runtime and compile time flags for enabling Web Animations API and model.
+        - `add ENABLE_WEB_ANIMATIONS flag`
+
 ### Web Crypto
 - iOS 9
 - iOS 8
@@ -147,7 +152,14 @@
                 3373	    return YES;
                 3374	}
                 ```
+
 ### DeviceOrientation
 - iOS 9
     - [177198](http://trac.webkit.org/changeset/177198) [iOS] Normalize iOS DeviceOrientation beta/gamma per spec.
+
+
+### Fetch API
+- iOS 10
+    - [194140](http://trac.webkit.org/changeset/194140) [Fetch API] Add fetch API compile time flag. `ENABLE_FETCH_API`
+
 

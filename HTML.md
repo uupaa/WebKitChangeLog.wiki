@@ -1,5 +1,10 @@
 ### HTML
 - iOS 10
+    - [192953](http://trac.webkit.org/changeset/192953) Implement the `<picture>` element.
+    - [191981](http://trac.webkit.org/changeset/191981) Implement support for the `autocomplete` attribute
+        - `HTMLInputElement#autocomplete`
+        - `HTMLSelectElement#autocomplete`
+        - `HTMLTextAreaElement#autocomplete`
     - [190840](http://trac.webkit.org/changeset/190840) Rewrite HTMLDetailsElement using HTMLSlotElement
     - [189950](http://trac.webkit.org/changeset/189950) Add HTMLSlotElement, Element.slot, and NonDocumentTypeChildNode.assignedSlot
         - `document.createElement("slot")`

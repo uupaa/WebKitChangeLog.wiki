@@ -6,6 +6,21 @@
 
 ### Stream
 - iOS 10
+    - [194033](http://trac.webkit.org/changeset/194033) [Streams API] Expose ReadableStream and relatives to Worker
+    - [192879](http://trac.webkit.org/changeset/192879) [Streams API] pull function of tee should call readFromReadableStreamReader directly
+    - [192877](http://trac.webkit.org/changeset/192877) [Streams API] teeReadableStream should not directly use stream.getReader()
+    - [192765](http://trac.webkit.org/changeset/192765) [Streams API] Implement pipeTo method in readable Stream
+    - [192621](http://trac.webkit.org/changeset/192621) [Streams API] Implement IsReadableStreamDisturbed according to spec
+    - [192466](http://trac.webkit.org/changeset/192466) [Streams API] Update the implementation up to spec of Nov 11 2015
+    - [192160](http://trac.webkit.org/changeset/192160) [Streams API] Activate assertions
+    - [191669](http://trac.webkit.org/changeset/191669) [Streams API] Add write method to writable stream
+    - [191622](http://trac.webkit.org/changeset/191622) [Streams API] Add close method to writable stream
+    - [191584](http://trac.webkit.org/changeset/191584) [Streams API] Implement abort method on writable streams
+    - [191446](http://trac.webkit.org/changeset/191446) [Streams API] Add writable stream attributes
+    - [191383](http://trac.webkit.org/changeset/191383) [Streams API] Construct a writable stream
+    - [191335](http://trac.webkit.org/changeset/191335) [Streams API] Rework some readable stream internals that can be common to writable streams
+    - [191285](http://trac.webkit.org/changeset/191285) [Streams API] Implement ReadableStream tee
+    - [191283](http://trac.webkit.org/changeset/191283) [Streams API] Add skeleton for initial WritableStream support
     - [190608](http://trac.webkit.org/changeset/190608) [Streams API] Migrate streams API to JS Builtins
     - [190401](http://trac.webkit.org/changeset/190401) [Streams API] Add support for private WebCore JS builtins functions
     - [190394](http://trac.webkit.org/changeset/190394) [Streams API] Create ByteLengthQueuingStrategy object as per spec

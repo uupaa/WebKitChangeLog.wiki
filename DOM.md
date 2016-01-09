@@ -45,6 +45,7 @@
 
 ### DOM Event
 - iOS 10
+    - [191299](http://trac.webkit.org/changeset/191299) Add magnify and rotate gesture event support for Mac. `ENABLE_MAC_GESTURE_EVENTS`
     - [191113](http://trac.webkit.org/changeset/191113) [iOS] DOM click event may not be dispatched when page has `:active` style and `<input type="search">`
     - [189386](http://trac.webkit.org/changeset/189386) dispatchEvent() should throw an InvalidStateError if the event's initialized flag is not set
     - [189282](http://trac.webkit.org/changeset/189282) document.createEvent("eventname") should do a case-insensitive match on the event name

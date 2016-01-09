@@ -5,6 +5,13 @@
 
 ### ES6
 - iOS 10
+    - [194643](http://trac.webkit.org/changeset/194643) [ES6] Boolean, Number, Map, RegExp, and Set should be subclassable
+    - [194612](http://trac.webkit.org/changeset/194612) [ES6] Arrays should be subclassable.
+    - [193974](http://trac.webkit.org/changeset/193974) [ES6] Add support for Symbol.hasInstance
+    - [192914](http://trac.webkit.org/changeset/192914) [ES6] Implement LLInt/Baseline Support for ES6 Generators and enable this feature
+    - [192671](http://trac.webkit.org/changeset/192671) [ES6] Add support for rest parameters
+    - [191875](http://trac.webkit.org/changeset/191875) [ES6] Support Generator Syntax. add `ENABLE_ES6_GENERATORS` flag.
+    - [191815](http://trac.webkit.org/changeset/191815) [ES6] Add support for `Symbol.toStringTag`
     - [191235](http://trac.webkit.org/changeset/191235) [ES6] Implement `String.prototype.normalize`
     - [191110](http://trac.webkit.org/changeset/191110) [ES6] Class expression should have lexical environment that has itself as an imutable binding
     - [191086](http://trac.webkit.org/changeset/191086) [ES6] Class method should not declare any variables to upper scope.
@@ -171,6 +178,7 @@
 
 ### ES5
 - iOS 10
+    - [192855](http://trac.webkit.org/changeset/192855) Use a better RNG for Math.random()
     - [190280](http://trac.webkit.org/changeset/190280) Object.getOwnPropertyNames() does not return named properties
     - [190076](http://trac.webkit.org/changeset/190076) JSC should infer property types
 - iOS 9
@@ -347,8 +355,16 @@
 
 ### INTL
 - iOS 10
-    - [189811](http://trac.webkit.org/changeset/189811) Implement supportedLocalesOf on Intl Constructors
+    - [194395](http://trac.webkit.org/changeset/194395) [INTL] Implement `DateTime Format Functions`
+    - [194387](http://trac.webkit.org/changeset/194387) [INTL] Implement `Intl.DateTimeFormat.prototype.resolvedOptions()`
+    - [194328](http://trac.webkit.org/changeset/194328) [INTL] Implement `String.prototype.localeCompare` in ECMA-402
+    - [194253](http://trac.webkit.org/changeset/194253) [INTL] Implement Collator Compare Functions
+    - [193679](http://trac.webkit.org/changeset/193679) [INTL] Implement `String.prototype.toLocaleUpperCase` in ECMA-402
+    - [193611](http://trac.webkit.org/changeset/193611) [INTL] Implement `String.prototype.toLocaleLowerCase` in ECMA-402
+    - [193493](http://trac.webkit.org/changeset/193493) [INTL] Implement `Number.prototype.toLocaleString` in ECMA-402
+    - [191406](http://trac.webkit.org/changeset/191406) [INTL] Implement `Intl.Collator.prototype.resolvedOptions()`
+    - [189811](http://trac.webkit.org/changeset/189811) [INTL] Implement `supportedLocalesOf` on Intl Constructors
 - iOS 9
-    - [187575](http://trac.webkit.org/changeset/187575) Implement basic types for ECMAScript Internationalization API
+    - [187575](http://trac.webkit.org/changeset/187575) [INTL] Implement basic types for ECMAScript Internationalization API
 
 

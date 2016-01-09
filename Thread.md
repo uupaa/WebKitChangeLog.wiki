@@ -1,4 +1,6 @@
 ### WebWorkers
+- iOS 10
+    - [192810](http://trac.webkit.org/changeset/192810) `location.origin` is undefined in a web worker
 - iOS 9
     - [178310](http://trac.webkit.org/changeset/178310) Remove support for SharedWorkers
 - iOS 8

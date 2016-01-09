@@ -13,6 +13,42 @@
 
 ### IndexedDB
 - iOS 10
+    - [192850](http://trac.webkit.org/changeset/192850) Modern IDB: ObjectStore cursors should not be able to iterate out of their range.
+    - [192847](http://trac.webkit.org/changeset/192847) Modern IDB: "prevunique" cursors should point at the lowest primary key that matches, not the highest.
+    - [192833](http://trac.webkit.org/changeset/192833) Modern IDB: Set the correct source on the IDBRequest for cursor updates
+    - [192825](http://trac.webkit.org/changeset/192825) Modern IDB: Correct handling of cursors finishing iteration.
+    - [192813](http://trac.webkit.org/changeset/192813) Modern IDB: After versionchange transactions abort, fire onerror on the original IDBOpenDBRequest.
+    - [192806](http://trac.webkit.org/changeset/192806) Modern IDB: Support updating cursor values when the object store uses inline keys.
+    - [192798](http://trac.webkit.org/changeset/192798) Modern IDB: Support keyPath injection into object store records.
+    - [192783](http://trac.webkit.org/changeset/192783) Modern IDB: Class-ify IDBGetResult making it impossible to get the data members wrong.
+    - [192720](http://trac.webkit.org/changeset/192720) Modern IDB: After versionchange transactions complete, fire onsuccess on the original IDBOpenDBRequest
+    - [192698](http://trac.webkit.org/changeset/192698) Modern IDB: In the VersionChangeEvent for delete database calls, oldVersion should be null instead of 0.
+    - [192687](http://trac.webkit.org/changeset/192687) Modern IDB: IDBFactory.deleteDatabase() support.
+    - [192686](http://trac.webkit.org/changeset/192686) Modern IDB: Get IDBRequest.readyState right.
+    - [192645](http://trac.webkit.org/changeset/192645) Modern IDB: IDBObjectStore.deleteIndex() support.
+    - [192618](http://trac.webkit.org/changeset/192618) Modern IDB: Populate indexes created in object stores that already have records.
+    - [192518](http://trac.webkit.org/changeset/192518) Modern IDB: Support IDBObjectStore.indexNames.
+    - [192396](http://trac.webkit.org/changeset/192396) Modern IDB: Pipe through cursor functions from client to server.
+    - [192294](http://trac.webkit.org/changeset/192294) Modern IDB: Make indexes actually index.
+    - [192123](http://trac.webkit.org/changeset/192123) Modern IDB: Make the result data for a "get" request be an IDBGetResult.
+    - [192068](http://trac.webkit.org/changeset/192068) Modern IDB: Implement IDBIndex get/getKey/count requests.
+    - [192014](http://trac.webkit.org/changeset/192014) Modern IDB: Fill out IDBIndex, create MemoryIndex in backing store.
+    - [191980](http://trac.webkit.org/changeset/191980) Modern IDB: Land empty IDBCursor/Index IDL implementations.
+    - [191928](http://trac.webkit.org/changeset/191928) Modern IDB: IBDObjectStore.delete() support.
+    - [191877](http://trac.webkit.org/changeset/191877) Modern IDB: IBDObjectStore.count() support.
+    - [191850](http://trac.webkit.org/changeset/191850) Legacy IDB: Date objects don't work as keys or values.
+    - [191832](http://trac.webkit.org/changeset/191832) Modern IDB: Support IDBObjectStore.get() for IDBKeyRanges.
+    - [191826](http://trac.webkit.org/changeset/191826) Modern IDB: IDBObjectStore.clear() support.
+    - [191795](http://trac.webkit.org/changeset/191795) Modern IDB: IDBObjectStore.add() support.
+    - [191776](http://trac.webkit.org/changeset/191776) Modern IDB: autoIncrement support.
+    - [191758](http://trac.webkit.org/changeset/191758) Modern IDB: deleteObjectStore support.
+    - [191722](http://trac.webkit.org/changeset/191722) Modern IDB: Support IDBDatabase.transaction() (and transaction scheduling in general).
+    - [191672](http://trac.webkit.org/changeset/191672) Modern IDB: Implement most readonly attributes of IDBObjectStore.
+    - [191645](http://trac.webkit.org/changeset/191645) Modern IDB: IDBTransaction.objectStore() support.
+    - [191635](http://trac.webkit.org/changeset/191635) Modern IDB: Support IDBObjectStore.put/get support.
+    - [191598](http://trac.webkit.org/changeset/191598) Modern IDB: Backing store objectStores (plumbing for b/150468).
+    - [191465](http://trac.webkit.org/changeset/191465) Modern IDB: Basic createObjectStore implementation.
+    - [191400](http://trac.webkit.org/changeset/191400) Modern IDB: Add basic transaction aborting.
     - [191198](http://trac.webkit.org/changeset/191198) Modern IDB: Handle `versionchange` events.
     - [191182](http://trac.webkit.org/changeset/191182) Modern IDB: Support `IDBDatabase.close()`.
     - [191156](http://trac.webkit.org/changeset/191156) Modern IDB: Support `IDBDatabase.close()`.
