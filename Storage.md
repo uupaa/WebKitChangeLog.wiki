@@ -53,13 +53,12 @@
     - [191182](http://trac.webkit.org/changeset/191182) Modern IDB: Support `IDBDatabase.close()`.
     - [191156](http://trac.webkit.org/changeset/191156) Modern IDB: Support `IDBDatabase.close()`.
     - [191114](http://trac.webkit.org/changeset/191114) Modern IDB: Add basic transaction committing.
-    - [190899](http://trac.webkit.org/changeset/190899) Modern IDB: Start version change transaction for connections to new database.
     - [190884](http://trac.webkit.org/changeset/190884) Modern IDB: Start version change transaction for connections to new database.
     - [190379](http://trac.webkit.org/changeset/190379) Add UniqueIDBDatabase object, IDBBackingStore objects, and a database operation thread.
     - [190291](http://trac.webkit.org/changeset/190291) Add an IDB Server that can roundtrip a request back to the client.
     - [189879](http://trac.webkit.org/changeset/189879) Have window.indexedDB.deleteDatabase return an IDBOpenDBRequest.
     - [189831](http://trac.webkit.org/changeset/189831) Add empty IDBFactory implementation for Modern IDB.
-    - [189746](http://trac.webkit.org/changeset/189746) Rename current concrete IDB implementation to "Legacy".
+    - [189746](http://trac.webkit.org/changeset/189746) Legacy IDB: Modern IDB: Rename current concrete IDB implementation to "Legacy".
 - iOS 9
     - [185604](http://trac.webkit.org/changeset/185604) array index keys are concatenated across cursor lifetime
     - [185599](http://trac.webkit.org/changeset/185599) Records table migration doesn't work with all versions of SQLite.

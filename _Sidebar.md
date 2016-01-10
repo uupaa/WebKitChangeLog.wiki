@@ -1,8 +1,8 @@
-last update: 2016-01-09
+last update: 2016-01-10
 
 [Home](./Home)
 
-<!-- http://trac.webkit.org/changeset/194821 (2016-01-09) まで調査済み -->
+<!-- http://trac.webkit.org/changeset/194826 (2016-01-10) まで調査済み -->
 
 - WebKit
     - [Version Table](VersionTable)
@@ -69,12 +69,12 @@ last update: 2016-01-09
     - [Force Touch](Hardware#forcetouch)
     - [DeviceOrientation](Hardware#deviceorientation)
 - [API](API)
-    - [WebAnimations](API#webanimations)
     - [Web Crypto](API#webcrypto)
     - [Web Replay](API#webreplay)
     - [Web Timing](API#webtiming)
     - [FullScreen](Media#fullScreen)
     - [Pointer Lock](API#pointerlock)
+    - [WebAnimations](API#webanimations)
     - [Web Notification](API#webnotification)
 - [Browser](Browser)
     - [UI](Browser#ui)

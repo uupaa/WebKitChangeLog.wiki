@@ -95,6 +95,7 @@
 ### Shadow DOM
 - iOS 10
     - [190256](http://trac.webkit.org/changeset/190256) Implement scoped styling for shadow DOM
+
         ```html
         <my-host></my-host>
         <script>
