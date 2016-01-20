@@ -127,6 +127,7 @@
 
 ### WebGL
 - iOS 10
+    - [194933](https://trac.webkit.org/changeset/194933) [iOS] Antialiasing doesn't work in WebGL
     - [192607](http://trac.webkit.org/changeset/192607) WebGL slow video to texture. Support a direct GPU-to-GPU copy of video textures.
     - [190446](http://trac.webkit.org/changeset/190446) Expose `WEBGL_debug_renderer_info`
     - [189216](http://trac.webkit.org/changeset/189216) [Cairo][WebGL] Upload the accelerated canvas as a texture by copying via GPU directly

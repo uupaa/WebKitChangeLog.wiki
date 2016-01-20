@@ -6,6 +6,8 @@
 
 ### Stream
 - iOS 10
+    - [195101](https://trac.webkit.org/changeset/195101) [Streams API] Expose ReadableStream and relatives to Worker
+    - [194960](https://trac.webkit.org/changeset/194960) [Streams API] Refactor builtin internals to prepare support for streams API in `worker`
     - [194033](http://trac.webkit.org/changeset/194033) [Streams API] Expose ReadableStream and relatives to Worker
     - [192879](http://trac.webkit.org/changeset/192879) [Streams API] pull function of tee should call readFromReadableStreamReader directly
     - [192877](http://trac.webkit.org/changeset/192877) [Streams API] teeReadableStream should not directly use stream.getReader()
@@ -77,6 +79,7 @@
 
 ### XMLHttpRequest
 - iOS 10
+    - [195010](https://trac.webkit.org/changeset/195010) XHR2 Fix problems with cross-origin redirects
     - [189445](http://trac.webkit.org/changeset/189445) XHR2 timeout property should allow late updates
 - iOS 9
     - [181480](http://trac.webkit.org/changeset/181480) XMLHttpRequests should not prevent a page from entering PageCache

@@ -5,6 +5,11 @@
 
 ### ES6
 - iOS 10
+    - [195178](https://trac.webkit.org/changeset/195178) [ES6] Arrow function syntax. Arrow function should support the destructuring parameters.
+    - [195070](https://trac.webkit.org/changeset/195070) [ES6] Support subclassing Function Object.
+    - [194998](https://trac.webkit.org/changeset/194998) [ES6] Support subclassing the String builtin object
+    - [194881](https://trac.webkit.org/changeset/194881) [ES6] keywords ("super", "delete", etc) should be valid method names
+    - [194838](https://trac.webkit.org/changeset/194838) [ES6] Iterating over a Set/Map is too slow
     - [194643](http://trac.webkit.org/changeset/194643) [ES6] Boolean, Number, Map, RegExp, and Set should be subclassable
     - [194612](http://trac.webkit.org/changeset/194612) [ES6] Arrays should be subclassable.
     - [193974](http://trac.webkit.org/changeset/193974) [ES6] Add support for Symbol.hasInstance
@@ -355,6 +360,7 @@
 
 ### INTL
 - iOS 10
+    - [195138](https://trac.webkit.org/changeset/195138) [INTL] Implement `Date.prototype.toLocaleString` in ECMA-402
     - [194395](http://trac.webkit.org/changeset/194395) [INTL] Implement `DateTime Format Functions`
     - [194387](http://trac.webkit.org/changeset/194387) [INTL] Implement `Intl.DateTimeFormat.prototype.resolvedOptions()`
     - [194328](http://trac.webkit.org/changeset/194328) [INTL] Implement `String.prototype.localeCompare` in ECMA-402

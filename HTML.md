@@ -1,5 +1,6 @@
 ### HTML
 - iOS 10
+    - [195064](https://trac.webkit.org/changeset/195064) Avoid downloading the wrong image for `<picture>` elements.
     - [192953](http://trac.webkit.org/changeset/192953) Implement the `<picture>` element.
     - [191981](http://trac.webkit.org/changeset/191981) Implement support for the `autocomplete` attribute
         - `HTMLInputElement#autocomplete`

@@ -1,5 +1,7 @@
 ### DOM
 - iOS 10
+    - [195263](https://trac.webkit.org/changeset/195263) `innerHTML` should always add a mutation record for removing all children
+    - [195160](https://trac.webkit.org/changeset/195160) Drop obsolete HTMLDocument.width / height attributes (document.width, document.height)
     - [189971](http://trac.webkit.org/changeset/189971) Drop support for Entity Node type
     - [189969](http://trac.webkit.org/changeset/189969) `classList.toggle(name, force)` treats undefined force argument as false
     - [189502](http://trac.webkit.org/changeset/189502) document.importNode(node, deep): deep's default value should be false
@@ -115,4 +117,9 @@
     - [149786](http://trac.webkit.org/changeset/149786) Disable SHADOW DOM feature in FeatureList.pm
     - [149596](http://trac.webkit.org/changeset/149596) Shadow DOM should be disabled at compile time
     - [142855](http://trac.webkit.org/changeset/142855) Implements a '::distributed()' pseudo element.
+
+### Custom Elements
+- iOS 10
+    - [195087](https://trac.webkit.org/changeset/195087) Add `document.defineCustomElement`
+    - [194921](https://trac.webkit.org/changeset/194921) Add a build flag for custom element
 
