@@ -91,6 +91,8 @@
     - [148695](http://trac.webkit.org/changeset/148695) Differentiate between creating local storage maps and session storage maps
 
 ### Application Cache
+- iOS 10
+    - [195729](http://trac.webkit.org/changeset/195729) Expose ApplicationCache on the global Window object
 - iOS 9
     - [173419](http://trac.webkit.org/changeset/173419) Application Cache Storage: failed to execute statement "DELETE FROM CacheGroups" error "no such table: CacheGroups".
 - iOS 8

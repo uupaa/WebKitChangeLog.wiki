@@ -77,6 +77,12 @@
     - [150991](http://trac.webkit.org/changeset/150991) Fix double hash lookup in WebSocket::connect loop
     - [148968](http://trac.webkit.org/changeset/148968) Return type of send() should be void if hybi-10 protocol is chosen
 
+### Fetch API
+- iOS 10
+    - [195954](http://trac.webkit.org/changeset/195954) [Fetch API] Implement Fetch API Request. `new Request()`
+    - [195530](http://trac.webkit.org/changeset/195530) [Fetch API] Implement Fetch API Headers. `new Headers()`
+    - [194140](http://trac.webkit.org/changeset/194140) [Fetch API] Add fetch API compile time flag. `ENABLE_FETCH_API`
+
 ### XMLHttpRequest
 - iOS 10
     - [195010](https://trac.webkit.org/changeset/195010) XHR2 Fix problems with cross-origin redirects
@@ -101,4 +107,8 @@
     - [153553](http://trac.webkit.org/changeset/153553) Reuse of XMLHttpRequests causes character corruption in response text
 - iOS 7
     - [150938](http://trac.webkit.org/changeset/150938) WebKit should expose HSTS APIs to determine whether a host is in the HSTS cache and to reset HSTS policies
+
+
+
+
 

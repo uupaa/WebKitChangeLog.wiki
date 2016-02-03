@@ -2,7 +2,8 @@
 - iOS で利用可能な CSS Keyword values
     - http://trac.webkit.org/browser/trunk/Source/WebCore/css/CSSValueKeywords.in
 - iOS 10
-    - [195284](https://trac.webkit.org/changeset/195284) `[css-grid]` `[css-align]` justify-self stretch is not applied for img elements
+    - [195892](http://trac.webkit.org/changeset/195892) Support `break-after`, `break-before` and `break-inside`.
+    - [195284](http://trac.webkit.org/changeset/195284) `[css-grid]` `[css-align]` justify-self stretch is not applied for img elements
     - [192023](http://trac.webkit.org/changeset/192023) Accept 8 and 4 value hex colors (#RRGGBBAA)
     - [191590](http://trac.webkit.org/changeset/191590) Implement `round` and `space` values for border-image.
         - `border-image-repeat: round`

@@ -1,7 +1,7 @@
 ### DOM
 - iOS 10
-    - [195263](https://trac.webkit.org/changeset/195263) `innerHTML` should always add a mutation record for removing all children
-    - [195160](https://trac.webkit.org/changeset/195160) Drop obsolete HTMLDocument.width / height attributes (document.width, document.height)
+    - [195263](http://trac.webkit.org/changeset/195263) `innerHTML` should always add a mutation record for removing all children
+    - [195160](http://trac.webkit.org/changeset/195160) Drop obsolete HTMLDocument.width / height attributes (document.width, document.height)
     - [189971](http://trac.webkit.org/changeset/189971) Drop support for Entity Node type
     - [189969](http://trac.webkit.org/changeset/189969) `classList.toggle(name, force)` treats undefined force argument as false
     - [189502](http://trac.webkit.org/changeset/189502) document.importNode(node, deep): deep's default value should be false
@@ -96,6 +96,7 @@
 
 ### Shadow DOM
 - iOS 10
+    - [195682](http://trac.webkit.org/changeset/195682) Add `Node#treeRoot`
     - [190256](http://trac.webkit.org/changeset/190256) Implement scoped styling for shadow DOM
 
         ```html
@@ -120,6 +121,7 @@
 
 ### Custom Elements
 - iOS 10
-    - [195087](https://trac.webkit.org/changeset/195087) Add `document.defineCustomElement`
-    - [194921](https://trac.webkit.org/changeset/194921) Add a build flag for custom element
+    - [195538](http://trac.webkit.org/changeset/195538) `document.createElement` should be able to create a custom element
+    - [195087](http://trac.webkit.org/changeset/195087) Add `document.defineCustomElement`
+    - [194921](http://trac.webkit.org/changeset/194921) Add a build flag for custom element
 

@@ -157,9 +157,3 @@
 - iOS 9
     - [177198](http://trac.webkit.org/changeset/177198) [iOS] Normalize iOS DeviceOrientation beta/gamma per spec.
 
-
-### Fetch API
-- iOS 10
-    - [194140](http://trac.webkit.org/changeset/194140) [Fetch API] Add fetch API compile time flag. `ENABLE_FETCH_API`
-
-

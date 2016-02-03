@@ -38,6 +38,16 @@
 
 ### SVG
 - iOS 10
+    - [195745](http://trac.webkit.org/changeset/195745) [SVG] Add support for `lighter` operator in feComposite
+        ```html
+        <filter id="composite7" filterUnits="objectBoundingBox" primitiveUnits="objectBoundingBox">
+            <feFlood flood-color="#f00" flood-opacity="1" result="res1" x="0%" y="0%" width="75%" height="75%"/>
+            <feFlood flood-color="#00f" flood-opacity="1" result="res2" x="25%" y="25%" width="75%" height="75%"/>
+            <feComposite id="fecomposite7" operator="lighter" in2="res1" in="res2"/>
+        </filter>
+        ```
+
+    - [195614](http://trac.webkit.org/changeset/195614) Let SVG images not taint canvases except when containing foreignObjects
     - [192788](http://trac.webkit.org/changeset/192788) Browser does not fall back to SVG attribute value when CSS style value is invalid or not supported
     - [192023](http://trac.webkit.org/changeset/192023) Accept 8 and 4 value hex colors (#RRGGBBAA)
     - [191494](http://trac.webkit.org/changeset/191494) [SVG] Support for SVG beginEvent event and onbegin attribute
@@ -127,7 +137,8 @@
 
 ### WebGL
 - iOS 10
-    - [194933](https://trac.webkit.org/changeset/194933) [iOS] Antialiasing doesn't work in WebGL
+    - [195837](http://trac.webkit.org/changeset/195837) Check vertex array bounds before permitting a glDrawArrays to execute
+    - [194933](http://trac.webkit.org/changeset/194933) [iOS] Antialiasing doesn't work in WebGL
     - [192607](http://trac.webkit.org/changeset/192607) WebGL slow video to texture. Support a direct GPU-to-GPU copy of video textures.
     - [190446](http://trac.webkit.org/changeset/190446) Expose `WEBGL_debug_renderer_info`
     - [189216](http://trac.webkit.org/changeset/189216) [Cairo][WebGL] Upload the accelerated canvas as a texture by copying via GPU directly
@@ -208,6 +219,7 @@
 ### Canvas
 
 - iOS 10
+    - [195415](http://trac.webkit.org/changeset/195415) GraphicsContext: low quality drawImage and drawImageBuffer should use InterpolationLow
     - [192023](http://trac.webkit.org/changeset/192023) Accept 8 and 4 value hex colors (#RRGGBBAA)
     - [191064](http://trac.webkit.org/changeset/191064) Implement CanvasRenderingContext2D::commit
     - [190912](http://trac.webkit.org/changeset/190912) Add basic canvas tests

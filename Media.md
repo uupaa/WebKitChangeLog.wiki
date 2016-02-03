@@ -2,6 +2,8 @@
 
 ### Audio/Video
 - iOS 10
+    - [195953](http://trac.webkit.org/changeset/195953) Add `resize` event for HTMLMediaElement
+    - [195540](http://trac.webkit.org/changeset/195540) Media "ended" event incorrectly fires when currentTime is set
     - [193762](http://trac.webkit.org/changeset/193762) [iOS] Do not exit fullscreen mode during auto-PiP.
     - [193340](http://trac.webkit.org/changeset/193340) [iOS] Fullscreen -> PiP should resume to Fullscreen, not inline
     - [192966](http://trac.webkit.org/changeset/192966) Add a setting and restriction which will pause invisible autoplaying video

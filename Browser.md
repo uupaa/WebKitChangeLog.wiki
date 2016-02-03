@@ -1,4 +1,7 @@
 ### UI
+- iOS 10
+    - [195826](http://trac.webkit.org/changeset/195826) Disable text interaction with pencil.
+    - [195607](http://trac.webkit.org/changeset/195607) [iOS] Documents without an explicit width should not get fast tapping
 - iOS 9
     - [175779](http://trac.webkit.org/changeset/175779) Implement action menu support for videos
 - iOS 8
@@ -72,6 +75,7 @@
     - [188960](http://trac.webkit.org/changeset/188960) Add some new emoji with modifiers and new sequence.
     - [188820](http://trac.webkit.org/changeset/188820) Decode data URLs in web process
 - iOS 9
+    - [195625](http://trac.webkit.org/changeset/195625) [PATCH] History.pushState causes intense memory pressure.
     - [188068](http://trac.webkit.org/changeset/188068) Toggle GPS state based on page visibility to save battery
     - [187886](http://trac.webkit.org/changeset/187886) Implement NPAPI redirect handling
     - [185885](http://trac.webkit.org/changeset/185885) Support releasing media sessions

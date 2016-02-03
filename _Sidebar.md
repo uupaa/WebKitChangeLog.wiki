@@ -1,8 +1,8 @@
-last update: 2016-01-19
+last update: 2016-02-04
 
 [Home](./Home)
 
-<!-- http://trac.webkit.org/changeset/195322 (2016-01-19) まで調査済み -->
+<!-- http://trac.webkit.org/changeset/196052 (2016-02-04) まで調査済み -->
 
 - WebKit
     - [Version Table](VersionTable)
@@ -31,6 +31,7 @@ last update: 2016-01-19
     - [HTTP](Network#http)
     - [Stream](Network#stream)
     - [WebSocket](Network#websocket)
+    - [Fetch API](Network#fetchapi)
     - [XMLHttpRequest](Network#xmlhttprequest)
 - [Storage](Storage)
     - [Web SQL](Storage#websql)
@@ -54,7 +55,7 @@ last update: 2016-01-19
     - [WebAudio](Media#webaudio)
     - [WebRTC](Media#webrtc)
 - [JavaScript](JavaScript)
-    - [ES5](JavaScript#es5), [ES6](JavaScript#es6), [ES7](JavaScript#es7)
+    - [ES5](JavaScript#es5), [ES2015](JavaScript#es2015), [ES2016](JavaScript#es2016)
     - [Timer](JavaScript#timer)
     - [Promises](JavaScript#promises)
     - [WebAssembly](JavaScript#webassembly)

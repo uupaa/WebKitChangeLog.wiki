@@ -1,15 +1,23 @@
-### ES7
+### ES2016
 - iOS 10
+    - [196042](http://trac.webkit.org/changeset/196042) [JSC] make Object.getOwnPropertyDescriptors() work with non-JSObject types
+    - [196040](http://trac.webkit.org/changeset/196040) [JSC] Implement `Object.getOwnPropertyDescriptors` proposal
+    - [196033](http://trac.webkit.org/changeset/196033) [ES6] bound functions .name property should be "bound " + the target function's name
 - iOS 9
     - [181871](http://trac.webkit.org/changeset/181871) Implement `Array.prototype.includes`
 
-### ES6
+### ES2015
 - iOS 10
-    - [195178](https://trac.webkit.org/changeset/195178) [ES6] Arrow function syntax. Arrow function should support the destructuring parameters.
-    - [195070](https://trac.webkit.org/changeset/195070) [ES6] Support subclassing Function Object.
-    - [194998](https://trac.webkit.org/changeset/194998) [ES6] Support subclassing the String builtin object
-    - [194881](https://trac.webkit.org/changeset/194881) [ES6] keywords ("super", "delete", etc) should be valid method names
-    - [194838](https://trac.webkit.org/changeset/194838) [ES6] Iterating over a Set/Map is too slow
+    - [195878](http://trac.webkit.org/changeset/195878) `Array.prototype` native functions should use `Symbol.species` to construct the result
+    - [195581](http://trac.webkit.org/changeset/195581) [ES6] Arrow function syntax. Arrow function specific features. Lexical bind "arguments"
+    - [195461](http://trac.webkit.org/changeset/195461) [ES6] Arrow function. Default arguments in arrow functions
+    - [195460](http://trac.webkit.org/changeset/195460) [ES6] Add `Symbol.species` properties to the relevant constructors
+    - [195439](http://trac.webkit.org/changeset/195439) [ES6] Catch parameter should accept BindingPattern
+    - [195178](http://trac.webkit.org/changeset/195178) [ES6] Arrow function syntax. Arrow function should support the destructuring parameters.
+    - [195070](http://trac.webkit.org/changeset/195070) [ES6] Support subclassing Function Object.
+    - [194998](http://trac.webkit.org/changeset/194998) [ES6] Support subclassing the String builtin object
+    - [194881](http://trac.webkit.org/changeset/194881) [ES6] keywords ("super", "delete", etc) should be valid method names
+    - [194838](http://trac.webkit.org/changeset/194838) [ES6] Iterating over a Set/Map is too slow
     - [194643](http://trac.webkit.org/changeset/194643) [ES6] Boolean, Number, Map, RegExp, and Set should be subclassable
     - [194612](http://trac.webkit.org/changeset/194612) [ES6] Arrays should be subclassable.
     - [193974](http://trac.webkit.org/changeset/193974) [ES6] Add support for Symbol.hasInstance
@@ -258,6 +266,11 @@
     - [144647](http://trac.webkit.org/changeset/144647) `getComputedStyle` not implemented for `-webkit-columns` shorthand
     - [144485](http://trac.webkit.org/changeset/144485) `getComputedStyle` not implemented for `-webkit-column-rule` shorthand
 
+### JavaScript Lv0
+- iOS10
+    - [196004](http://trac.webkit.org/changeset/196004) `Object#lookupGetter` / `Object#lookupSetter` does not work for native bindings.
+    - [195694](http://trac.webkit.org/changeset/195694) `window.atob` should ignore spaces in input
+
 ### Timer
 - iOS 9
     - [183985](http://trac.webkit.org/changeset/183985) [JS] Throttle `requestAnimationFrame` in subframes that are outside the viewport
@@ -360,7 +373,10 @@
 
 ### INTL
 - iOS 10
-    - [195138](https://trac.webkit.org/changeset/195138) [INTL] Implement `Date.prototype.toLocaleString` in ECMA-402
+    - [195431](http://trac.webkit.org/changeset/195431) [INTL] Implement `Array.prototype.toLocaleString` in ECMA-402
+    - [195381](http://trac.webkit.org/changeset/195381) [INTL] Implement `Date.prototype.toLocaleTimeString` in ECMA-402
+    - [195330](http://trac.webkit.org/changeset/195330) [INTL] Implement `Date.prototype.toLocaleDateString` in ECMA-402
+    - [195138](http://trac.webkit.org/changeset/195138) [INTL] Implement `Date.prototype.toLocaleString` in ECMA-402
     - [194395](http://trac.webkit.org/changeset/194395) [INTL] Implement `DateTime Format Functions`
     - [194387](http://trac.webkit.org/changeset/194387) [INTL] Implement `Intl.DateTimeFormat.prototype.resolvedOptions()`
     - [194328](http://trac.webkit.org/changeset/194328) [INTL] Implement `String.prototype.localeCompare` in ECMA-402
